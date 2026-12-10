@@ -1,0 +1,4 @@
+/* Точечные иконки: сетка в SVG, над ней маленький холст с ореолом (браузер его растягивает) и холст с точками. Фильтров и режимов наложения нет: с ними страница подвисала. Пятна света за фигурой нет. */
+.icon--svg { position: relative; width: 100%; }
+.micon { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; overflow: hidden; }
+.micon__dots, .micon__glow { position: absolute; left: 0; top: 0; width: 100%; aspect-ratio: 1 / 1; pointer-events: none; }

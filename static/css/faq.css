@@ -1,139 +1,66 @@
+/* Вопросы: сцена, заголовок в 4 колонках из 12, список в 8. */
 .faq {
-    display: flex;
-    flex-direction: row;
+  display: flex;
+  flex-direction: row;
+  border-radius: var(--radius-stage);
+  background: var(--tray);
+  color: var(--foreground);
+}
+.aside--faq { display: flex; flex: 4 1 0; min-width: 0; width: auto; }
+.bside--faq { display: flex; flex: 8 1 0; min-width: 0; width: auto; }
+.bside--faq > .col { gap: 0; }
 
-	background: var(--grey);
-    color: var(--white);
-    backdrop-filter: var(--blur);
-    border: 1px solid var(--border);
+/* Линия под строкой рисуется внутри неё и высоту не увеличивает. */
+.faq-item { padding: var(--md) 0; overflow: hidden; box-shadow: inset 0 -1px 0 var(--border); }
+.faq-item:first-child { padding-top: 0; }
+.faq-item:last-child { padding-bottom: 0; box-shadow: none; }
+
+.faq-question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--md);
+  min-height: 32px;
+  cursor: pointer;
+  user-select: none;
+}
+.faq-question .title { font-size: 24px; line-height: 32px; letter-spacing: var(--tracking-display); transition: color var(--duration) var(--ease-ui); }
+.faq-question:hover .title, .faq-item.active .faq-question .title { color: var(--strong); }
+
+.faq-icon {
+  display: flex;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-control);
+  background: var(--fill);
+  color: var(--foreground);
+  font-size: 16px;
+  line-height: 16px;
+  font-weight: var(--medium);
+  transition: background-color var(--duration) var(--ease-ui), color var(--duration) var(--ease-ui), transform var(--duration-spring) var(--ease-spring);
+}
+.faq-question:hover .faq-icon { background: var(--fill-hover); color: var(--strong); }
+.faq-question:active .faq-icon { transform: scale(.97); transition-duration: var(--duration-fast); }
+.faq-item.active .faq-icon { background: var(--fill-active); color: var(--strong); }
+
+.faq-answer { max-height: 0; overflow: hidden; transition: max-height var(--duration-slow) var(--ease-smooth); }
+.faq-answer .subtitle { max-width: 640px; padding-top: var(--xs); }
+
+@media (max-width: 1023px) {
+  .faq { flex-direction: column; }
+  .aside--faq, .bside--faq { flex: none; width: 100%; }
+}
+@media (max-width: 767px) {
+  .faq-question .title { font-size: 16px; line-height: 24px; letter-spacing: 0; }
 }
 
-.aside--faq {
-    width: 50%;
-    display: flex;
+/* Лид под заголовком блока, как у сцены. */
+.aside--faq .col.gp--xs { gap: var(--lg); }
+.aside--faq .subtitle { font-size: 24px; line-height: 32px; }
+@media (max-width: 767px) {
+  .aside--faq .col.gp--xs { gap: var(--md); }
+  .aside--faq .subtitle { font-size: 16px; line-height: 24px; }
 }
-
-.bside--faq {
-    width: 50%;
-    display: flex;
-}
-
-
-
-            /* Минимальные стили для работы аккордеона */
-            .faq-item {
-                /* Можно добавить нижний бордер, если нужно разделение */
-                border-bottom: 1px solid #ffffff0f;
-                 padding: 0.625rem 0; /* Небольшие отступы для каждого элемента */
-                 overflow: hidden; /* Обязательно для анимации max-height */
-            }
-            .faq-item:last-child {
-                border-bottom: none;
-            }
-
-            .faq-question {
-                display: flex; /* Расположить текст и иконку в ряд */
-                justify-content: space-between; /* Разнести текст и иконку по краям */
-                align-items: center; /* Выровнять по центру по вертикали */
-                cursor: pointer; 
-                user-select: none; 
-
-            }
-
-            /* Стилизация иконки */
-            .faq-icon {
-                flex-shrink: 0; /* Запретить иконке сжиматься */
-                margin-left: 0.9375rem; /* Отступ слева от текста вопроса */
-                width: 1.5rem;      /* Ширина кружка */
-                height: 1.5rem;     /* Высота кружка */
-                background-color: white; /* Белый фон */
-                border-radius: 50%;   /* Сделать круглым */
-                display: flex;
-                justify-content: center;
-                align-items: center;
-                font-size: 1.125rem;    /* Размер символа +/- */
-                font-weight: bold;
-                color: #555;        /* Цвет символа */
-                border: 1px solid #ddd; /* Тонкая рамка для видимости на светлом фоне */
-                transition: transform 0.3s ease; /* Плавный поворот (опционально) */
-            }
-
-
-            .faq-answer {
-                max-height: 0; 
-                overflow: hidden; 
-                transition: max-height 0.4s ease-out, padding-top 0.4s ease-out; 
-                padding-top: 0; 
-                box-sizing: border-box;
-            }
-       
-            .faq-answer .subtitle {
-                 padding-top: 1rem;
-            }
-
-
-             .faq-item.active .faq-answer {
-
-             }
-
-/* Мобильные (до 576px) */
-@media (max-width: 576px) {
-
-    .faq {
-        flex-direction: column;
-    }
-
-    .aside--faq {
-        width: 100%;
-        display: flex;
-    }
-    
-    .bside--faq {
-        width: 100%;
-        display: flex;
-    }
-    
-    
-
-
-}
-
-/* Планшеты (577px–768px) */
-@media (min-width: 577px) and (max-width: 768px) {
-
-    .faq {
-        flex-direction: column;
-    }
-
-    .aside--faq {
-        width: 100%;
-        display: flex;
-    }
-    
-    .bside--faq {
-        width: 100%;
-        display: flex;
-    }
-
-}
-
-/* Маленькие десктопы (769px–992px) */
-@media (min-width: 769px) and (max-width: 992px) {
-
-
-}
-
-/* Средние десктопы (993px–1336px) */
-@media (min-width: 993px) {
-
-
-
-
-}
-
-/* Большие десктопы (1400px+) */
-@media (min-width: 1600px) {
-
-
-}
-

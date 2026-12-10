@@ -1,69 +1,23 @@
-.hero {
+/* Сцена: плашка с радиусом 32 и полем 64. Текст занимает 7 колонок из 12, иллюстрация 5. */
+.hero, .hero--case {
+  display: flex;
+  overflow: clip;
+  border-radius: var(--radius-stage);
+  background: var(--tray);
+}
+.hero--case { background: var(--shell); }
+.hero > .aside--hero { flex: 7 1 0; min-width: 0; }
+.hero > .bside { flex: 5 1 0; min-width: 0; }
 
-	background: var(--grey);
-
-
-    border: 1px solid var(--border);
-
-    display: flex;
+@media (max-width: 767px) {
+  .hero { flex-direction: column; }
+  .hero > .aside--hero, .hero > .bside { flex: none; }
 }
 
-.hero--case {
-
-	background: var(--black);
-
-
-    border: 1px solid var(--border);
-
-    display: flex;
-}
-
-
-
-/* Мобильные (до 576px) */
-@media (max-width: 576px) {
-
-    .hero {
-        flex-direction: column;
-    }
-    
-
-
-}
-
-/* Планшеты (577px–768px) */
-@media (min-width: 577px) and (max-width: 768px) {
-
-    .hero {
-        flex-direction: column;
-    }
-
-}
-
-/* Маленькие десктопы (769px–992px) */
-@media (min-width: 769px) and (max-width: 992px) {
-
-
-}
-
-/* Средние десктопы (993px–1336px) */
-@media (min-width: 993px) {
-}
-
-/* Узкие десктопы: отдаём тексту больше места, чем иллюстрации. */
-@media (min-width: 993px) and (max-width: 1199px) {
-    .hero > .aside--hero {
-        flex: 0 0 64%;
-    }
-
-    .hero > .bside--hero,
-    .hero > .bside {
-        flex: 0 0 36%;
-    }
-}
-
-/* Большие десктопы (1400px+) */
-@media (min-width: 1600px) {
-
-
+/* Под заголовком сцены стоит лид 24/32, в 24 от заголовка. */
+.aside--hero > .col { gap: var(--lg); }
+.hero .subtitle { max-width: 576px; font-size: 24px; line-height: 32px; }
+@media (max-width: 767px) {
+  .aside--hero > .col { gap: var(--md); }
+  .hero .subtitle { font-size: 16px; line-height: 24px; }
 }

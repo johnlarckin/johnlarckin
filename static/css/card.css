@@ -1,37 +1,13 @@
-.card {
-
-	background: var(--grey);
-    color: var(--white);
-
-    border: 1px solid var(--border);
-    display: flex;
-    flex-direction: column;
-
-    width: 100%;
-    box-sizing: border-box;
-    word-break: break-word;
-    overflow: hidden;
-    justify-content: space-between;
+/* Карточка: сплошная плашка с радиусом 16, без рамки и тени. */
+.card, .case {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100%;
+  overflow: clip;
+  border-radius: var(--radius-tray);
+  background: var(--tray);
+  color: var(--foreground);
 }
-
-
-.case {
-
-
-    color: var(--white);
-	background: var(--grey);
-    border: 1px solid var(--border);
-    display: flex;
-    flex-direction: column;
-
-    width: 100%;
-    box-sizing: border-box;
-    word-break: normal;
-    overflow-wrap: break-word;
-    overflow: hidden;
-    justify-content: space-between;
-}
-
-.case .title {
-    hyphens: none;
-}
+a.case { transition: background-color var(--duration) var(--ease-ui); }
+a.case:hover { background: var(--fill-hover); }

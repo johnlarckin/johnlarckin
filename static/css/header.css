@@ -1,91 +1,72 @@
+/* Меню лежит на подложке без плашки и стоит на месте, пока страница прокручивается. */
 header {
-    position: sticky;
-    top: 0;
-    display: flex;
-    height: calc(100svh - (2 * var(--xl)));
-    min-height: 0;
-    flex-direction: column;
-    overflow-y: auto;
-    overscroll-behavior: contain;
-    scrollbar-width: none;
+  position: sticky;
+  top: var(--page);
+  display: flex;
+  flex-direction: column;
+  height: calc(100svh - 2 * var(--page));
+  min-height: 0;
+  padding: var(--md) var(--xs);
+  overflow-y: auto;
+  overscroll-behavior: contain;
 }
+header.web > .col { min-height: 100%; }
+.mobile { display: none; }
 
-header::-webkit-scrollbar {
-    display: none;
+/* Пункт меню: строка 32 = 8 + 16 + 8, радиус 8; текущий раздел залит. */
+header.web nav { gap: 0; margin-inline: calc(-1 * var(--xs)); width: auto; }
+header.web nav a.link {
+  display: flex;
+  align-items: center;
+  min-height: 32px;
+  padding: var(--xs);
+  border-radius: var(--radius-control);
+  font-weight: var(--medium);
+  color: var(--muted-foreground);
+  opacity: 1;
 }
+header.web nav a.link:hover { background: var(--fill); color: var(--strong); }
+header.web nav a.link.active { background: var(--fill-hover); color: var(--strong); }
+header.web nav a.link .green { color: var(--foreground); }
+header.web nav a.link:is(:hover, .active) .green { color: var(--strong); }
+.nav-link-bar { display: none; }
+.nav-link-text { display: inline-block; }
 
-header.web > .col {
-    min-height: 100%;
+header.web .btn { width: 100%; }
+
+/* Переключатель языка: дорожка 32 с радиусом 8, кнопка 24 с радиусом 4. */
+.language-switcher {
+  position: fixed;
+  top: var(--lg);
+  right: var(--lg);
+  z-index: 1000;
+  display: flex;
+  padding: var(--zr);
+  border-radius: var(--radius-control);
+  background: color-mix(in srgb, var(--shell) 72%, transparent);
+  -webkit-backdrop-filter: blur(24px) saturate(1.8);
+  backdrop-filter: blur(24px) saturate(1.8);
+  box-shadow: inset 0 0 0 1px var(--border);
 }
-
-
-/* Мобильные (до 576px) */
-@media (max-width: 576px) {
-    .web {
-        display: none;
-     }
-    
-     .mobile {
-        display: flex;
-    }
-    
-        header {
-    
-        height: auto;
-        }
-  
-  }
-
- /* Планшеты (577px–768px) */
- @media (min-width: 577px) and (max-width: 768px) {
-
- .web {
-    display: none;
- }
-
- .mobile {
-    display: flex;
+.language-switcher a {
+  display: flex;
+  align-items: center;
+  min-height: 24px;
+  padding: var(--zr) var(--xs);
+  border-radius: 4px;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: var(--medium);
+  color: var(--muted-foreground);
 }
+.language-switcher a:hover { color: var(--strong); }
+.language-switcher a.active { background: var(--fill-hover); color: var(--strong); pointer-events: none; cursor: default; }
 
-    header {
-
-    height: auto;
-    }
-
-
-
-  }
-  
-  /* Маленькие десктопы (769px–992px) */
-  @media (min-width: 769px) and (max-width: 992px) {
-    .web {
-        display: none;
-     }
-
-     .mobile {
-        display: flex;
-    }
-
-    header {
-
-        height: auto;
-        }
-  
-  }
-  
-  /* Средние десктопы (993px–1336px) */
-  @media (min-width: 993px) {
-
-    .mobile {
-        display: none;
-    }
-  
-  }
-  
-  /* Большие десктопы (1400px+) */
-  @media (min-width: 1600px) {
-
-    .mobile {
-        display: none;
-    }
-  }
+@media (max-width: 1023px) {
+  header { position: static; height: auto; padding: var(--md) var(--hg); overflow: visible; }
+  .web { display: none; }
+  .mobile { display: flex; }
+}
+@media (max-width: 767px) {
+  .language-switcher { top: var(--md); right: var(--md); }
+}

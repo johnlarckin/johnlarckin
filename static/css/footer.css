@@ -1,80 +1,18 @@
-footer {
-    width: 100%;
-    display: flex;
-	padding: var(--hg);
+/* Подвал без плашки: то же поле 64, что у сцены. */
+footer { display: flex; width: 100%; padding: var(--hg); color: var(--muted-foreground); }
+.aside--footer { display: flex; flex: 4 1 0; min-width: 0; width: auto; }
+.bside--footer { display: flex; flex: 8 1 0; min-width: 0; width: auto; }
+footer .title { color: var(--foreground); }
+footer a.title:hover { color: var(--strong); }
+footer .link { color: var(--foreground); }
+
+@media (max-width: 1023px) {
+  footer { flex-direction: column; }
+  .aside--footer, .bside--footer { flex: none; width: 100%; }
+  .bside--footer { flex-wrap: wrap; }
+  .bside--footer > .col { width: calc(50% - var(--xxl) / 2); }
 }
-
-.aside--footer {
-    width: 30%;
-    display: flex;
+@media (max-width: 767px) {
+  .bside--footer { flex-direction: column; }
+  .bside--footer > .col { width: 100%; }
 }
-
-.bside--footer {
-    width: 70%;
-    display: flex;
-}
-
-/* Мобильные (до 576px) */
-@media (max-width: 576px) {
-
-    footer {
-        flex-direction: column;
-    }
-
-
-    .aside--footer {
-        width: 100%;
-        display: flex;
-    }
-
-    .bside--footer {
-        width: 100%;
-        display: flex;
-        flex-direction: column;
-        gap: 1rem;
-    }
-  
-  }
-  
-  /* Планшеты (577px–768px) */
-  @media (min-width: 577px) and (max-width: 768px) {
-
-    footer {
-        flex-direction: column;
-    }
-
-    .aside--footer {
-        width: 100%;
-        display: flex;
-    }
-
-    .bside--footer {
-        width: 100%;
-        display: flex;
-        flex-direction: column;
-    }
-  
-  }
-  
-  /* Маленькие десктопы (769px–992px) */
-  @media (min-width: 769px) and (max-width: 992px) {
-
-
- 
-  
-  }
-  
-  /* Средние десктопы (993px–1336px) */
-  @media (min-width: 993px) {
-
-
-  
-  }
-  
-  /* Большие десктопы (1400px+) */
-  @media (min-width: 1600px) {
-
-  
-  
-  
-  }

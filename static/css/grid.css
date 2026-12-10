@@ -1,46 +1,10 @@
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
-  gap: var(--xs);
-}
+/* Карточки раздела стоят через 8. */
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--xs); }
+.case-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
-.case-grid {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-
-
-
-/* Мобильные (до 576px) */
-@media (max-width: 576px) {
-  .grid {
-    grid-template-columns: 1fr;
-  }
-  
-}
-
-/* Планшеты (577px–768px) */
-@media (min-width: 577px) and (max-width: 768px) {
-  .grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-/* Маленькие десктопы (769px–992px) */
-@media (min-width: 769px) and (max-width: 992px) {
-
-}
-
-/* Средние десктопы (993px–1336px) */
-@media (min-width: 993px) {
-
-}
-
-@media (min-width: 993px) and (max-width: 1199px) {
-  .grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-/* Большие десктопы (1400px+) */
 @media (min-width: 1600px) {
+  .grid:not(.case-grid) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (max-width: 767px) {
+  .grid, .case-grid { grid-template-columns: minmax(0, 1fr); }
 }

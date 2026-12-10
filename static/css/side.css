@@ -1,146 +1,16 @@
+.aside, .bside { display: flex; width: 50%; }
+.aside--card { display: flex; flex-direction: column; width: 100%; }
+.bside--card { display: flex; width: 100%; }
+.aside--hero { display: flex; flex-direction: column; width: 100%; }
+.bside--hero { display: flex; justify-content: flex-end; width: 100%; }
 
+/* Боковое меню 240 px, как в приложении. */
+.aside--base { flex: none; width: 240px; }
+.bside--base { display: flex; flex: 1; flex-direction: column; min-width: 0; }
 
-.aside {
-    width: 50%;
-    display: flex;
+@media (max-width: 1023px) {
+  .aside--base { display: flex; width: 100%; }
 }
-
-.bside {
-    width: 50%;
-    display: flex;
+@media (max-width: 767px) {
+  .aside, .bside { width: 100%; }
 }
-
-.aside--card {
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-    
-}
-
-.bside--card {
-    width: 100%;
-    display: flex;
-}
-
-
-
-.aside--hero {
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-    
-}
-
-.bside--hero {
-    width: 100%;
-    display: flex;
-    justify-content: flex-end;
-}
-
-.aside--base {
-    width: 20%;
-    margin-right: 2%;
-    
-}
-
-.bside--base {
-    width: 78%;
-    display: flex;
-    flex-direction: column;
-}
-
-/* Мобильные (до 576px) */
-@media (max-width: 576px) {
-
-    .aside {
-        width: 100%;
-        display: flex;
-    }
-    
-    .bside {
-        width: 100%;
-        display: flex;
-    }
-
-    .aside--base {
-        width: 100%;
-        display: flex;
-        margin-right: 0;
-        
-    }
-    
-    .bside--base {
-        width: 100%;
-        display: flex;
-        flex-direction: column;
-    }
-
-
-  }
-  
-  /* Планшеты (577px–768px) */
-  @media (min-width: 577px) and (max-width: 768px) {
-    .aside {
-        width: 100%;
-        display: flex;
-    }
-    
-    .bside {
-        width: 100%;
-        display: flex;
-    }
-
-    .aside--base {
-        width: 100%;
-        display: flex;
-        margin-right: 0;
-        
-    }
-    
-    .bside--base {
-        width: 100%;
-        display: flex;
-        flex-direction: column;
-    }
-  
-  }
-  
-  /* Маленькие десктопы (769px–992px) */
-  @media (min-width: 769px) and (max-width: 992px) {
-    .aside {
-        width: 100%;
-        display: flex;
-    }
-    
-    .bside {
-        width: 100%;
-        display: flex;
-    }
-
-    .aside--base {
-        width: 100%;
-        display: flex;
-        margin-right: 0;
-    }
-
-    .bside--base {
-        width: 100%;
-        display: flex;
-        flex-direction: column;
-    }
-  
-  }
-  
-  /* Средние десктопы (993px–1336px) */
-  @media (min-width: 993px) {
-
-  
-  
-  
-  }
-  
-  /* Большие десктопы (1400px+) */
-  @media (min-width: 1600px) {
-
-  
-  }

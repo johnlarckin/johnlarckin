@@ -1,21 +1,27 @@
-@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Unbounded:wght@200..900&display=swap');
+/* Дизайн-система Vada (Soft Desk, ровный вид), перенесённая на сайт. От Vada взяты шрифт, шкала текста, ряд размеров,
+   радиусы, слои поверхностей, кнопки, фокус и движение. Цвета свои: чёрный фон, серые плашки, белый текст, синяя кнопка.
 
+   Ряд размеров: 4 · 8 · 12 · 16 · 24 · 32 · 48 · 56 · 64 · 96. Из него берутся отступы, зазоры, радиусы, кегль и
+   высота строки. Шкала текста: 12/16 · 14/16 · 16/24 · 24/32 · 32/32 · 48/56 · 64/64.
+   Сетка: сцена стоит в 16 от края страницы и держит поле 64 (до 1024 px 48, до 768 px 24 и 8 от края);
+   карточки одного раздела стоят через 8, разделы через 16. */
 
-
-html {
-  /* Same fluid rem scale used by the Dubb.pro landing:
-     16px up to 1536px, then smoothly up to 20px at 1920px. */
-  font-size: clamp(100%, 1.0416666667vw, 125%);
-  min-width: 320px;
-  scroll-behavior: smooth;
-  overscroll-behavior: contain;
+@font-face {
+  font-family: "TT Hoves";
+  font-style: normal;
+  font-weight: 400 900;
+  font-stretch: 100%;
+  font-display: swap;
+  ascent-override: 88%;
+  descent-override: 18%;
+  line-gap-override: 0%;
+  src: local("TT Hoves Pro Variable"), local("TTHovesProVariable"), url("../fonts/tt-hoves-pro-trial.woff2") format("woff2");
 }
 
-
-
-/* Переменные */
 :root {
-  /* Цвета */
+  color-scheme: dark;
+
+  /* Цвета сайта. */
   --yellow: #FFE609;
   --green: #FFFFFF;
   --red: #FF0004;
@@ -24,605 +30,202 @@ html {
   --purple: #510060;
   --blue: #0088cc;
   --grey: rgba(255, 255, 255, 0.05);
-
-  /* Fluid spacing/type scale. Keeping it here prevents breakpoint jumps. */
-  --zr: 0.25rem;
-  --xs: 0.5rem;
-  --sm: 0.75rem;
-  --md: clamp(0.9rem, 0.85rem + 0.25vw, 1rem);
-  --lg: clamp(1.1rem, 0.95rem + 1vw, 1.5rem);
-  --xl: clamp(1.25rem, 1.05rem + 1.25vw, 1.7rem);
-  --xxl: clamp(1.5rem, 1.2rem + 1.5vw, 2.2rem);
-  --hg: clamp(2rem, 1.75rem + 1vw, 2.5rem);
-
-  /* Шрифты */
-  --primary: "Unbounded", sans-serif;
-  --secondary: "IBM Plex Sans", sans-serif;
-
-  /* Жирность */
-  --bold: 700;
-  --medium: 500;
-  --regular: 300;
-
-  /* Границы и переходы */
   --border: rgba(255, 255, 255, 0.05);
-  --fill: 100%;
-  --center: center;
-  --flex-end: flex-end;
-  --flex-start: flex-start;
-  --animate: all 0.3s ease;
-  --opacity__25: opacity(0.25);
-  --opacity__50: opacity(0.5);
-  --opacity__75: opacity(0.75);
-  --opacity__100: opacity(1);
-  --blur: blur(7.5px);
+
+  /* Роли по именам Vada, значения из цветов сайта. */
+  --shell: var(--black);
+  --tray: var(--grey);
+  --foreground: var(--white);
+  --strong: var(--green);
+  --muted-foreground: color-mix(in srgb, var(--white) 50%, transparent);
+  --fill: var(--grey);
+  --fill-hover: color-mix(in srgb, var(--green) 10%, transparent);
+  --fill-active: color-mix(in srgb, var(--green) 14%, transparent);
+  --primary: var(--blue);
+  --primary-hover: color-mix(in srgb, var(--blue) 88%, var(--green));
+  --primary-active: color-mix(in srgb, var(--blue) 76%, var(--green));
+  --ring: var(--blue);
+  --focus-ring: color-mix(in srgb, var(--ring) 68%, transparent);
+
+  /* Ряд размеров. Имена прежние, значения из ряда. */
+  --zr: 4px;
+  --xs: 8px;
+  --sm: 12px;
+  --md: 16px;
+  --lg: 24px;
+  --xl: 32px;
+  --xxl: 48px;
+  --hg: 64px;
+  --page: 16px;
+
+  --radius-control: 8px;
+  --radius-tray: 16px;
+  --radius-stage: 32px;
+
+  /* Один шрифт для текста, заголовков и чисел. */
+  --primary-font: "TT Hoves", "TT Hoves Pro", Arial, sans-serif;
+  --secondary: var(--primary-font);
+  --regular: 400;
+  --medium: 500;
+  --bold: 600;
+  --tracking-display: -0.02em;
+  --tracking-title: -0.04em;
+
+  /* Движение: смена состояний, большие поверхности, пружина для того, что двигает рука. */
+  --ease-ui: cubic-bezier(.2, .7, .2, 1);
+  --ease-smooth: cubic-bezier(.32, .72, 0, 1);
+  --ease-spring: linear(0, 0.034, 0.119, 0.236, 0.368, 0.502, 0.629, 0.743, 0.84, 0.919, 0.981, 1.026, 1.056, 1.074, 1.082, 1.083, 1.078, 1.07, 1.059, 1.048, 1.037, 1.027, 1.018, 1.01, 1.004, 1, 0.997, 0.995, 0.994, 0.994, 0.995, 0.996, 0.997, 0.998, 0.999, 1);
+  --duration-fast: 120ms;
+  --duration: 200ms;
+  --duration-slow: 360ms;
+  --duration-spring: 560ms;
 }
 
-
-* {
-  box-sizing: border-box;
+@media (max-width: 1023px) {
+  :root { --hg: 48px; }
+}
+@media (max-width: 767px) {
+  :root { --hg: 24px; --xl: 24px; --page: 8px; --radius-stage: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { --duration-fast: 0ms; --duration: 0ms; --duration-slow: 0ms; --duration-spring: 0ms; }
 }
 
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; scrollbar-width: none; }
+::-webkit-scrollbar { display: none; width: 0; height: 0; }
 
-/* Добавьте это в ваш global.css или аналогичный файл */
-header.web .link.active {
-  filter: none; /* Убирает filter: opacity(...) */
-  opacity: 1;   /* Явное указание непрозрачности */
-  color: var(--green); /* Делаем активную ссылку белой (или ваш основной цвет) */
-  /* Или можно использовать: color: #FFFFFF; */
+html {
+  min-width: 320px;
+  font-family: var(--primary-font);
+  font-size: 16px;
+  line-height: 24px;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scroll-behavior: smooth;
+  overscroll-behavior: contain;
 }
 
-/* Важно! Возможно, придется убрать .opc--50 с активных ссылок через JS */
-header.web .link.active.opc--50 {
-    filter: none;
-    opacity: 1;
+body {
+  margin: var(--page);
+  background: var(--shell);
+  color: var(--foreground);
+  overflow-x: clip;
+  overscroll-behavior: contain;
 }
+
+::selection { background: var(--primary); color: var(--strong); }
+
+h1, h2, h3, h4, h5, p { margin: 0; }
+h1, h2, h3, h4, h5 { text-wrap: balance; }
 
 a {
+  color: inherit;
   text-decoration: none;
-  color: var(--white);
-  transition: var(--animate);
-  font-family: var(--secondary);
-  font-size: var(--sm);
-}
-body {
-    background: var(--black);
-    color: var(--white);
-    margin: var(--xl);
-    overflow-x: hidden;
-
-    overscroll-behavior: contain;
-    /* Добавляем для предотвращения проблем на iOS */
-    -webkit-overflow-scrolling: touch;
-
-
+  transition: color var(--duration) var(--ease-ui), background-color var(--duration) var(--ease-ui), opacity var(--duration) var(--ease-ui);
 }
 
-main {
-  display: flex;
-  flex-direction: column;
+/* Фокус: ореол 4 px ждёт прозрачным в 4 px от контрола и садится на него. */
+:where(a, button, [role="button"], [tabindex]) {
+  outline: 4px solid transparent;
+  outline-offset: 4px;
+  border-radius: var(--radius-control);
+  transition: outline-color var(--duration) var(--ease-ui), outline-offset var(--duration) var(--ease-ui);
 }
+:where(a, button, [role="button"], [tabindex]):focus { outline-color: transparent; }
+:where(a, button, [role="button"], [tabindex]):focus-visible { outline-color: var(--focus-ring); outline-offset: 0; }
 
+main { display: flex; flex-direction: column; }
 
+img { width: 100%; height: 100%; object-fit: cover; }
+video { width: 150%; height: 100%; object-fit: cover; margin-left: var(--xxl); }
+.img--header { width: 24px; height: 24px; object-fit: contain; }
+.github { align-items: center; }
 
-footer {
-  width: 100%;
+small { font-size: 12px; line-height: 16px; color: var(--foreground); font-weight: var(--regular); }
 
-}
+.row { display: flex; flex-direction: row; width: 100%; }
+.col { display: flex; flex-direction: column; width: 100%; }
+.wrap { display: flex; flex-wrap: wrap; }
+.center { display: flex; align-items: center; }
+.sticky { position: sticky; top: 0; }
+.green { color: var(--strong); }
 
-video {
-  width: 150%;
-  height: 100%;
-  object-fit: cover;
-  margin-left: var(--xxl);
-}
+.link { font-size: 14px; line-height: 16px; color: var(--foreground); }
+.link:hover { opacity: 1; color: var(--strong); }
 
-img {
-  object-fit: cover;
-    width: 100%;
-    height: 100%;
-}
+.copyright { position: static; flex-shrink: 0; margin-top: auto; padding-top: var(--hg); }
 
-.github {
-  align-items: center;
-}
-.img--header {
-  object-fit: contain;
-    width: 24px;
-    height: 24px;
-}
-
-
-h1, h2, h3, h4, h5, p {
-  margin: 0;
-}
-
-
-
-
-.row {
-  display: flex;
-  flex-direction: row;
-  width: 100%;
-}
-
-.col {
-  display: flex;
-  flex-direction: column;
-  width: 100%;
-}
-
-.wrap {
-  display: flex;
-  flex-wrap: wrap;
-}
-
-.green {
-  color: var(--green);
-}
-
-.link {
-  text-decoration: none;
-  color: var(--white);
-  transition: var(--animate);
-  font-family: var(--secondary);
-  font-size: var(--sm);
-}
-
-.sticky {
-  position: sticky;
-  top: 0;
-}
-
-.copyright {
-  position: static;
-  flex-shrink: 0;
-  margin-top: auto;
-  padding-top: var(--hg);
-}
-
-.center {
-  display: flex;
-  align-items: center;
-}
-small {
-  font-size: var(--xs);
-  color: var(--white);
-  font-family: var(--secondary);
-  font-weight: var(--regular);
-  text-align: justify;
-}
-
-.opc {
-
-}
-
-.opc--25 {
-  filter: var(--opacity__25);
-}
-
-.opc--50 {
-  filter: var(--opacity__50);
-}
-
-
-
-
-/* Мобильные (до 576px) */
-@media (max-width: 576px) {
-  header {
-    display: none;
-
-  }
-  footer {
-    padding-left: 0.5rem;
-    padding-right: 0.5rem;
-    width: calc(100% - 1rem);
-  }
-
-}
-
-/* Планшеты (577px–768px) */
-@media (min-width: 577px) and (max-width: 768px) {
-  header {
-    display: none;
-  }
-
-
-  .base {
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-  
-  }
-}
-
-/* Маленькие десктопы (769px–992px) */
-@media (min-width: 769px) and (max-width: 992px) {
-  header {
-    display: none;
-  }
-
-  .base {
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-  
-  }
-
-}
-
-/* Средние десктопы (993px–1336px) */
-@media (min-width: 993px) {
-  .base {
-    width: 100%;
-    display: flex;
-    flex-direction: row;
-  
-  }
-
-
-}
-
-/* Большие десктопы (1400px+) */
-@media (min-width: 1600px) {
-  .base {
-    width: 100%;
-    display: flex;
-    flex-direction: row;
-  
-  }
-
-
-}
+.opc--25 { opacity: .25; }
+.opc--50 { opacity: .5; }
 
 .logo {
-  background-image: url('../img/logo.svg');
-  height: 7.5rem;
-  width: 7.5rem;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: contain;
   display: block;
-}
-
-
-/* Размеры шрифтов */
-.fs__xs {
-  font-size: var(--xs);
-  line-height: var(--xs);
-}
-
-.fs__sm {
-  font-size: var(--sm);
-  line-height: var(--sm);
-}
-
-.fs__md {
-  font-size: var(--md);
-  line-height: var(--md);
-}
-
-.fs__lg {
-  font-size: var(--lg);
-  line-height: var(--lg);
-}
-
-.fs__xl {
-  font-size: var(--xl);
-  line-height: var(--xl);
-}
-
-.fs__xxl {
-  font-size: var(--xxl);
-  line-height: var(--xxl);
-}
-
-/* Жирность шрифтов */
-.fw__rg {
-  font-weight: var(--regular);
-}
-
-.fw__md {
-  font-weight: var(--medium);
-}
-
-.fw__bd {
-  font-weight: var(--bold);
-}
-
-/* Отступы внутренние */
-.pd__xs {
-  padding: var(--xs);
-}
-
-.pd__sm {
-  padding: var(--sm);
-}
-
-.pd__md {
-  padding: var(--md);
-}
-
-.pd__lg {
-  padding: var(--lg);
-}
-
-.pd__xl {
-  padding: var(--xl);
-}
-
-.pd__hg {
-  padding: var(--hg);
-}
-
-.pd__xxl {
-  padding: var(--xxl);
-}
-
-.pd__xs--rgt {
-  padding-right: var(--xs);
-}
-
-.pd__sm--rgt {
-  padding-right: var(--sm);
-}
-
-.pd__md--rgt {
-  padding-right: var(--md);
-}
-
-.pd__lg--rgt {
-  padding-right: var(--lg);
-}
-
-.pd__xl--rgt {
-  padding-right: var(--xl);
-}
-
-.pd__xxl--rgt {
-  padding-right: var(--xxl);
-}
-
-
-.pd__xs--lft {
-  padding-left: var(--xs);
-}
-
-.pd__sm--lft {
-  padding-left: var(--sm);
-}
-
-.pd__md--lft {
-  padding-left: var(--md);
-}
-
-.pd__lg--lft {
-  padding-left: var(--lg);
-}
-
-.pd__xl--lft {
-  padding-left: var(--xl);
-}
-
-.pd__xxl--lft {
-  padding-left: var(--xxl);
-}
-
-.pd__hg--lft {
-  padding-left: var(--hg);
-}
-
-.pd__xs--top {
-  padding-top: var(--xs);
-}
-
-.pd__sm--top {
-  padding-top: var(--sm);
-}
-
-.pd__md--top {
-  padding-top: var(--md);
-}
-
-.pd__lg--top {
-  padding-top: var(--lg);
-}
-
-.pd__xl--top {
-  padding-top: var(--xl);
-}
-
-.pd__xxl--top {
-  padding-top: var(--xxl);
-}
-
-.pd__hg--top {
-  padding-top: var(--hg);
-}
-
-
-.pd__xs--btm {
-  padding-bottom: var(--xs);
-}
-
-.pd__sm--btm {
-  padding-bottom: var(--sm);
-}
-
-.pd__md--btm {
-  padding-bottom: var(--md);
-}
-
-.pd__lg--btm {
-  padding-bottom: var(--lg);
-}
-
-.pd__xl--btm {
-  padding-bottom: var(--xl);
-}
-
-.pd__xxl--btm {
-  padding-bottom: var(--xxl);
-}
-
-.pd__hg--btm {
-  padding-bottom: var(--hg);
-}
-
-/* Отступы внешние */
-.mg__xs {
-  margin: var(--xs);
-}
-
-.mg__sm {
-  margin: var(--sm);
-}
-
-.mg__md {
-  margin: var(--md);
-}
-
-.mg__lg {
-  margin: var(--lg);
-}
-
-.mg__xl {
-  margin: var(--xl);
-}
-
-.mg__xxl {
-  margin: var(--xxl);
-}
-
-.mg__xs--rgt {
-  margin-right: var(--xs);
-}
-
-.mg__sm--rgt {
-  margin-right: var(--sm);
-}
-
-.mg__md--rgt {
-  margin-right: var(--md);
-}
-
-.mg__lg--rgt {
-  margin-right: var(--lg);
-}
-
-.mg__xl--rgt {
-  margin-right: var(--xl);
-}
-
-.mg__xxl--rgt {
-  margin-right: var(--xxl);
-}
-
-.mg__xs--lft {
-  margin-left: var(--xs);
-}
-
-.mg__sm--lft {
-  margin-left: var(--sm);
-}
-
-.mg__md--lft {
-  margin-left: var(--md);
-}
-
-.mg__lg--lft {
-  margin-left: var(--lg);
-}
-
-.mg__xl--lft {
-  margin-left: var(--xl);
-}
-
-.mg__xxl--lft {
-  margin-left: var(--xxl);
-}
-
-.mg__xs--top {
-  margin-top: var(--xs);
-}
-
-.mg__sm--top {
-  margin-top: var(--sm);
-}
-
-.mg__md--top {
-  margin-top: var(--md);
-}
-
-.mg__lg--top {
-  margin-top: var(--lg);
-}
-
-.mg__xl--top {
-  margin-top: var(--xl);
-}
-
-.mg__xxl--top {
-  margin-top: var(--xxl);
-}
-
-.mg__xs--btm {
-  margin-bottom: var(--xs);
-}
-
-.mg__sm--btm {
-  margin-bottom: var(--sm);
-}
-
-.mg__md--btm {
-  margin-bottom: var(--md);
-}
-
-.mg__lg--btm {
-  margin-bottom: var(--lg);
-}
-
-.mg__xl--btm {
-  margin-bottom: var(--xl);
-}
-
-.mg__xxl--btm {
-  margin-bottom: var(--xxl);
-}
-
-/* Сетка */
-.gp {
-}
-
-.gp--zr {
-  gap: var(--zr);
-}
-
-.gp--xs {
-  gap: var(--xs);
-}
-
-.gp--sm {
-  gap: var(--sm);
-}
-
-.gp--md {
-  gap: var(--md);
-}
-
-.gp--lg {
-  gap: var(--lg);
-}
-
-.gp--xl {
-  gap: var(--xl);
-}
-
-.gp--xxl {
-  gap: var(--xxl);
-}
-
-.gp--hg {
-  gap: var(--hg);
+  width: 128px;
+  height: 128px;
+  background: url('../img/logo.svg') center / contain no-repeat;
+}
+
+/* Раскладка страницы: меню 240 px слева, содержимое занимает остаток. */
+.base { display: flex; flex-direction: row; gap: var(--page); width: 100%; }
+@media (max-width: 1023px) {
+  .base { flex-direction: column; }
+}
+
+/* Шкала текста. */
+.fs__xs { font-size: 12px; line-height: 16px; }
+.fs__sm { font-size: 14px; line-height: 16px; }
+.fs__md { font-size: 16px; line-height: 24px; }
+.fs__lg { font-size: 24px; line-height: 32px; }
+.fs__xl { font-size: 32px; line-height: 32px; letter-spacing: var(--tracking-display); }
+.fs__xxl { font-size: 48px; line-height: 56px; letter-spacing: var(--tracking-display); }
+h1.fs__xxl { font-size: 64px; line-height: 64px; letter-spacing: var(--tracking-title); }
+@media (max-width: 1439px) {
+  .fs__xxl { font-size: 32px; line-height: 32px; }
+  h1.fs__xxl { font-size: 48px; line-height: 56px; letter-spacing: var(--tracking-display); }
+}
+@media (max-width: 767px) {
+  .fs__xl, .fs__xxl { font-size: 24px; line-height: 32px; }
+  h1.fs__xxl { font-size: 32px; line-height: 32px; }
+}
+
+.fw__rg { font-weight: var(--regular); }
+.fw__md { font-weight: var(--medium); }
+.fw__bd { font-weight: var(--bold); }
+
+/* Отступы из ряда. */
+.pd__xs { padding: var(--xs); }
+.pd__sm { padding: var(--sm); }
+.pd__md { padding: var(--md); }
+.pd__lg { padding: var(--lg); }
+.pd__xl { padding: var(--xl); }
+.pd__xxl { padding: var(--xxl); }
+.pd__hg { padding: var(--hg); }
+
+.mg__xs--btm { margin-bottom: var(--xs); }
+.mg__sm--btm { margin-bottom: var(--sm); }
+.mg__md--btm { margin-bottom: var(--md); }
+.mg__lg--btm { margin-bottom: var(--lg); }
+.mg__xl--btm { margin-bottom: var(--xl); }
+
+.gp--zr { gap: var(--zr); }
+.gp--xs { gap: var(--xs); }
+.gp--sm { gap: var(--sm); }
+.gp--md { gap: var(--md); }
+.gp--lg { gap: var(--lg); }
+.gp--xl { gap: var(--xl); }
+.gp--xxl { gap: var(--xxl); }
+.gp--hg { gap: var(--hg); }
+
+/* Блоки появляются по очереди: подъём на 16 px на пружине. */
+.animate-sequential-item { opacity: 1; transform: none; }
+.js .animate-sequential-item {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity var(--duration-slow) var(--ease-ui), transform var(--duration-spring) var(--ease-spring);
+}
+.js .animate-sequential-item.is-visible { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .js .animate-sequential-item { opacity: 1; transform: none; transition: none; }
 }

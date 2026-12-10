@@ -9,9 +9,9 @@
     <meta property="og:type" content="website">
     <meta property="og:locale" content="ru_RU">
     <meta property="og:locale:alternate" content="en_US">
-    <meta property="og:site_name" content="John Larckin — Product Designer &amp; Engineer">
-    <meta property="og:title" content="Проектирую и запускаю цифровые продукты">
-    <meta property="og:description" content="Product Designer &amp; Engineer со специализацией в Speech AI: UX/UI, full-stack разработка, AI-дубляж, ASR/TTS, voice agents и прикладной ML.">
+    <meta property="og:site_name" content="Разработчик ИИ-моделей John Larckin">
+    <meta property="og:title" content="Эффективная рабочая коммуникация | Говорю на языке клиента">
+    <meta property="og:description" content="Понимаю задачи с первого брифа, минимум переделок, максимум результата. Языковые, речевые и предсказательные модели, модели для изображений и видео.">
     <meta property="og:image" content="https://johnlarckin.com/static/img/preview.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -23,25 +23,26 @@
     <link rel="alternate" hreflang="x-default" href="https://johnlarckin.com/">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Проектирую и запускаю цифровые продукты">
-    <meta name="twitter:description" content="UX/UI, full-stack разработка, AI-дубляж, ASR/TTS, voice agents и прикладной ML — от идеи до production.">
+    <meta name="twitter:title" content="Эффективная рабочая коммуникация | Говорю на языке клиента">
+    <meta name="twitter:description" content="Понимаю задачи с первого брифа, минимум переделок, максимум результата. Языковые, речевые и предсказательные модели, модели для изображений и видео.">
     <meta name="twitter:image" content="https://johnlarckin.com/static/img/preview.png">
-    <meta name="description" content="John Larckin — Product Designer &amp; Engineer: UX/UI, full-stack разработка, Speech AI, AI-дубляж, ASR/TTS, voice agents и прикладной ML.">
+    <meta name="description" content="Понимаю задачи с первого брифа, минимум переделок, максимум результата. Языковые, речевые и предсказательные модели, модели для изображений и видео.">
 
-    <link rel="stylesheet" href="/static/css/global.css">
-    <link rel="stylesheet" href="/static/css/grid.css">
-    <link rel="stylesheet" href="/static/css/card.css">
-    <link rel="stylesheet" href="/static/css/container.css">
-    <link rel="stylesheet" href="/static/css/hero.css">
-    <link rel="stylesheet" href="/static/css/side.css">
-    <link rel="stylesheet" href="/static/css/fonts.css">
-    <link rel="stylesheet" href="/static/css/header.css">
-    <link rel="stylesheet" href="/static/css/faq.css">
-    <link rel="stylesheet" href="/static/css/footer.css">
-    <link rel="stylesheet" href="/static/css/ui.css">
+    <link rel="stylesheet" href="/static/css/global.css?v=3">
+    <link rel="stylesheet" href="/static/css/grid.css?v=2">
+    <link rel="stylesheet" href="/static/css/card.css?v=2">
+    <link rel="stylesheet" href="/static/css/container.css?v=2">
+    <link rel="stylesheet" href="/static/css/hero.css?v=3">
+    <link rel="stylesheet" href="/static/css/side.css?v=2">
+    <link rel="stylesheet" href="/static/css/fonts.css?v=2">
+    <link rel="stylesheet" href="/static/css/header.css?v=2">
+    <link rel="stylesheet" href="/static/css/faq.css?v=3">
+    <link rel="stylesheet" href="/static/css/footer.css?v=2">
+    <link rel="stylesheet" href="/static/css/ui.css?v=2">
+        <link rel="stylesheet" href="/static/css/icons.css?v=13">
     <link rel="icon" href="/static/img/jl.svg" type="image/svg+xml">
 
-    <title>John Larckin — Product Designer &amp; Engineer</title>
+    <title>Разработчик ИИ-моделей John Larckin</title>
 
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-5LXL8R4MPF"></script>
@@ -72,52 +73,6 @@
         html.lenis { height: auto; }
         .lenis.lenis-smooth { scroll-behavior: auto !important; }
         .lenis.lenis-stopping iframe { pointer-events: none; }
-
-        /* --- Стили для ПОСЛЕДОВАТЕЛЬНОЙ анимации КАЖДОГО элемента --- */
-        .animate-sequential-item {
-            opacity: 1;
-            transform: none;
-        }
-        .js .animate-sequential-item {
-            opacity: 0;
-            transform: translateY(30px);
-            transition: opacity 0.8s ease-out, transform 0.8s ease-out; /* Плавный переход */
-            will-change: opacity, transform;
-        }
-        .js .animate-sequential-item.is-visible {
-            opacity: 1; /* Становится видимым */
-            transform: translateY(0); /* Возвращается на место */
-        }
-        @media (prefers-reduced-motion: reduce) {
-            .js .animate-sequential-item {
-                opacity: 1;
-                transform: none;
-                transition: none;
-            }
-        }
-        /* --- Конец стилей анимации --- */
-
-        /* Стиль для активной ссылки в меню */
-        header.web nav a.link.active {
-            opacity: 1 !important;
-            color: var(--green) !important;
-        }
-        header.web nav a.link.active .nav-link-bar {
-            height: 1em;
-        }
-        /* Стили палочки */
-        header.web nav a.link { display: flex; align-items: center; position: relative; transition: opacity 0.3s ease, color 0.3s ease; }
-        .nav-link-bar { display: inline-block; width: 2px; height: 0; background-color: var(--green); margin-right: 8px; transition: height 0.4s ease-out; will-change: height; }
-        header.web nav a.link:hover .nav-link-bar { height: 1em; }
-        header.web nav a.link:hover { opacity: 1; color: var(--green); }
-        header.web nav a.link.opc:not(.opc--50) { opacity: 1; }
-        .nav-link-text { display: inline-block; }
-
-        /* Стили для переключателя языков */
-        .language-switcher { position: fixed; top: 20px; right: 20px; z-index: 1000; background: rgba(0, 0, 0, 0.5); backdrop-filter: blur(5px); padding: 5px; border-radius: 5px; border: 1px solid rgba(255, 255, 255, 0.1); }
-        .language-switcher a { text-decoration: none; padding: 5px 8px; color: #ccc; font-weight: bold; text-transform: uppercase; font-size: var(--xs); transition: color 0.2s ease; }
-        .language-switcher a:hover { color: #fff; }
-        .language-switcher a.active { color: #FFFFFF; pointer-events: none; cursor: default; }
     </style>
 
 </head>
@@ -146,7 +101,7 @@
         <!-- Верхняя часть: Лого и Заголовок -->
         <div class="col gp gp--lg">
             <a class="logo" href="/" aria-label="John Larckin — на главную"></a>
-            <p class="title fs__lg">Продукт. Код. <span class="underline green">Запуск.</span></p>
+            <p class="title fs__lg">ИИ — <span class="underline green">как надо.</span></p>
         </div>
 
         <!-- Средняя часть: Навигация и Кнопки -->
@@ -154,41 +109,41 @@
             <!-- Навигационные ссылки -->
             <nav class="col gp gp--xs">
                 <a class="link opc opc--50 anmt" href="#services">
-                    <span class="nav-link-bar"></span><span class="nav-link-text">Возможности</span>
+                    <span class="nav-link-bar"></span><span class="nav-link-text">Делаю</span>
                 </a>
                 <a class="link opc opc--50 anmt" href="#principles">
-                    <span class="nav-link-bar"></span><span class="nav-link-text">Как работаю</span>
+                    <span class="nav-link-bar"></span><span class="nav-link-text">Правила поведения</span>
                 </a>
                 <a class="link opc anmt" href="#cases">
-                    <span class="nav-link-bar"></span><span class="nav-link-text"><span class="green">Кейсы</span></span>
+                    <span class="nav-link-bar"></span><span class="nav-link-text"><span class="green">Техдиректору</span></span>
                 </a>
                 <a class="link opc opc--50 anmt" href="#design-system">
-                    <span class="nav-link-bar"></span><span class="nav-link-text">Система</span>
+                    <span class="nav-link-bar"></span><span class="nav-link-text">ИИ-системы</span>
                 </a>
                 <a class="link opc opc--50 anmt" href="#approach">
-                    <span class="nav-link-bar"></span><span class="nav-link-text">Процесс</span>
+                    <span class="nav-link-bar"></span><span class="nav-link-text">Подход к ИИ</span>
                 </a>
                 <a class="link opc opc--50 anmt" href="#development-principles">
-                    <span class="nav-link-bar"></span><span class="nav-link-text">Разработка</span>
+                    <span class="nav-link-bar"></span><span class="nav-link-text">Принципы разработки</span>
                 </a>
                 <a class="link opc opc--50 anmt" href="#industries">
-                    <span class="nav-link-bar"></span><span class="nav-link-text">Типы продуктов</span>
+                    <span class="nav-link-bar"></span><span class="nav-link-text">Отрасли</span>
                 </a>
                 <a class="link opc opc--50 anmt" href="#expertise">
-                    <span class="nav-link-bar"></span><span class="nav-link-text">Опыт</span>
+                    <span class="nav-link-bar"></span><span class="nav-link-text">Экспертиза</span>
                 </a>
                 <a class="link opc opc--50 anmt" href="#standards">
-                    <span class="nav-link-bar"></span><span class="nav-link-text">Передача</span>
+                    <span class="nav-link-bar"></span><span class="nav-link-text">Документация</span>
                 </a>
                 <a class="link opc anmt" href="#faq">
-                    <span class="nav-link-bar"></span><span class="nav-link-text"><span class="green">Связаться</span></span>
+                    <span class="nav-link-bar"></span><span class="nav-link-text"><span class="green">Руководителю</span></span>
                 </a>
             </nav>
 
             <!-- Кнопки -->
             <div class="col gp gp--xs">
-                <a href="https://t.me/johnlarckin" class="btn btn--blue">Обсудить проект</a>
-                <a href="#cases" class="btn btn--blk">Смотреть кейсы</a>
+                <a href="https://t.me/johnlarckin" class="btn btn--blue">Написать в Telegram</a>
+                <a href="#cases" class="btn btn--blk">Смотреть проекты</a>
             </div>
         </div>
 
@@ -197,14 +152,14 @@
             <div class="col gp gp--md mg mg__lg--btm">
                 <div class="col gp gp--xs">
                     <span class="title fs__xs fw__md opc opc--75">©2026 John Larckin.</span>
-                    <small class="opc opc--25">Проектирую, собираю и запускаю цифровые продукты. Ташкент, UTC+5. Работаю удалённо.</small>
+                    <small class="opc opc--25">Разрабатываю модели и ИИ-системы для бизнеса. Ташкент, UTC+5. Работаю удалённо.</small>
                 </div>
                 <div class="col gp gp--xs">
                     <div class="row gp gp--xs github">
                         <img class="img--header" src="/static/img/soc6.svg" alt="GitHub icon">
                         <a href="https://github.com/johnlarckin/johnlarckin" class="title fs__xs fw__md opc opc--75">Open GitHub</a>
                     </div>
-                    <span class="subtitle fs__xs fw__md opc opc--75">Обновлено 31.07.2026</span>
+                    <span class="subtitle fs__xs fw__md opc opc--75">Обновлено 10.12.2026</span>
                 </div>
             </div>
         </div>
@@ -217,17 +172,17 @@
 <header class="mobile">
     <div class="row gp gp--hg center">
         <a class="logo" href="/" aria-label="John Larckin — на главную"></a>
-        <p class="title fs__lg">Продукт. Код. <span class="underline green">Запуск.</span></p>
+        <p class="title fs__lg">ИИ — <span class="underline green">как надо.</span></p>
     </div>
 
 
 </header>
         </div>
 
-        <div class="bside--base gp gp--xs">
+        <div class="bside--base gp gp--md">
 
 
-    <main class="gp gp--xs">
+    <main class="gp gp--md">
 
         <!-- Контейнер для последовательной анимации -->
         <section class="container gp gp--xs sequential-container" id="services">
@@ -238,9 +193,9 @@
                         <div class="aside aside--hero pd pd__hg">
                             <div class="col gp gp--xs">
                                 <!-- Элемент для последовательной анимации -->
-                                <h1 class="title fs__xxl fw__bd animate-sequential-item">Создаю цифровые продукты целиком. <span class="underline green">От идеи — до работающего кода.</span></h1>
+                                <h1 class="title fs__xxl fw__bd animate-sequential-item">Эффективная рабочая коммуникация. <span class="underline green">Говорю на языке клиента.</span></h1>
                                 <!-- Элемент для последовательной анимации -->
-                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Соединяю продуктовый дизайн и инженерную реализацию: UX/UI, frontend, backend и production. Отдельная специализация — Speech AI, мультиязычный дубляж и анализ разговоров.</p>
+                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Понимаю задачи с первого брифа, минимум переделок, максимум результата.</p>
                             </div>
                         </div>
 
@@ -257,15 +212,20 @@
                         <div class="aside--card pd pd__xl">
                             <div class="col gp gp--sm">
                                 <!-- Элемент для последовательной анимации -->
-                                <h2 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Продукт и <span class="underline green">UX.</span></h2>
+                                <h2 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Языковые <span class="underline green">модели.</span></h2>
                                  <!-- Элемент для последовательной анимации -->
-                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Разбираю задачу, пользовательские сценарии и ограничения. Превращаю требования в понятную архитектуру и проверяемый прототип.</p>
+                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Комплексные решения для текста, документов и знаний компании: собственные модели и цепочки из готовых.</p>
                             </div>
                         </div>
 
                         <div class="bside--card">
                              <!-- Элемент для последовательной анимации -->
-                            <div class="icon animate-sequential-item"><img src="/static/img/saas.svg" alt="" aria-hidden="true"></div>
+                            <div class="icon icon--svg animate-sequential-item"><svg class="micon micon--lang" data-colour="green" viewBox="0 0 1080 1080" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="lm-vfade" x1="0" y1="0" x2="0" y2="1080" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<path d="M24.4991 0L24.4991 1080M48.4992 0L48.4991 1080M72.4992 0L72.4992 1080M96.4993 0L96.4992 1080M120.499 0L120.499 1080M144.499 0L144.499 1080M168.499 0L168.499 1080M192.499 0L192.499 1080M216.499 0L216.499 1080M240.5 0L240.499 1080M264.5 0L264.5 1080M288.5 0L288.5 1080M312.5 0L312.5 1080M336.5 0L336.5 1080M360.5 0L360.5 1080M384.5 0L384.5 1080M408.5 0L408.5 1080M432.5 0L432.5 1080M456.5 0L456.5 1080M480.5 0L480.5 1080M504.5 0L504.5 1080M528.5 0L528.5 1080M552.5 0L552.5 1080M576.5 0L576.5 1080M600.5 0L600.5 1080M624.5 0L624.5 1080M648.501 0L648.5 1080M672.501 0L672.501 1080M696.501 0L696.501 1080M720.501 0L720.501 1080M744.501 0L744.501 1080M768.501 0L768.501 1080M792.501 0L792.501 1080M816.501 0L816.501 1080M840.501 0L840.501 1080M864.501 0L864.501 1080M888.501 0L888.501 1080M912.501 0L912.501 1080M936.501 0L936.501 1080M960.501 0L960.501 1080M984.501 0L984.501 1080M1008.5 0L1008.5 1080M1032.5 0V1080M1080 36.499L0 36.4989M1080 60.4991L0 60.499M1080 84.4991L0 84.499M1080 108.499L0 108.499M1080 132.499L0 132.499M1080 156.499L0 156.499M1080 180.499L0 180.499M1080 204.499L0 204.499M1080 228.499L0 228.499M1080 252.499L0 252.499M1080 276.5L0 276.499M1080 300.5L0 300.499M1080 324.5L0 324.5M1080 348.5L0 348.5M1080 372.5L0 372.5M1080 396.5L0 396.5M1080 420.5L0 420.5M1080 444.5L0 444.5M1080 468.5L0 468.5M1080 492.5L0 492.5M1080 516.5L0 516.5M1080 540.5L0 540.5M1080 564.5L0 564.5M1080 588.5L0 588.5M1080 612.5L0 612.5M1080 636.5L0 636.5M1080 660.5L0 660.5M1080 684.5L0 684.5M1080 708.501L0 708.5M1080 732.501L0 732.501M1080 756.501L0 756.501M1080 780.501L0 780.501M1080 804.501L0 804.501M1080 828.501L0 828.501M1080 852.501L0 852.501M1080 876.501L0 876.501M1080 900.501L0 900.501M1080 924.501L0 924.501M1080 948.501L0 948.501M1080 972.501L0 972.501M1080 996.501L0 996.501M1080 1020.5L0 1020.5M1080 1044.5L0 1044.5" stroke="url(#lm-vfade)" stroke-opacity=".15"/>
+</svg></div>
                         </div>
                     </div>
 
@@ -273,12 +233,17 @@
                     <div class="card gp gp--lg sequential-container">
                         <div class="aside--card pd pd__xl">
                             <div class="col gp gp--sm">
-                                <h2 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Full-stack <span class="underline green">разработка.</span></h2>
-                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Собираю адаптивный frontend, API и бизнес-логику, подключаю внешние сервисы, обработку данных и файлов, готовлю продукт к релизу.</p>
+                                <h2 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Речевые <span class="underline green">модели.</span></h2>
+                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Модели, которые понимают живую речь и говорят сами, предусматриваю широкий спектр языков и сценариев разговора.</p>
                             </div>
                         </div>
                         <div class="bside--card">
-                            <div class="icon animate-sequential-item"><img src="/static/img/ios.svg" alt="" aria-hidden="true"></div>
+                            <div class="icon icon--svg animate-sequential-item"><svg class="micon micon--speech" data-colour="green" viewBox="0 0 1080 1080" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="sm-vfade" x1="0" y1="0" x2="0" y2="1080" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<path d="M24.4991 0L24.4991 1080M48.4992 0L48.4991 1080M72.4992 0L72.4992 1080M96.4993 0L96.4992 1080M120.499 0L120.499 1080M144.499 0L144.499 1080M168.499 0L168.499 1080M192.499 0L192.499 1080M216.499 0L216.499 1080M240.5 0L240.499 1080M264.5 0L264.5 1080M288.5 0L288.5 1080M312.5 0L312.5 1080M336.5 0L336.5 1080M360.5 0L360.5 1080M384.5 0L384.5 1080M408.5 0L408.5 1080M432.5 0L432.5 1080M456.5 0L456.5 1080M480.5 0L480.5 1080M504.5 0L504.5 1080M528.5 0L528.5 1080M552.5 0L552.5 1080M576.5 0L576.5 1080M600.5 0L600.5 1080M624.5 0L624.5 1080M648.501 0L648.5 1080M672.501 0L672.501 1080M696.501 0L696.501 1080M720.501 0L720.501 1080M744.501 0L744.501 1080M768.501 0L768.501 1080M792.501 0L792.501 1080M816.501 0L816.501 1080M840.501 0L840.501 1080M864.501 0L864.501 1080M888.501 0L888.501 1080M912.501 0L912.501 1080M936.501 0L936.501 1080M960.501 0L960.501 1080M984.501 0L984.501 1080M1008.5 0L1008.5 1080M1032.5 0V1080M1080 36.499L0 36.4989M1080 60.4991L0 60.499M1080 84.4991L0 84.499M1080 108.499L0 108.499M1080 132.499L0 132.499M1080 156.499L0 156.499M1080 180.499L0 180.499M1080 204.499L0 204.499M1080 228.499L0 228.499M1080 252.499L0 252.499M1080 276.5L0 276.499M1080 300.5L0 300.499M1080 324.5L0 324.5M1080 348.5L0 348.5M1080 372.5L0 372.5M1080 396.5L0 396.5M1080 420.5L0 420.5M1080 444.5L0 444.5M1080 468.5L0 468.5M1080 492.5L0 492.5M1080 516.5L0 516.5M1080 540.5L0 540.5M1080 564.5L0 564.5M1080 588.5L0 588.5M1080 612.5L0 612.5M1080 636.5L0 636.5M1080 660.5L0 660.5M1080 684.5L0 684.5M1080 708.501L0 708.5M1080 732.501L0 732.501M1080 756.501L0 756.501M1080 780.501L0 780.501M1080 804.501L0 804.501M1080 828.501L0 828.501M1080 852.501L0 852.501M1080 876.501L0 876.501M1080 900.501L0 900.501M1080 924.501L0 924.501M1080 948.501L0 948.501M1080 972.501L0 972.501M1080 996.501L0 996.501M1080 1020.5L0 1020.5M1080 1044.5L0 1044.5" stroke="url(#sm-vfade)" stroke-opacity=".15"/>
+</svg></div>
                         </div>
                     </div>
 
@@ -286,12 +251,17 @@
                     <div class="card gp gp--lg sequential-container">
                         <div class="aside--card pd pd__xl">
                             <div class="col gp gp--sm">
-                                <h2 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Speech AI и <span class="underline green">дубляж.</span></h2>
-                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Строю мультиязычные цепочки ASR → перевод → TTS: сегментацию речи, спикеров, тайминги, генерацию голоса, обработку звука и контроль результата.</p>
+                                <h2 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Модели для <span class="underline green">изображений и видео.</span></h2>
+                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Масштабные решения для работы с изображением; провожу исследования, формулирую концепции и довожу модель до развёртывания.</p>
                             </div>
                         </div>
                         <div class="bside--card">
-                            <div class="icon animate-sequential-item"><img src="/static/img/bluetooth.svg" alt="" aria-hidden="true"></div>
+                            <div class="icon icon--svg animate-sequential-item"><svg class="micon micon--vision" data-colour="green" viewBox="0 0 1080 1080" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="vm-vfade" x1="0" y1="0" x2="0" y2="1080" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<path d="M24.4991 0L24.4991 1080M48.4992 0L48.4991 1080M72.4992 0L72.4992 1080M96.4993 0L96.4992 1080M120.499 0L120.499 1080M144.499 0L144.499 1080M168.499 0L168.499 1080M192.499 0L192.499 1080M216.499 0L216.499 1080M240.5 0L240.499 1080M264.5 0L264.5 1080M288.5 0L288.5 1080M312.5 0L312.5 1080M336.5 0L336.5 1080M360.5 0L360.5 1080M384.5 0L384.5 1080M408.5 0L408.5 1080M432.5 0L432.5 1080M456.5 0L456.5 1080M480.5 0L480.5 1080M504.5 0L504.5 1080M528.5 0L528.5 1080M552.5 0L552.5 1080M576.5 0L576.5 1080M600.5 0L600.5 1080M624.5 0L624.5 1080M648.501 0L648.5 1080M672.501 0L672.501 1080M696.501 0L696.501 1080M720.501 0L720.501 1080M744.501 0L744.501 1080M768.501 0L768.501 1080M792.501 0L792.501 1080M816.501 0L816.501 1080M840.501 0L840.501 1080M864.501 0L864.501 1080M888.501 0L888.501 1080M912.501 0L912.501 1080M936.501 0L936.501 1080M960.501 0L960.501 1080M984.501 0L984.501 1080M1008.5 0L1008.5 1080M1032.5 0V1080M1080 36.499L0 36.4989M1080 60.4991L0 60.499M1080 84.4991L0 84.499M1080 108.499L0 108.499M1080 132.499L0 132.499M1080 156.499L0 156.499M1080 180.499L0 180.499M1080 204.499L0 204.499M1080 228.499L0 228.499M1080 252.499L0 252.499M1080 276.5L0 276.499M1080 300.5L0 300.499M1080 324.5L0 324.5M1080 348.5L0 348.5M1080 372.5L0 372.5M1080 396.5L0 396.5M1080 420.5L0 420.5M1080 444.5L0 444.5M1080 468.5L0 468.5M1080 492.5L0 492.5M1080 516.5L0 516.5M1080 540.5L0 540.5M1080 564.5L0 564.5M1080 588.5L0 588.5M1080 612.5L0 612.5M1080 636.5L0 636.5M1080 660.5L0 660.5M1080 684.5L0 684.5M1080 708.501L0 708.5M1080 732.501L0 732.501M1080 756.501L0 756.501M1080 780.501L0 780.501M1080 804.501L0 804.501M1080 828.501L0 828.501M1080 852.501L0 852.501M1080 876.501L0 876.501M1080 900.501L0 900.501M1080 924.501L0 924.501M1080 948.501L0 948.501M1080 972.501L0 972.501M1080 996.501L0 996.501M1080 1020.5L0 1020.5M1080 1044.5L0 1044.5" stroke="url(#vm-vfade)" stroke-opacity=".15"/>
+</svg></div>
                         </div>
                     </div>
 
@@ -299,12 +269,17 @@
                     <div class="card sequential-container">
                         <div class="aside--card pd pd__xl">
                             <div class="col gp gp--sm">
-                                <h2 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Call intelligence и <span class="underline green">ML.</span></h2>
-                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Превращаю записи разговоров в расшифровки и структурированные сигналы для рабочих процессов; применяю ML там, где есть данные и проверяемый критерий качества.</p>
+                                <h2 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Предсказательные <span class="underline green">модели.</span></h2>
+                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Масштабные решения для прогнозов и оценки рисков на данных компании с учётом отраслевых регламентов заказчика.</p>
                             </div>
                         </div>
                         <div class="bside--card">
-                            <div class="icon animate-sequential-item"><img src="/static/img/info.svg" alt="" aria-hidden="true"></div>
+                            <div class="icon icon--svg animate-sequential-item"><svg class="micon micon--forecast" data-colour="green" viewBox="0 0 1080 1080" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="pm-vfade" x1="0" y1="0" x2="0" y2="1080" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<path d="M24.4991 0L24.4991 1080M48.4992 0L48.4991 1080M72.4992 0L72.4992 1080M96.4993 0L96.4992 1080M120.499 0L120.499 1080M144.499 0L144.499 1080M168.499 0L168.499 1080M192.499 0L192.499 1080M216.499 0L216.499 1080M240.5 0L240.499 1080M264.5 0L264.5 1080M288.5 0L288.5 1080M312.5 0L312.5 1080M336.5 0L336.5 1080M360.5 0L360.5 1080M384.5 0L384.5 1080M408.5 0L408.5 1080M432.5 0L432.5 1080M456.5 0L456.5 1080M480.5 0L480.5 1080M504.5 0L504.5 1080M528.5 0L528.5 1080M552.5 0L552.5 1080M576.5 0L576.5 1080M600.5 0L600.5 1080M624.5 0L624.5 1080M648.501 0L648.5 1080M672.501 0L672.501 1080M696.501 0L696.501 1080M720.501 0L720.501 1080M744.501 0L744.501 1080M768.501 0L768.501 1080M792.501 0L792.501 1080M816.501 0L816.501 1080M840.501 0L840.501 1080M864.501 0L864.501 1080M888.501 0L888.501 1080M912.501 0L912.501 1080M936.501 0L936.501 1080M960.501 0L960.501 1080M984.501 0L984.501 1080M1008.5 0L1008.5 1080M1032.5 0V1080M1080 36.499L0 36.4989M1080 60.4991L0 60.499M1080 84.4991L0 84.499M1080 108.499L0 108.499M1080 132.499L0 132.499M1080 156.499L0 156.499M1080 180.499L0 180.499M1080 204.499L0 204.499M1080 228.499L0 228.499M1080 252.499L0 252.499M1080 276.5L0 276.499M1080 300.5L0 300.499M1080 324.5L0 324.5M1080 348.5L0 348.5M1080 372.5L0 372.5M1080 396.5L0 396.5M1080 420.5L0 420.5M1080 444.5L0 444.5M1080 468.5L0 468.5M1080 492.5L0 492.5M1080 516.5L0 516.5M1080 540.5L0 540.5M1080 564.5L0 564.5M1080 588.5L0 588.5M1080 612.5L0 612.5M1080 636.5L0 636.5M1080 660.5L0 660.5M1080 684.5L0 684.5M1080 708.501L0 708.5M1080 732.501L0 732.501M1080 756.501L0 756.501M1080 780.501L0 780.501M1080 804.501L0 804.501M1080 828.501L0 828.501M1080 852.501L0 852.501M1080 876.501L0 876.501M1080 900.501L0 900.501M1080 924.501L0 924.501M1080 948.501L0 948.501M1080 972.501L0 972.501M1080 996.501L0 996.501M1080 1020.5L0 1020.5M1080 1044.5L0 1044.5" stroke="url(#pm-vfade)" stroke-opacity=".15"/>
+</svg></div>
                         </div>
                     </div>
 
@@ -320,8 +295,8 @@
 
                         <div class="aside aside--hero pd pd__hg">
                             <div class="col gp gp--xs">
-                                <h2 class="title fs__xxl fw__bd animate-sequential-item">Беру ответственность <span class="underline green">за результат, а не только за свой слой.</span></h2>
-                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Сначала уточняю цель и риски, затем показываю прогресс, проверяю решения и довожу их до рабочего состояния.</p>
+                                <h2 class="title fs__xxl fw__bd animate-sequential-item">Ответственность <span class="underline green">и принципиальность.</span></h2>
+                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Признаю ошибки и отстаиваю позицию, ценю объективную обратную связь, применяю только проверенные методы и строго соблюдаю границы своей компетенции.</p>
                             </div>
                         </div>
 
@@ -335,12 +310,17 @@
                     <div class="card sequential-container">
                         <div class="aside--card pd pd__xl">
                             <div class="col gp gp--sm">
-                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Сначала задача, <span class="underline green">потом инструмент.</span></h3>
-                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Выбираю подход под цель продукта, ограничения команды и стоимость дальнейшей поддержки.</p>
+                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Признаю ошибки. <span class="underline green">Отстаиваю позицию.</span></h3>
+                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Признаю ошибки как норму и отстаиваю свою позицию только на основе объективной аргументации.</p>
                             </div>
                         </div>
                         <div class="bside--card">
-                            <div class="icon animate-sequential-item"><img src="/static/img/mistakes.svg" alt="" aria-hidden="true"></div>
+                            <div class="icon icon--svg animate-sequential-item"><svg class="micon" data-fig="mistake" data-colour="green" viewBox="0 0 1080 1080" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="f-mistake-vfade" x1="0" y1="0" x2="0" y2="1080" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<path d="M24.4991 0L24.4991 1080M48.4992 0L48.4991 1080M72.4992 0L72.4992 1080M96.4993 0L96.4992 1080M120.499 0L120.499 1080M144.499 0L144.499 1080M168.499 0L168.499 1080M192.499 0L192.499 1080M216.499 0L216.499 1080M240.5 0L240.499 1080M264.5 0L264.5 1080M288.5 0L288.5 1080M312.5 0L312.5 1080M336.5 0L336.5 1080M360.5 0L360.5 1080M384.5 0L384.5 1080M408.5 0L408.5 1080M432.5 0L432.5 1080M456.5 0L456.5 1080M480.5 0L480.5 1080M504.5 0L504.5 1080M528.5 0L528.5 1080M552.5 0L552.5 1080M576.5 0L576.5 1080M600.5 0L600.5 1080M624.5 0L624.5 1080M648.501 0L648.5 1080M672.501 0L672.501 1080M696.501 0L696.501 1080M720.501 0L720.501 1080M744.501 0L744.501 1080M768.501 0L768.501 1080M792.501 0L792.501 1080M816.501 0L816.501 1080M840.501 0L840.501 1080M864.501 0L864.501 1080M888.501 0L888.501 1080M912.501 0L912.501 1080M936.501 0L936.501 1080M960.501 0L960.501 1080M984.501 0L984.501 1080M1008.5 0L1008.5 1080M1032.5 0V1080M1080 36.499L0 36.4989M1080 60.4991L0 60.499M1080 84.4991L0 84.499M1080 108.499L0 108.499M1080 132.499L0 132.499M1080 156.499L0 156.499M1080 180.499L0 180.499M1080 204.499L0 204.499M1080 228.499L0 228.499M1080 252.499L0 252.499M1080 276.5L0 276.499M1080 300.5L0 300.499M1080 324.5L0 324.5M1080 348.5L0 348.5M1080 372.5L0 372.5M1080 396.5L0 396.5M1080 420.5L0 420.5M1080 444.5L0 444.5M1080 468.5L0 468.5M1080 492.5L0 492.5M1080 516.5L0 516.5M1080 540.5L0 540.5M1080 564.5L0 564.5M1080 588.5L0 588.5M1080 612.5L0 612.5M1080 636.5L0 636.5M1080 660.5L0 660.5M1080 684.5L0 684.5M1080 708.501L0 708.5M1080 732.501L0 732.501M1080 756.501L0 756.501M1080 780.501L0 780.501M1080 804.501L0 804.501M1080 828.501L0 828.501M1080 852.501L0 852.501M1080 876.501L0 876.501M1080 900.501L0 900.501M1080 924.501L0 924.501M1080 948.501L0 948.501M1080 972.501L0 972.501M1080 996.501L0 996.501M1080 1020.5L0 1020.5M1080 1044.5L0 1044.5" stroke="url(#f-mistake-vfade)" stroke-opacity=".15"/>
+</svg></div>
                         </div>
                     </div>
 
@@ -348,12 +328,17 @@
                     <div class="card sequential-container">
                         <div class="aside--card pd pd__xl">
                             <div class="col gp gp--sm">
-                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Работаю <span class="underline green">короткими итерациями.</span></h3>
-                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Показываю промежуточный результат, собираю обратную связь и корректирую направление до дорогой реализации.</p>
+                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Ценю <span class="underline green">комментарии.</span></h3>
+                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Принимаю конструктивную критику для постоянного совершенствования своих рабочих процессов.</p>
                             </div>
                         </div>
                         <div class="bside--card">
-                            <div class="icon animate-sequential-item"><img src="/static/img/comments.svg" alt="" aria-hidden="true"></div>
+                            <div class="icon icon--svg animate-sequential-item"><svg class="micon" data-fig="comments" data-colour="green" viewBox="0 0 1080 1080" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="f-comments-vfade" x1="0" y1="0" x2="0" y2="1080" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<path d="M24.4991 0L24.4991 1080M48.4992 0L48.4991 1080M72.4992 0L72.4992 1080M96.4993 0L96.4992 1080M120.499 0L120.499 1080M144.499 0L144.499 1080M168.499 0L168.499 1080M192.499 0L192.499 1080M216.499 0L216.499 1080M240.5 0L240.499 1080M264.5 0L264.5 1080M288.5 0L288.5 1080M312.5 0L312.5 1080M336.5 0L336.5 1080M360.5 0L360.5 1080M384.5 0L384.5 1080M408.5 0L408.5 1080M432.5 0L432.5 1080M456.5 0L456.5 1080M480.5 0L480.5 1080M504.5 0L504.5 1080M528.5 0L528.5 1080M552.5 0L552.5 1080M576.5 0L576.5 1080M600.5 0L600.5 1080M624.5 0L624.5 1080M648.501 0L648.5 1080M672.501 0L672.501 1080M696.501 0L696.501 1080M720.501 0L720.501 1080M744.501 0L744.501 1080M768.501 0L768.501 1080M792.501 0L792.501 1080M816.501 0L816.501 1080M840.501 0L840.501 1080M864.501 0L864.501 1080M888.501 0L888.501 1080M912.501 0L912.501 1080M936.501 0L936.501 1080M960.501 0L960.501 1080M984.501 0L984.501 1080M1008.5 0L1008.5 1080M1032.5 0V1080M1080 36.499L0 36.4989M1080 60.4991L0 60.499M1080 84.4991L0 84.499M1080 108.499L0 108.499M1080 132.499L0 132.499M1080 156.499L0 156.499M1080 180.499L0 180.499M1080 204.499L0 204.499M1080 228.499L0 228.499M1080 252.499L0 252.499M1080 276.5L0 276.499M1080 300.5L0 300.499M1080 324.5L0 324.5M1080 348.5L0 348.5M1080 372.5L0 372.5M1080 396.5L0 396.5M1080 420.5L0 420.5M1080 444.5L0 444.5M1080 468.5L0 468.5M1080 492.5L0 492.5M1080 516.5L0 516.5M1080 540.5L0 540.5M1080 564.5L0 564.5M1080 588.5L0 588.5M1080 612.5L0 612.5M1080 636.5L0 636.5M1080 660.5L0 660.5M1080 684.5L0 684.5M1080 708.501L0 708.5M1080 732.501L0 732.501M1080 756.501L0 756.501M1080 780.501L0 780.501M1080 804.501L0 804.501M1080 828.501L0 828.501M1080 852.501L0 852.501M1080 876.501L0 876.501M1080 900.501L0 900.501M1080 924.501L0 924.501M1080 948.501L0 948.501M1080 972.501L0 972.501M1080 996.501L0 996.501M1080 1020.5L0 1020.5M1080 1044.5L0 1044.5" stroke="url(#f-comments-vfade)" stroke-opacity=".15"/>
+</svg></div>
                         </div>
                     </div>
 
@@ -361,12 +346,17 @@
                     <div class="card sequential-container">
                         <div class="aside--card pd pd__xl">
                             <div class="col gp gp--sm">
-                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Аргументы <span class="underline green">вместо вкусовщины.</span></h3>
-                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Объясняю решения через сценарии, данные, технические ограничения и ожидаемый эффект.</p>
+                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Прозрачен в работе, <span class="underline green">корректен в отношениях.</span></h3>
+                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Признаю компетенции коллег, уважаю экспертизу действующих специалистов.</p>
                             </div>
                         </div>
                         <div class="bside--card">
-                            <div class="icon animate-sequential-item"><img src="/static/img/bullshit.svg" alt="" aria-hidden="true"></div>
+                            <div class="icon icon--svg animate-sequential-item"><svg class="micon" data-fig="glass" data-colour="green" viewBox="0 0 1080 1080" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="f-glass-vfade" x1="0" y1="0" x2="0" y2="1080" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<path d="M24.4991 0L24.4991 1080M48.4992 0L48.4991 1080M72.4992 0L72.4992 1080M96.4993 0L96.4992 1080M120.499 0L120.499 1080M144.499 0L144.499 1080M168.499 0L168.499 1080M192.499 0L192.499 1080M216.499 0L216.499 1080M240.5 0L240.499 1080M264.5 0L264.5 1080M288.5 0L288.5 1080M312.5 0L312.5 1080M336.5 0L336.5 1080M360.5 0L360.5 1080M384.5 0L384.5 1080M408.5 0L408.5 1080M432.5 0L432.5 1080M456.5 0L456.5 1080M480.5 0L480.5 1080M504.5 0L504.5 1080M528.5 0L528.5 1080M552.5 0L552.5 1080M576.5 0L576.5 1080M600.5 0L600.5 1080M624.5 0L624.5 1080M648.501 0L648.5 1080M672.501 0L672.501 1080M696.501 0L696.501 1080M720.501 0L720.501 1080M744.501 0L744.501 1080M768.501 0L768.501 1080M792.501 0L792.501 1080M816.501 0L816.501 1080M840.501 0L840.501 1080M864.501 0L864.501 1080M888.501 0L888.501 1080M912.501 0L912.501 1080M936.501 0L936.501 1080M960.501 0L960.501 1080M984.501 0L984.501 1080M1008.5 0L1008.5 1080M1032.5 0V1080M1080 36.499L0 36.4989M1080 60.4991L0 60.499M1080 84.4991L0 84.499M1080 108.499L0 108.499M1080 132.499L0 132.499M1080 156.499L0 156.499M1080 180.499L0 180.499M1080 204.499L0 204.499M1080 228.499L0 228.499M1080 252.499L0 252.499M1080 276.5L0 276.499M1080 300.5L0 300.499M1080 324.5L0 324.5M1080 348.5L0 348.5M1080 372.5L0 372.5M1080 396.5L0 396.5M1080 420.5L0 420.5M1080 444.5L0 444.5M1080 468.5L0 468.5M1080 492.5L0 492.5M1080 516.5L0 516.5M1080 540.5L0 540.5M1080 564.5L0 564.5M1080 588.5L0 588.5M1080 612.5L0 612.5M1080 636.5L0 636.5M1080 660.5L0 660.5M1080 684.5L0 684.5M1080 708.501L0 708.5M1080 732.501L0 732.501M1080 756.501L0 756.501M1080 780.501L0 780.501M1080 804.501L0 804.501M1080 828.501L0 828.501M1080 852.501L0 852.501M1080 876.501L0 876.501M1080 900.501L0 900.501M1080 924.501L0 924.501M1080 948.501L0 948.501M1080 972.501L0 972.501M1080 996.501L0 996.501M1080 1020.5L0 1020.5M1080 1044.5L0 1044.5" stroke="url(#f-glass-vfade)" stroke-opacity=".15"/>
+</svg></div>
                         </div>
                     </div>
 
@@ -374,12 +364,17 @@
                     <div class="card sequential-container">
                         <div class="aside--card pd pd__xl">
                             <div class="col gp gp--sm">
-                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Говорю о рисках <span class="underline green">прямо.</span></h3>
-                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Не скрываю ошибки и неопределённость. Если нужна дополнительная экспертиза, обозначаю это заранее.</p>
+                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">ИИ — мой фокус, <span class="underline green">границы — мой принцип.</span></h3>
+                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Соблюдаю профессиональные границы и фокусируюсь исключительно на задачах ИИ.</p>
                             </div>
                         </div>
                         <div class="bside--card">
-                            <div class="icon animate-sequential-item"><img src="/static/img/bla.svg" alt="" aria-hidden="true"></div>
+                            <div class="icon icon--svg animate-sequential-item"><svg class="micon" data-fig="focus" data-colour="green" viewBox="0 0 1080 1080" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="f-focus-vfade" x1="0" y1="0" x2="0" y2="1080" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<path d="M24.4991 0L24.4991 1080M48.4992 0L48.4991 1080M72.4992 0L72.4992 1080M96.4993 0L96.4992 1080M120.499 0L120.499 1080M144.499 0L144.499 1080M168.499 0L168.499 1080M192.499 0L192.499 1080M216.499 0L216.499 1080M240.5 0L240.499 1080M264.5 0L264.5 1080M288.5 0L288.5 1080M312.5 0L312.5 1080M336.5 0L336.5 1080M360.5 0L360.5 1080M384.5 0L384.5 1080M408.5 0L408.5 1080M432.5 0L432.5 1080M456.5 0L456.5 1080M480.5 0L480.5 1080M504.5 0L504.5 1080M528.5 0L528.5 1080M552.5 0L552.5 1080M576.5 0L576.5 1080M600.5 0L600.5 1080M624.5 0L624.5 1080M648.501 0L648.5 1080M672.501 0L672.501 1080M696.501 0L696.501 1080M720.501 0L720.501 1080M744.501 0L744.501 1080M768.501 0L768.501 1080M792.501 0L792.501 1080M816.501 0L816.501 1080M840.501 0L840.501 1080M864.501 0L864.501 1080M888.501 0L888.501 1080M912.501 0L912.501 1080M936.501 0L936.501 1080M960.501 0L960.501 1080M984.501 0L984.501 1080M1008.5 0L1008.5 1080M1032.5 0V1080M1080 36.499L0 36.4989M1080 60.4991L0 60.499M1080 84.4991L0 84.499M1080 108.499L0 108.499M1080 132.499L0 132.499M1080 156.499L0 156.499M1080 180.499L0 180.499M1080 204.499L0 204.499M1080 228.499L0 228.499M1080 252.499L0 252.499M1080 276.5L0 276.499M1080 300.5L0 300.499M1080 324.5L0 324.5M1080 348.5L0 348.5M1080 372.5L0 372.5M1080 396.5L0 396.5M1080 420.5L0 420.5M1080 444.5L0 444.5M1080 468.5L0 468.5M1080 492.5L0 492.5M1080 516.5L0 516.5M1080 540.5L0 540.5M1080 564.5L0 564.5M1080 588.5L0 588.5M1080 612.5L0 612.5M1080 636.5L0 636.5M1080 660.5L0 660.5M1080 684.5L0 684.5M1080 708.501L0 708.5M1080 732.501L0 732.501M1080 756.501L0 756.501M1080 780.501L0 780.501M1080 804.501L0 804.501M1080 828.501L0 828.501M1080 852.501L0 852.501M1080 876.501L0 876.501M1080 900.501L0 900.501M1080 924.501L0 924.501M1080 948.501L0 948.501M1080 972.501L0 972.501M1080 996.501L0 996.501M1080 1020.5L0 1020.5M1080 1044.5L0 1044.5" stroke="url(#f-focus-vfade)" stroke-opacity=".15"/>
+</svg></div>
                         </div>
                     </div>
 
@@ -395,8 +390,8 @@
 
                     <div class="aside aside--hero pd pd__hg">
                         <div class="col gp gp--xs">
-                            <h2 class="title fs__xxl fw__bd animate-sequential-item">Продукты и <span class="underline green">инженерные контуры.</span></h2>
-                            <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Два сквозных инженерных продукта и два открытых интерфейсных кейса. Показываю не только экран, но и систему за ним: сервисы, AI-пайплайн, контроль качества и путь до рабочего результата.</p>
+                            <h2 class="title fs__xxl fw__bd animate-sequential-item">Рабочие <span class="underline green">проекты.</span></h2>
+                            <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Ниже представлен короткий список для подтверждения навыков и компетенций.</p>
                         </div>
                     </div>
 
@@ -410,13 +405,13 @@
                 <article class="case sequential-container">
                     <div class="aside--card pd pd__xl">
                         <div class="col gp gp--sm">
-                            <p class="subtitle fs__xs fw__md opc opc--50 animate-sequential-item">Активная разработка · закрытый репозиторий</p>
-                            <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Dubbit — мультиязычный AI-дубляж.</h3>
-                            <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">End-to-end система для видео: WhisperX распознаёт и размечает речь, перевод сохраняет контекст, TTS создаёт голосовые варианты, а пайплайн проверяет тайминги, обрабатывает звук и собирает финальное видео.</p>
+                            <p class="subtitle fs__xs fw__md opc opc--50 animate-sequential-item">Активная разработка · закрытый проект</p>
+                            <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Dubbit — перевод и озвучка видео.</h3>
+                            <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Система для выпуска роликов на других языках: распознаёт речь, переводит, озвучивает и собирает видео.</p>
                         </div>
                     </div>
                     <div class="bside--card">
-                        <div class="icon animate-sequential-item"><img src="/static/img/case-dubbit.svg" alt="Схема пайплайна Dubbit: ASR, перевод, TTS и финальная сборка" loading="lazy" decoding="async"></div>
+                        <div class="icon animate-sequential-item"><img src="/static/img/case-dubbit.svg" alt="Схема Dubbit: распознавание, перевод, озвучка и сборка видео" loading="lazy" decoding="async"></div>
                     </div>
                 </article>
 
@@ -424,41 +419,51 @@
                 <article class="case sequential-container">
                     <div class="aside--card pd pd__xl">
                         <div class="col gp gp--sm">
-                            <p class="subtitle fs__xs fw__md opc opc--50 animate-sequential-item">Рабочая система · закрытый репозиторий</p>
-                            <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">CallPro — операции, телефония и ML.</h3>
-                            <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Платформа объединяет web, backend, mobile, роли, кампании, IVR и AI dialer. Отдельные контуры анализируют звонки и эмоции; экспериментальные CatBoost-модули оценивают promise, recovery и подходящее время звонка.</p>
+                            <p class="subtitle fs__xs fw__md opc opc--50 animate-sequential-item">Рабочая система · закрытый проект</p>
+                            <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">CallPro — платформа для колл-центра.</h3>
+                            <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Система для управления операторами, кампаниями и звонками с разбором каждого разговора.</p>
                         </div>
                     </div>
                     <div class="bside--card">
-                        <div class="icon animate-sequential-item"><img src="/static/img/case-callpro.svg" alt="Схема CallPro: web, backend, mobile, телефония и ML-сервисы" loading="lazy" decoding="async"></div>
+                        <div class="icon animate-sequential-item"><img src="/static/img/case-callpro.svg" alt="Схема CallPro: кабинет, приложение, телефония и разбор разговоров" loading="lazy" decoding="async"></div>
                     </div>
                 </article>
 
                 <!-- Элемент для последовательной анимации -->
-                <a href="https://www.figma.com/design/Wxq7lPZAYENXSmqTzWZANe/Safa-App---Behance---Website?node-id=359-5717&t=N6pWTBXQaxeRRw7G-1" class="case sequential-container">
+                <a href="#faq" class="case sequential-container">
                     <div class="aside--card pd pd__xl">
                         <div class="col gp gp--sm">
-                            <p class="subtitle fs__xs fw__md opc opc--50 animate-sequential-item">Открытый интерфейсный кейс · Figma</p>
-                            <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">SAFA — знакомства с учётом ценностей.</h3>
-                            <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Концепция мобильного продукта: анкета, поиск, совпадения и коммуникация между пользователями.</p>
+                            <p class="subtitle fs__xs fw__md opc opc--50 animate-sequential-item">Своя модель · в разработке</p>
+                            <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Алина — голосовая модель на узбекском.</h3>
+                            <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Модель для телефонных разговоров на узбекском языке, обученная под одну задачу.</p>
                         </div>
                     </div>
                     <div class="bside--card">
-                        <div class="icon animate-sequential-item"><img src="/static/img/safa.png" alt="Интерфейс мобильного продукта SAFA" loading="lazy" decoding="async"></div>
+                        <div class="icon icon--svg animate-sequential-item"><svg class="micon" data-fig="alina" data-colour="green" viewBox="0 0 1080 1080" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="f-alina-vfade" x1="0" y1="0" x2="0" y2="1080" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<path d="M24.4991 0L24.4991 1080M48.4992 0L48.4991 1080M72.4992 0L72.4992 1080M96.4993 0L96.4992 1080M120.499 0L120.499 1080M144.499 0L144.499 1080M168.499 0L168.499 1080M192.499 0L192.499 1080M216.499 0L216.499 1080M240.5 0L240.499 1080M264.5 0L264.5 1080M288.5 0L288.5 1080M312.5 0L312.5 1080M336.5 0L336.5 1080M360.5 0L360.5 1080M384.5 0L384.5 1080M408.5 0L408.5 1080M432.5 0L432.5 1080M456.5 0L456.5 1080M480.5 0L480.5 1080M504.5 0L504.5 1080M528.5 0L528.5 1080M552.5 0L552.5 1080M576.5 0L576.5 1080M600.5 0L600.5 1080M624.5 0L624.5 1080M648.501 0L648.5 1080M672.501 0L672.501 1080M696.501 0L696.501 1080M720.501 0L720.501 1080M744.501 0L744.501 1080M768.501 0L768.501 1080M792.501 0L792.501 1080M816.501 0L816.501 1080M840.501 0L840.501 1080M864.501 0L864.501 1080M888.501 0L888.501 1080M912.501 0L912.501 1080M936.501 0L936.501 1080M960.501 0L960.501 1080M984.501 0L984.501 1080M1008.5 0L1008.5 1080M1032.5 0V1080M1080 36.499L0 36.4989M1080 60.4991L0 60.499M1080 84.4991L0 84.499M1080 108.499L0 108.499M1080 132.499L0 132.499M1080 156.499L0 156.499M1080 180.499L0 180.499M1080 204.499L0 204.499M1080 228.499L0 228.499M1080 252.499L0 252.499M1080 276.5L0 276.499M1080 300.5L0 300.499M1080 324.5L0 324.5M1080 348.5L0 348.5M1080 372.5L0 372.5M1080 396.5L0 396.5M1080 420.5L0 420.5M1080 444.5L0 444.5M1080 468.5L0 468.5M1080 492.5L0 492.5M1080 516.5L0 516.5M1080 540.5L0 540.5M1080 564.5L0 564.5M1080 588.5L0 588.5M1080 612.5L0 612.5M1080 636.5L0 636.5M1080 660.5L0 660.5M1080 684.5L0 684.5M1080 708.501L0 708.5M1080 732.501L0 732.501M1080 756.501L0 756.501M1080 780.501L0 780.501M1080 804.501L0 804.501M1080 828.501L0 828.501M1080 852.501L0 852.501M1080 876.501L0 876.501M1080 900.501L0 900.501M1080 924.501L0 924.501M1080 948.501L0 948.501M1080 972.501L0 972.501M1080 996.501L0 996.501M1080 1020.5L0 1020.5M1080 1044.5L0 1044.5" stroke="url(#f-alina-vfade)" stroke-opacity=".15"/>
+</svg></div>
                     </div>
                 </a>
 
                 <!-- Элемент для последовательной анимации -->
-                <a href="https://www.figma.com/design/9mCaWmgM7hZ4N8klaCaLZl/Imkon-Savdo-Quad----Behance---Website?m=auto&t=sz8IsoG4icwq96rF-1" class="case sequential-container">
+                <a href="#faq" class="case sequential-container">
                     <div class="aside--card pd pd__xl">
                         <div class="col gp gp--sm">
-                            <p class="subtitle fs__xs fw__md opc opc--50 animate-sequential-item">Открытый интерфейсный кейс · Figma</p>
-                            <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Imkon Savdo — магазин электроники.</h3>
-                            <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Навигация по большому каталогу, сравнение товаров, выбор и сценарий покупки.</p>
+                            <p class="subtitle fs__xs fw__md opc opc--50 animate-sequential-item">Свой проект · закрытый</p>
+                            <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Social — видео на потоке.</h3>
+                            <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Конвейер для выпуска коротких роликов в соцсети: от темы до готового видео.</p>
                         </div>
                     </div>
                     <div class="bside--card">
-                        <div class="icon animate-sequential-item"><img src="/static/img/18shots_so.png" alt="Интерфейс магазина электроники Imkon Savdo" loading="lazy" decoding="async"></div>
+                        <div class="icon icon--svg animate-sequential-item"><svg class="micon" data-fig="social" data-colour="green" viewBox="0 0 1080 1080" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="f-social-vfade" x1="0" y1="0" x2="0" y2="1080" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<path d="M24.4991 0L24.4991 1080M48.4992 0L48.4991 1080M72.4992 0L72.4992 1080M96.4993 0L96.4992 1080M120.499 0L120.499 1080M144.499 0L144.499 1080M168.499 0L168.499 1080M192.499 0L192.499 1080M216.499 0L216.499 1080M240.5 0L240.499 1080M264.5 0L264.5 1080M288.5 0L288.5 1080M312.5 0L312.5 1080M336.5 0L336.5 1080M360.5 0L360.5 1080M384.5 0L384.5 1080M408.5 0L408.5 1080M432.5 0L432.5 1080M456.5 0L456.5 1080M480.5 0L480.5 1080M504.5 0L504.5 1080M528.5 0L528.5 1080M552.5 0L552.5 1080M576.5 0L576.5 1080M600.5 0L600.5 1080M624.5 0L624.5 1080M648.501 0L648.5 1080M672.501 0L672.501 1080M696.501 0L696.501 1080M720.501 0L720.501 1080M744.501 0L744.501 1080M768.501 0L768.501 1080M792.501 0L792.501 1080M816.501 0L816.501 1080M840.501 0L840.501 1080M864.501 0L864.501 1080M888.501 0L888.501 1080M912.501 0L912.501 1080M936.501 0L936.501 1080M960.501 0L960.501 1080M984.501 0L984.501 1080M1008.5 0L1008.5 1080M1032.5 0V1080M1080 36.499L0 36.4989M1080 60.4991L0 60.499M1080 84.4991L0 84.499M1080 108.499L0 108.499M1080 132.499L0 132.499M1080 156.499L0 156.499M1080 180.499L0 180.499M1080 204.499L0 204.499M1080 228.499L0 228.499M1080 252.499L0 252.499M1080 276.5L0 276.499M1080 300.5L0 300.499M1080 324.5L0 324.5M1080 348.5L0 348.5M1080 372.5L0 372.5M1080 396.5L0 396.5M1080 420.5L0 420.5M1080 444.5L0 444.5M1080 468.5L0 468.5M1080 492.5L0 492.5M1080 516.5L0 516.5M1080 540.5L0 540.5M1080 564.5L0 564.5M1080 588.5L0 588.5M1080 612.5L0 612.5M1080 636.5L0 636.5M1080 660.5L0 660.5M1080 684.5L0 684.5M1080 708.501L0 708.5M1080 732.501L0 732.501M1080 756.501L0 756.501M1080 780.501L0 780.501M1080 804.501L0 804.501M1080 828.501L0 828.501M1080 852.501L0 852.501M1080 876.501L0 876.501M1080 900.501L0 900.501M1080 924.501L0 924.501M1080 948.501L0 948.501M1080 972.501L0 972.501M1080 996.501L0 996.501M1080 1020.5L0 1020.5M1080 1044.5L0 1044.5" stroke="url(#f-social-vfade)" stroke-opacity=".15"/>
+</svg></div>
                     </div>
                 </a>
 
@@ -474,8 +479,8 @@
 
                         <div class="aside aside--hero pd pd__hg">
                             <div class="col gp gp--xs">
-                            <h2 class="title fs__xxl fw__bd animate-sequential-item">Система, которая живёт <span class="underline green">и в Figma, и в коде.</span></h2>
-                            <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Связываю токены, компоненты и правила реализации, чтобы интерфейс оставался единым и масштабировался без ручной пересборки.</p>
+                            <h2 class="title fs__xxl fw__bd animate-sequential-item">Целостная ИИ-система <span class="underline green">на основе модульного подхода.</span></h2>
+                            <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Каждый элемент — от данных до модулей — формирует единую логику и масштабируемую архитектуру системы.</p>
                             </div>
                     </div>
 
@@ -489,12 +494,17 @@
                 <div class="card sequential-container">
                     <div class="aside--card pd pd__xl">
                         <div class="col gp gp--sm">
-                            <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Токены.</h3>
-                            <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Цвет, типографика, отступы, радиусы и состояния собираются в одну основу для дизайна и разработки.</p>
+                            <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Данные.</h3>
+                            <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Определяю, на чём модель учится; устанавливаю базовые правила проекта.</p>
                         </div>
                     </div>
                     <div class="bside--card">
-                        <div class="icon animate-sequential-item"><img src="/static/img/1.svg" alt="" aria-hidden="true"></div>
+                        <div class="icon icon--svg animate-sequential-item"><svg class="micon" data-fig="data" data-colour="green" viewBox="0 0 1080 1080" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="f-data-vfade" x1="0" y1="0" x2="0" y2="1080" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<path d="M24.4991 0L24.4991 1080M48.4992 0L48.4991 1080M72.4992 0L72.4992 1080M96.4993 0L96.4992 1080M120.499 0L120.499 1080M144.499 0L144.499 1080M168.499 0L168.499 1080M192.499 0L192.499 1080M216.499 0L216.499 1080M240.5 0L240.499 1080M264.5 0L264.5 1080M288.5 0L288.5 1080M312.5 0L312.5 1080M336.5 0L336.5 1080M360.5 0L360.5 1080M384.5 0L384.5 1080M408.5 0L408.5 1080M432.5 0L432.5 1080M456.5 0L456.5 1080M480.5 0L480.5 1080M504.5 0L504.5 1080M528.5 0L528.5 1080M552.5 0L552.5 1080M576.5 0L576.5 1080M600.5 0L600.5 1080M624.5 0L624.5 1080M648.501 0L648.5 1080M672.501 0L672.501 1080M696.501 0L696.501 1080M720.501 0L720.501 1080M744.501 0L744.501 1080M768.501 0L768.501 1080M792.501 0L792.501 1080M816.501 0L816.501 1080M840.501 0L840.501 1080M864.501 0L864.501 1080M888.501 0L888.501 1080M912.501 0L912.501 1080M936.501 0L936.501 1080M960.501 0L960.501 1080M984.501 0L984.501 1080M1008.5 0L1008.5 1080M1032.5 0V1080M1080 36.499L0 36.4989M1080 60.4991L0 60.499M1080 84.4991L0 84.499M1080 108.499L0 108.499M1080 132.499L0 132.499M1080 156.499L0 156.499M1080 180.499L0 180.499M1080 204.499L0 204.499M1080 228.499L0 228.499M1080 252.499L0 252.499M1080 276.5L0 276.499M1080 300.5L0 300.499M1080 324.5L0 324.5M1080 348.5L0 348.5M1080 372.5L0 372.5M1080 396.5L0 396.5M1080 420.5L0 420.5M1080 444.5L0 444.5M1080 468.5L0 468.5M1080 492.5L0 492.5M1080 516.5L0 516.5M1080 540.5L0 540.5M1080 564.5L0 564.5M1080 588.5L0 588.5M1080 612.5L0 612.5M1080 636.5L0 636.5M1080 660.5L0 660.5M1080 684.5L0 684.5M1080 708.501L0 708.5M1080 732.501L0 732.501M1080 756.501L0 756.501M1080 780.501L0 780.501M1080 804.501L0 804.501M1080 828.501L0 828.501M1080 852.501L0 852.501M1080 876.501L0 876.501M1080 900.501L0 900.501M1080 924.501L0 924.501M1080 948.501L0 948.501M1080 972.501L0 972.501M1080 996.501L0 996.501M1080 1020.5L0 1020.5M1080 1044.5L0 1044.5" stroke="url(#f-data-vfade)" stroke-opacity=".15"/>
+</svg></div>
                     </div>
                 </div>
 
@@ -502,12 +512,17 @@
                 <div class="card sequential-container">
                     <div class="aside--card pd pd__xl">
                         <div class="col gp gp--sm">
-                            <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Компоненты.</h3>
-                            <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Проектирую переиспользуемые блоки с понятными вариантами, поведением и ограничениями.</p>
+                            <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Модели.</h3>
+                            <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Обучаю и настраиваю отдельные модели; обеспечиваю стабильное качество базовых элементов; формирую строительные блоки для сложных систем.</p>
                         </div>
                     </div>
                     <div class="bside--card">
-                        <div class="icon animate-sequential-item"><img src="/static/img/2.svg" alt="" aria-hidden="true"></div>
+                        <div class="icon icon--svg animate-sequential-item"><svg class="micon" data-fig="model" data-colour="green" viewBox="0 0 1080 1080" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="f-model-vfade" x1="0" y1="0" x2="0" y2="1080" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<path d="M24.4991 0L24.4991 1080M48.4992 0L48.4991 1080M72.4992 0L72.4992 1080M96.4993 0L96.4992 1080M120.499 0L120.499 1080M144.499 0L144.499 1080M168.499 0L168.499 1080M192.499 0L192.499 1080M216.499 0L216.499 1080M240.5 0L240.499 1080M264.5 0L264.5 1080M288.5 0L288.5 1080M312.5 0L312.5 1080M336.5 0L336.5 1080M360.5 0L360.5 1080M384.5 0L384.5 1080M408.5 0L408.5 1080M432.5 0L432.5 1080M456.5 0L456.5 1080M480.5 0L480.5 1080M504.5 0L504.5 1080M528.5 0L528.5 1080M552.5 0L552.5 1080M576.5 0L576.5 1080M600.5 0L600.5 1080M624.5 0L624.5 1080M648.501 0L648.5 1080M672.501 0L672.501 1080M696.501 0L696.501 1080M720.501 0L720.501 1080M744.501 0L744.501 1080M768.501 0L768.501 1080M792.501 0L792.501 1080M816.501 0L816.501 1080M840.501 0L840.501 1080M864.501 0L864.501 1080M888.501 0L888.501 1080M912.501 0L912.501 1080M936.501 0L936.501 1080M960.501 0L960.501 1080M984.501 0L984.501 1080M1008.5 0L1008.5 1080M1032.5 0V1080M1080 36.499L0 36.4989M1080 60.4991L0 60.499M1080 84.4991L0 84.499M1080 108.499L0 108.499M1080 132.499L0 132.499M1080 156.499L0 156.499M1080 180.499L0 180.499M1080 204.499L0 204.499M1080 228.499L0 228.499M1080 252.499L0 252.499M1080 276.5L0 276.499M1080 300.5L0 300.499M1080 324.5L0 324.5M1080 348.5L0 348.5M1080 372.5L0 372.5M1080 396.5L0 396.5M1080 420.5L0 420.5M1080 444.5L0 444.5M1080 468.5L0 468.5M1080 492.5L0 492.5M1080 516.5L0 516.5M1080 540.5L0 540.5M1080 564.5L0 564.5M1080 588.5L0 588.5M1080 612.5L0 612.5M1080 636.5L0 636.5M1080 660.5L0 660.5M1080 684.5L0 684.5M1080 708.501L0 708.5M1080 732.501L0 732.501M1080 756.501L0 756.501M1080 780.501L0 780.501M1080 804.501L0 804.501M1080 828.501L0 828.501M1080 852.501L0 852.501M1080 876.501L0 876.501M1080 900.501L0 900.501M1080 924.501L0 924.501M1080 948.501L0 948.501M1080 972.501L0 972.501M1080 996.501L0 996.501M1080 1020.5L0 1020.5M1080 1044.5L0 1044.5" stroke="url(#f-model-vfade)" stroke-opacity=".15"/>
+</svg></div>
                     </div>
                 </div>
 
@@ -515,12 +530,17 @@
                 <div class="card sequential-container">
                     <div class="aside--card pd pd__xl">
                         <div class="col gp gp--sm">
-                            <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Контракт дизайн–код.</h3>
-                            <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Синхронизирую названия, свойства, состояния и крайние случаи между макетом и реализацией.</p>
+                            <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Цепочки.</h3>
+                            <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Комбинирую модели в функциональные блоки; создаю переиспользуемые цепочки обработки.</p>
                         </div>
                     </div>
                     <div class="bside--card">
-                        <div class="icon animate-sequential-item"><img src="/static/img/3.svg" alt="" aria-hidden="true"></div>
+                        <div class="icon icon--svg animate-sequential-item"><svg class="micon" data-fig="chain" data-colour="green" viewBox="0 0 1080 1080" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="f-chain-vfade" x1="0" y1="0" x2="0" y2="1080" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<path d="M24.4991 0L24.4991 1080M48.4992 0L48.4991 1080M72.4992 0L72.4992 1080M96.4993 0L96.4992 1080M120.499 0L120.499 1080M144.499 0L144.499 1080M168.499 0L168.499 1080M192.499 0L192.499 1080M216.499 0L216.499 1080M240.5 0L240.499 1080M264.5 0L264.5 1080M288.5 0L288.5 1080M312.5 0L312.5 1080M336.5 0L336.5 1080M360.5 0L360.5 1080M384.5 0L384.5 1080M408.5 0L408.5 1080M432.5 0L432.5 1080M456.5 0L456.5 1080M480.5 0L480.5 1080M504.5 0L504.5 1080M528.5 0L528.5 1080M552.5 0L552.5 1080M576.5 0L576.5 1080M600.5 0L600.5 1080M624.5 0L624.5 1080M648.501 0L648.5 1080M672.501 0L672.501 1080M696.501 0L696.501 1080M720.501 0L720.501 1080M744.501 0L744.501 1080M768.501 0L768.501 1080M792.501 0L792.501 1080M816.501 0L816.501 1080M840.501 0L840.501 1080M864.501 0L864.501 1080M888.501 0L888.501 1080M912.501 0L912.501 1080M936.501 0L936.501 1080M960.501 0L960.501 1080M984.501 0L984.501 1080M1008.5 0L1008.5 1080M1032.5 0V1080M1080 36.499L0 36.4989M1080 60.4991L0 60.499M1080 84.4991L0 84.499M1080 108.499L0 108.499M1080 132.499L0 132.499M1080 156.499L0 156.499M1080 180.499L0 180.499M1080 204.499L0 204.499M1080 228.499L0 228.499M1080 252.499L0 252.499M1080 276.5L0 276.499M1080 300.5L0 300.499M1080 324.5L0 324.5M1080 348.5L0 348.5M1080 372.5L0 372.5M1080 396.5L0 396.5M1080 420.5L0 420.5M1080 444.5L0 444.5M1080 468.5L0 468.5M1080 492.5L0 492.5M1080 516.5L0 516.5M1080 540.5L0 540.5M1080 564.5L0 564.5M1080 588.5L0 588.5M1080 612.5L0 612.5M1080 636.5L0 636.5M1080 660.5L0 660.5M1080 684.5L0 684.5M1080 708.501L0 708.5M1080 732.501L0 732.501M1080 756.501L0 756.501M1080 780.501L0 780.501M1080 804.501L0 804.501M1080 828.501L0 828.501M1080 852.501L0 852.501M1080 876.501L0 876.501M1080 900.501L0 900.501M1080 924.501L0 924.501M1080 948.501L0 948.501M1080 972.501L0 972.501M1080 996.501L0 996.501M1080 1020.5L0 1020.5M1080 1044.5L0 1044.5" stroke="url(#f-chain-vfade)" stroke-opacity=".15"/>
+</svg></div>
                     </div>
                 </div>
 
@@ -528,12 +548,17 @@
                 <div class="card sequential-container">
                     <div class="aside--card pd pd__xl">
                         <div class="col gp gp--sm">
-                            <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Документация.</h3>
-                            <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Фиксирую правила, примеры и решения, чтобы систему могла развивать вся команда.</p>
+                            <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Модули.</h3>
+                            <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Интегрирую цепочки и модели в автономные сервисы; структурирую систему на высоком уровне.</p>
                         </div>
                     </div>
                     <div class="bside--card">
-                        <div class="icon animate-sequential-item"><img src="/static/img/4.svg" alt="" aria-hidden="true"></div>
+                        <div class="icon icon--svg animate-sequential-item"><svg class="micon" data-fig="modules" data-colour="green" viewBox="0 0 1080 1080" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="f-modules-vfade" x1="0" y1="0" x2="0" y2="1080" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<path d="M24.4991 0L24.4991 1080M48.4992 0L48.4991 1080M72.4992 0L72.4992 1080M96.4993 0L96.4992 1080M120.499 0L120.499 1080M144.499 0L144.499 1080M168.499 0L168.499 1080M192.499 0L192.499 1080M216.499 0L216.499 1080M240.5 0L240.499 1080M264.5 0L264.5 1080M288.5 0L288.5 1080M312.5 0L312.5 1080M336.5 0L336.5 1080M360.5 0L360.5 1080M384.5 0L384.5 1080M408.5 0L408.5 1080M432.5 0L432.5 1080M456.5 0L456.5 1080M480.5 0L480.5 1080M504.5 0L504.5 1080M528.5 0L528.5 1080M552.5 0L552.5 1080M576.5 0L576.5 1080M600.5 0L600.5 1080M624.5 0L624.5 1080M648.501 0L648.5 1080M672.501 0L672.501 1080M696.501 0L696.501 1080M720.501 0L720.501 1080M744.501 0L744.501 1080M768.501 0L768.501 1080M792.501 0L792.501 1080M816.501 0L816.501 1080M840.501 0L840.501 1080M864.501 0L864.501 1080M888.501 0L888.501 1080M912.501 0L912.501 1080M936.501 0L936.501 1080M960.501 0L960.501 1080M984.501 0L984.501 1080M1008.5 0L1008.5 1080M1032.5 0V1080M1080 36.499L0 36.4989M1080 60.4991L0 60.499M1080 84.4991L0 84.499M1080 108.499L0 108.499M1080 132.499L0 132.499M1080 156.499L0 156.499M1080 180.499L0 180.499M1080 204.499L0 204.499M1080 228.499L0 228.499M1080 252.499L0 252.499M1080 276.5L0 276.499M1080 300.5L0 300.499M1080 324.5L0 324.5M1080 348.5L0 348.5M1080 372.5L0 372.5M1080 396.5L0 396.5M1080 420.5L0 420.5M1080 444.5L0 444.5M1080 468.5L0 468.5M1080 492.5L0 492.5M1080 516.5L0 516.5M1080 540.5L0 540.5M1080 564.5L0 564.5M1080 588.5L0 588.5M1080 612.5L0 612.5M1080 636.5L0 636.5M1080 660.5L0 660.5M1080 684.5L0 684.5M1080 708.501L0 708.5M1080 732.501L0 732.501M1080 756.501L0 756.501M1080 780.501L0 780.501M1080 804.501L0 804.501M1080 828.501L0 828.501M1080 852.501L0 852.501M1080 876.501L0 876.501M1080 900.501L0 900.501M1080 924.501L0 924.501M1080 948.501L0 948.501M1080 972.501L0 972.501M1080 996.501L0 996.501M1080 1020.5L0 1020.5M1080 1044.5L0 1044.5" stroke="url(#f-modules-vfade)" stroke-opacity=".15"/>
+</svg></div>
                     </div>
                 </div>
 
@@ -549,8 +574,8 @@
 
                         <div class="aside aside--hero pd pd__hg">
                             <div class="col   gp gp--xs">
-                            <h2 class="title fs__xxl fw__bd animate-sequential-item">Проектирую с учётом <span class="underline green">реальной разработки.</span></h2>
-                            <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Не передаю набор статичных макетов: продумываю адаптивность, состояния, данные, ошибки и ограничения платформы до начала сборки.</p>
+                            <h2 class="title fs__xxl fw__bd animate-sequential-item">Мой подход <span class="underline green">к ИИ.</span></h2>
+                            <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Создаю надёжные, продуманные до мелочей модели, учитывая требования бизнеса и потребности разработки.</p>
                         </div>
                         </div>
 
@@ -565,11 +590,16 @@
                         <div class="aside--card pd pd__xl">
                             <div class="col gp gp--sm">
                                 <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Адаптивность.</h3>
-                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Интерфейс сохраняет иерархию и удобство на телефоне, планшете и большом экране.</p>
+                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Подбираю размер модели под задачу и оборудование. Настраиваю её под облако и под собственные серверы заказчика.</p>
                             </div>
                         </div>
                         <div class="bside--card">
-                            <div class="icon animate-sequential-item"><img src="/static/img/px.svg" alt="" aria-hidden="true"></div>
+                            <div class="icon icon--svg animate-sequential-item"><svg class="micon" data-fig="adapt" data-colour="green" viewBox="0 0 1080 1080" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="f-adapt-vfade" x1="0" y1="0" x2="0" y2="1080" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<path d="M24.4991 0L24.4991 1080M48.4992 0L48.4991 1080M72.4992 0L72.4992 1080M96.4993 0L96.4992 1080M120.499 0L120.499 1080M144.499 0L144.499 1080M168.499 0L168.499 1080M192.499 0L192.499 1080M216.499 0L216.499 1080M240.5 0L240.499 1080M264.5 0L264.5 1080M288.5 0L288.5 1080M312.5 0L312.5 1080M336.5 0L336.5 1080M360.5 0L360.5 1080M384.5 0L384.5 1080M408.5 0L408.5 1080M432.5 0L432.5 1080M456.5 0L456.5 1080M480.5 0L480.5 1080M504.5 0L504.5 1080M528.5 0L528.5 1080M552.5 0L552.5 1080M576.5 0L576.5 1080M600.5 0L600.5 1080M624.5 0L624.5 1080M648.501 0L648.5 1080M672.501 0L672.501 1080M696.501 0L696.501 1080M720.501 0L720.501 1080M744.501 0L744.501 1080M768.501 0L768.501 1080M792.501 0L792.501 1080M816.501 0L816.501 1080M840.501 0L840.501 1080M864.501 0L864.501 1080M888.501 0L888.501 1080M912.501 0L912.501 1080M936.501 0L936.501 1080M960.501 0L960.501 1080M984.501 0L984.501 1080M1008.5 0L1008.5 1080M1032.5 0V1080M1080 36.499L0 36.4989M1080 60.4991L0 60.499M1080 84.4991L0 84.499M1080 108.499L0 108.499M1080 132.499L0 132.499M1080 156.499L0 156.499M1080 180.499L0 180.499M1080 204.499L0 204.499M1080 228.499L0 228.499M1080 252.499L0 252.499M1080 276.5L0 276.499M1080 300.5L0 300.499M1080 324.5L0 324.5M1080 348.5L0 348.5M1080 372.5L0 372.5M1080 396.5L0 396.5M1080 420.5L0 420.5M1080 444.5L0 444.5M1080 468.5L0 468.5M1080 492.5L0 492.5M1080 516.5L0 516.5M1080 540.5L0 540.5M1080 564.5L0 564.5M1080 588.5L0 588.5M1080 612.5L0 612.5M1080 636.5L0 636.5M1080 660.5L0 660.5M1080 684.5L0 684.5M1080 708.501L0 708.5M1080 732.501L0 732.501M1080 756.501L0 756.501M1080 780.501L0 780.501M1080 804.501L0 804.501M1080 828.501L0 828.501M1080 852.501L0 852.501M1080 876.501L0 876.501M1080 900.501L0 900.501M1080 924.501L0 924.501M1080 948.501L0 948.501M1080 972.501L0 972.501M1080 996.501L0 996.501M1080 1020.5L0 1020.5M1080 1044.5L0 1044.5" stroke="url(#f-adapt-vfade)" stroke-opacity=".15"/>
+</svg></div>
                         </div>
                     </div>
 
@@ -577,12 +607,17 @@
                     <div class="card sequential-container">
                         <div class="aside--card pd pd__xl">
                             <div class="col gp gp--sm">
-                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Все <span class="underline green">состояния.</span></h3>
-                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Прорабатываю загрузку, пустые данные, ошибки, успех, ограничения и действия пользователя.</p>
+                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Учитываю <span class="underline green">все случаи.</span></h3>
+                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Проверяю модель на редких и спорных случаях. Собираю набор проверочных примеров и показываю, где она ошибается.</p>
                             </div>
                         </div>
                         <div class="bside--card">
-                            <div class="icon animate-sequential-item"><img src="/static/img/status.svg" alt="" aria-hidden="true"></div>
+                            <div class="icon icon--svg animate-sequential-item"><svg class="micon" data-fig="cases" data-colour="green" viewBox="0 0 1080 1080" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="f-cases-vfade" x1="0" y1="0" x2="0" y2="1080" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<path d="M24.4991 0L24.4991 1080M48.4992 0L48.4991 1080M72.4992 0L72.4992 1080M96.4993 0L96.4992 1080M120.499 0L120.499 1080M144.499 0L144.499 1080M168.499 0L168.499 1080M192.499 0L192.499 1080M216.499 0L216.499 1080M240.5 0L240.499 1080M264.5 0L264.5 1080M288.5 0L288.5 1080M312.5 0L312.5 1080M336.5 0L336.5 1080M360.5 0L360.5 1080M384.5 0L384.5 1080M408.5 0L408.5 1080M432.5 0L432.5 1080M456.5 0L456.5 1080M480.5 0L480.5 1080M504.5 0L504.5 1080M528.5 0L528.5 1080M552.5 0L552.5 1080M576.5 0L576.5 1080M600.5 0L600.5 1080M624.5 0L624.5 1080M648.501 0L648.5 1080M672.501 0L672.501 1080M696.501 0L696.501 1080M720.501 0L720.501 1080M744.501 0L744.501 1080M768.501 0L768.501 1080M792.501 0L792.501 1080M816.501 0L816.501 1080M840.501 0L840.501 1080M864.501 0L864.501 1080M888.501 0L888.501 1080M912.501 0L912.501 1080M936.501 0L936.501 1080M960.501 0L960.501 1080M984.501 0L984.501 1080M1008.5 0L1008.5 1080M1032.5 0V1080M1080 36.499L0 36.4989M1080 60.4991L0 60.499M1080 84.4991L0 84.499M1080 108.499L0 108.499M1080 132.499L0 132.499M1080 156.499L0 156.499M1080 180.499L0 180.499M1080 204.499L0 204.499M1080 228.499L0 228.499M1080 252.499L0 252.499M1080 276.5L0 276.499M1080 300.5L0 300.499M1080 324.5L0 324.5M1080 348.5L0 348.5M1080 372.5L0 372.5M1080 396.5L0 396.5M1080 420.5L0 420.5M1080 444.5L0 444.5M1080 468.5L0 468.5M1080 492.5L0 492.5M1080 516.5L0 516.5M1080 540.5L0 540.5M1080 564.5L0 564.5M1080 588.5L0 588.5M1080 612.5L0 612.5M1080 636.5L0 636.5M1080 660.5L0 660.5M1080 684.5L0 684.5M1080 708.501L0 708.5M1080 732.501L0 732.501M1080 756.501L0 756.501M1080 780.501L0 780.501M1080 804.501L0 804.501M1080 828.501L0 828.501M1080 852.501L0 852.501M1080 876.501L0 876.501M1080 900.501L0 900.501M1080 924.501L0 924.501M1080 948.501L0 948.501M1080 972.501L0 972.501M1080 996.501L0 996.501M1080 1020.5L0 1020.5M1080 1044.5L0 1044.5" stroke="url(#f-cases-vfade)" stroke-opacity=".15"/>
+</svg></div>
                         </div>
                     </div>
 
@@ -590,12 +625,17 @@
                     <div class="card sequential-container">
                         <div class="aside--card pd pd__xl">
                             <div class="col gp gp--sm">
-                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Реальные данные.</h3>
-                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Проверяю интерфейс на длинных значениях, разных ролях и ответах API, а не только на идеальном контенте.</p>
+                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Учитываю требования.</h3>
+                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Применяю требования закона и регламенты заказчика, слежу за обновлениями, учитываю их в работе модели.</p>
                             </div>
                         </div>
                         <div class="bside--card">
-                            <div class="icon animate-sequential-item"><img src="/static/img/guidelines.svg" alt="" aria-hidden="true"></div>
+                            <div class="icon icon--svg animate-sequential-item"><svg class="micon" data-fig="gate" data-colour="green" viewBox="0 0 1080 1080" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="f-gate-vfade" x1="0" y1="0" x2="0" y2="1080" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<path d="M24.4991 0L24.4991 1080M48.4992 0L48.4991 1080M72.4992 0L72.4992 1080M96.4993 0L96.4992 1080M120.499 0L120.499 1080M144.499 0L144.499 1080M168.499 0L168.499 1080M192.499 0L192.499 1080M216.499 0L216.499 1080M240.5 0L240.499 1080M264.5 0L264.5 1080M288.5 0L288.5 1080M312.5 0L312.5 1080M336.5 0L336.5 1080M360.5 0L360.5 1080M384.5 0L384.5 1080M408.5 0L408.5 1080M432.5 0L432.5 1080M456.5 0L456.5 1080M480.5 0L480.5 1080M504.5 0L504.5 1080M528.5 0L528.5 1080M552.5 0L552.5 1080M576.5 0L576.5 1080M600.5 0L600.5 1080M624.5 0L624.5 1080M648.501 0L648.5 1080M672.501 0L672.501 1080M696.501 0L696.501 1080M720.501 0L720.501 1080M744.501 0L744.501 1080M768.501 0L768.501 1080M792.501 0L792.501 1080M816.501 0L816.501 1080M840.501 0L840.501 1080M864.501 0L864.501 1080M888.501 0L888.501 1080M912.501 0L912.501 1080M936.501 0L936.501 1080M960.501 0L960.501 1080M984.501 0L984.501 1080M1008.5 0L1008.5 1080M1032.5 0V1080M1080 36.499L0 36.4989M1080 60.4991L0 60.499M1080 84.4991L0 84.499M1080 108.499L0 108.499M1080 132.499L0 132.499M1080 156.499L0 156.499M1080 180.499L0 180.499M1080 204.499L0 204.499M1080 228.499L0 228.499M1080 252.499L0 252.499M1080 276.5L0 276.499M1080 300.5L0 300.499M1080 324.5L0 324.5M1080 348.5L0 348.5M1080 372.5L0 372.5M1080 396.5L0 396.5M1080 420.5L0 420.5M1080 444.5L0 444.5M1080 468.5L0 468.5M1080 492.5L0 492.5M1080 516.5L0 516.5M1080 540.5L0 540.5M1080 564.5L0 564.5M1080 588.5L0 588.5M1080 612.5L0 612.5M1080 636.5L0 636.5M1080 660.5L0 660.5M1080 684.5L0 684.5M1080 708.501L0 708.5M1080 732.501L0 732.501M1080 756.501L0 756.501M1080 780.501L0 780.501M1080 804.501L0 804.501M1080 828.501L0 828.501M1080 852.501L0 852.501M1080 876.501L0 876.501M1080 900.501L0 900.501M1080 924.501L0 924.501M1080 948.501L0 948.501M1080 972.501L0 972.501M1080 996.501L0 996.501M1080 1020.5L0 1020.5M1080 1044.5L0 1044.5" stroke="url(#f-gate-vfade)" stroke-opacity=".15"/>
+</svg></div>
                         </div>
                     </div>
 
@@ -603,12 +643,17 @@
                     <div class="card sequential-container">
                         <div class="aside--card pd pd__xl">
                             <div class="col gp gp--sm">
-                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Реализация <span class="underline green">в коде.</span></h3>
-                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Могу сам собрать интерфейс и проверить проектное решение в рабочей среде.</p>
+                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Понимаю <span class="underline green">программистов и аналитиков.</span></h3>
+                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Отдаю модель с готовым способом подключения, пишу подробные описания для разработчиков и учитываю технические возможности.</p>
                             </div>
                         </div>
                         <div class="bside--card">
-                            <div class="icon animate-sequential-item"><img src="/static/img/code.svg" alt="" aria-hidden="true"></div>
+                            <div class="icon icon--svg animate-sequential-item"><svg class="micon" data-fig="bridge" data-colour="green" viewBox="0 0 1080 1080" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="f-bridge-vfade" x1="0" y1="0" x2="0" y2="1080" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<path d="M24.4991 0L24.4991 1080M48.4992 0L48.4991 1080M72.4992 0L72.4992 1080M96.4993 0L96.4992 1080M120.499 0L120.499 1080M144.499 0L144.499 1080M168.499 0L168.499 1080M192.499 0L192.499 1080M216.499 0L216.499 1080M240.5 0L240.499 1080M264.5 0L264.5 1080M288.5 0L288.5 1080M312.5 0L312.5 1080M336.5 0L336.5 1080M360.5 0L360.5 1080M384.5 0L384.5 1080M408.5 0L408.5 1080M432.5 0L432.5 1080M456.5 0L456.5 1080M480.5 0L480.5 1080M504.5 0L504.5 1080M528.5 0L528.5 1080M552.5 0L552.5 1080M576.5 0L576.5 1080M600.5 0L600.5 1080M624.5 0L624.5 1080M648.501 0L648.5 1080M672.501 0L672.501 1080M696.501 0L696.501 1080M720.501 0L720.501 1080M744.501 0L744.501 1080M768.501 0L768.501 1080M792.501 0L792.501 1080M816.501 0L816.501 1080M840.501 0L840.501 1080M864.501 0L864.501 1080M888.501 0L888.501 1080M912.501 0L912.501 1080M936.501 0L936.501 1080M960.501 0L960.501 1080M984.501 0L984.501 1080M1008.5 0L1008.5 1080M1032.5 0V1080M1080 36.499L0 36.4989M1080 60.4991L0 60.499M1080 84.4991L0 84.499M1080 108.499L0 108.499M1080 132.499L0 132.499M1080 156.499L0 156.499M1080 180.499L0 180.499M1080 204.499L0 204.499M1080 228.499L0 228.499M1080 252.499L0 252.499M1080 276.5L0 276.499M1080 300.5L0 300.499M1080 324.5L0 324.5M1080 348.5L0 348.5M1080 372.5L0 372.5M1080 396.5L0 396.5M1080 420.5L0 420.5M1080 444.5L0 444.5M1080 468.5L0 468.5M1080 492.5L0 492.5M1080 516.5L0 516.5M1080 540.5L0 540.5M1080 564.5L0 564.5M1080 588.5L0 588.5M1080 612.5L0 612.5M1080 636.5L0 636.5M1080 660.5L0 660.5M1080 684.5L0 684.5M1080 708.501L0 708.5M1080 732.501L0 732.501M1080 756.501L0 756.501M1080 780.501L0 780.501M1080 804.501L0 804.501M1080 828.501L0 828.501M1080 852.501L0 852.501M1080 876.501L0 876.501M1080 900.501L0 900.501M1080 924.501L0 924.501M1080 948.501L0 948.501M1080 972.501L0 972.501M1080 996.501L0 996.501M1080 1020.5L0 1020.5M1080 1044.5L0 1044.5" stroke="url(#f-bridge-vfade)" stroke-opacity=".15"/>
+</svg></div>
                         </div>
                     </div>
 
@@ -624,8 +669,8 @@
 
                         <div class="aside aside--hero pd pd__hg">
                             <div class="col gp gp--xs">
-                                <h2 class="title fs__xxl fw__bd animate-sequential-item">Строю продукт <span class="underline green">как систему.</span></h2>
-                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Разделяю интерфейс, бизнес-логику и интеграции, чтобы продукт можно было поддерживать, проверять и развивать.</p>
+                                <h2 class="title fs__xxl fw__bd animate-sequential-item">Основные принципы <span class="underline green">разработки моделей.</span></h2>
+                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Определяю функции, добиваюсь точности, делаю работу модели понятной и строю масштабируемую архитектуру для роста продукта.</p>
                             </div>
                     </div>
 
@@ -638,12 +683,17 @@
                     <div class="card sequential-container">
                         <div class="aside--card pd pd__xl">
                             <div class="col gp gp--sm">
-                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Архитектура.</h3>
-                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Разбиваю систему на модули с понятными обязанностями, границами и связями.</p>
+                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Функция.</h3>
+                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Обеспечиваю выполнение заявленных функций: чётко определяю, что делает и как работает модель.</p>
                             </div>
                         </div>
                         <div class="bside--card">
-                            <div class="icon animate-sequential-item"><img src="/static/img/5.svg" alt="" aria-hidden="true"></div>
+                            <div class="icon icon--svg animate-sequential-item"><svg class="micon" data-fig="func" data-colour="green" viewBox="0 0 1080 1080" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="f-func-vfade" x1="0" y1="0" x2="0" y2="1080" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<path d="M24.4991 0L24.4991 1080M48.4992 0L48.4991 1080M72.4992 0L72.4992 1080M96.4993 0L96.4992 1080M120.499 0L120.499 1080M144.499 0L144.499 1080M168.499 0L168.499 1080M192.499 0L192.499 1080M216.499 0L216.499 1080M240.5 0L240.499 1080M264.5 0L264.5 1080M288.5 0L288.5 1080M312.5 0L312.5 1080M336.5 0L336.5 1080M360.5 0L360.5 1080M384.5 0L384.5 1080M408.5 0L408.5 1080M432.5 0L432.5 1080M456.5 0L456.5 1080M480.5 0L480.5 1080M504.5 0L504.5 1080M528.5 0L528.5 1080M552.5 0L552.5 1080M576.5 0L576.5 1080M600.5 0L600.5 1080M624.5 0L624.5 1080M648.501 0L648.5 1080M672.501 0L672.501 1080M696.501 0L696.501 1080M720.501 0L720.501 1080M744.501 0L744.501 1080M768.501 0L768.501 1080M792.501 0L792.501 1080M816.501 0L816.501 1080M840.501 0L840.501 1080M864.501 0L864.501 1080M888.501 0L888.501 1080M912.501 0L912.501 1080M936.501 0L936.501 1080M960.501 0L960.501 1080M984.501 0L984.501 1080M1008.5 0L1008.5 1080M1032.5 0V1080M1080 36.499L0 36.4989M1080 60.4991L0 60.499M1080 84.4991L0 84.499M1080 108.499L0 108.499M1080 132.499L0 132.499M1080 156.499L0 156.499M1080 180.499L0 180.499M1080 204.499L0 204.499M1080 228.499L0 228.499M1080 252.499L0 252.499M1080 276.5L0 276.499M1080 300.5L0 300.499M1080 324.5L0 324.5M1080 348.5L0 348.5M1080 372.5L0 372.5M1080 396.5L0 396.5M1080 420.5L0 420.5M1080 444.5L0 444.5M1080 468.5L0 468.5M1080 492.5L0 492.5M1080 516.5L0 516.5M1080 540.5L0 540.5M1080 564.5L0 564.5M1080 588.5L0 588.5M1080 612.5L0 612.5M1080 636.5L0 636.5M1080 660.5L0 660.5M1080 684.5L0 684.5M1080 708.501L0 708.5M1080 732.501L0 732.501M1080 756.501L0 756.501M1080 780.501L0 780.501M1080 804.501L0 804.501M1080 828.501L0 828.501M1080 852.501L0 852.501M1080 876.501L0 876.501M1080 900.501L0 900.501M1080 924.501L0 924.501M1080 948.501L0 948.501M1080 972.501L0 972.501M1080 996.501L0 996.501M1080 1020.5L0 1020.5M1080 1044.5L0 1044.5" stroke="url(#f-func-vfade)" stroke-opacity=".15"/>
+</svg></div>
                         </div>
                     </div>
 
@@ -651,12 +701,17 @@
                     <div class="card sequential-container">
                         <div class="aside--card pd pd__xl">
                             <div class="col gp gp--sm">
-                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Данные и API.</h3>
-                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Продумываю контракты, валидацию, ошибки и передачу данных между частями продукта.</p>
+                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Точность.</h3>
+                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Ориентируюсь на качество: замеряю модель на примерах, которых она не видела.</p>
                             </div>
                         </div>
                         <div class="bside--card">
-                            <div class="icon animate-sequential-item"><img src="/static/img/6.svg" alt="" aria-hidden="true"></div>
+                            <div class="icon icon--svg animate-sequential-item"><svg class="micon" data-fig="target" data-colour="green" viewBox="0 0 1080 1080" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="f-target-vfade" x1="0" y1="0" x2="0" y2="1080" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<path d="M24.4991 0L24.4991 1080M48.4992 0L48.4991 1080M72.4992 0L72.4992 1080M96.4993 0L96.4992 1080M120.499 0L120.499 1080M144.499 0L144.499 1080M168.499 0L168.499 1080M192.499 0L192.499 1080M216.499 0L216.499 1080M240.5 0L240.499 1080M264.5 0L264.5 1080M288.5 0L288.5 1080M312.5 0L312.5 1080M336.5 0L336.5 1080M360.5 0L360.5 1080M384.5 0L384.5 1080M408.5 0L408.5 1080M432.5 0L432.5 1080M456.5 0L456.5 1080M480.5 0L480.5 1080M504.5 0L504.5 1080M528.5 0L528.5 1080M552.5 0L552.5 1080M576.5 0L576.5 1080M600.5 0L600.5 1080M624.5 0L624.5 1080M648.501 0L648.5 1080M672.501 0L672.501 1080M696.501 0L696.501 1080M720.501 0L720.501 1080M744.501 0L744.501 1080M768.501 0L768.501 1080M792.501 0L792.501 1080M816.501 0L816.501 1080M840.501 0L840.501 1080M864.501 0L864.501 1080M888.501 0L888.501 1080M912.501 0L912.501 1080M936.501 0L936.501 1080M960.501 0L960.501 1080M984.501 0L984.501 1080M1008.5 0L1008.5 1080M1032.5 0V1080M1080 36.499L0 36.4989M1080 60.4991L0 60.499M1080 84.4991L0 84.499M1080 108.499L0 108.499M1080 132.499L0 132.499M1080 156.499L0 156.499M1080 180.499L0 180.499M1080 204.499L0 204.499M1080 228.499L0 228.499M1080 252.499L0 252.499M1080 276.5L0 276.499M1080 300.5L0 300.499M1080 324.5L0 324.5M1080 348.5L0 348.5M1080 372.5L0 372.5M1080 396.5L0 396.5M1080 420.5L0 420.5M1080 444.5L0 444.5M1080 468.5L0 468.5M1080 492.5L0 492.5M1080 516.5L0 516.5M1080 540.5L0 540.5M1080 564.5L0 564.5M1080 588.5L0 588.5M1080 612.5L0 612.5M1080 636.5L0 636.5M1080 660.5L0 660.5M1080 684.5L0 684.5M1080 708.501L0 708.5M1080 732.501L0 732.501M1080 756.501L0 756.501M1080 780.501L0 780.501M1080 804.501L0 804.501M1080 828.501L0 828.501M1080 852.501L0 852.501M1080 876.501L0 876.501M1080 900.501L0 900.501M1080 924.501L0 924.501M1080 948.501L0 948.501M1080 972.501L0 972.501M1080 996.501L0 996.501M1080 1020.5L0 1020.5M1080 1044.5L0 1044.5" stroke="url(#f-target-vfade)" stroke-opacity=".15"/>
+</svg></div>
                         </div>
                     </div>
 
@@ -664,12 +719,17 @@
                     <div class="card sequential-container">
                         <div class="aside--card pd pd__xl">
                             <div class="col gp gp--sm">
-                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Качество.</h3>
-                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Проверяю ключевые сценарии, крайние случаи и регрессии до релиза.</p>
+                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Прозрачность.</h3>
+                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Показываю, как модель пришла к ответу: её решения можно проверить и объяснить.</p>
                             </div>
                         </div>
                         <div class="bside--card">
-                            <div class="icon animate-sequential-item"><img src="/static/img/7.svg" alt="" aria-hidden="true"></div>
+                            <div class="icon icon--svg animate-sequential-item"><svg class="micon" data-fig="layers" data-colour="green" viewBox="0 0 1080 1080" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="f-layers-vfade" x1="0" y1="0" x2="0" y2="1080" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<path d="M24.4991 0L24.4991 1080M48.4992 0L48.4991 1080M72.4992 0L72.4992 1080M96.4993 0L96.4992 1080M120.499 0L120.499 1080M144.499 0L144.499 1080M168.499 0L168.499 1080M192.499 0L192.499 1080M216.499 0L216.499 1080M240.5 0L240.499 1080M264.5 0L264.5 1080M288.5 0L288.5 1080M312.5 0L312.5 1080M336.5 0L336.5 1080M360.5 0L360.5 1080M384.5 0L384.5 1080M408.5 0L408.5 1080M432.5 0L432.5 1080M456.5 0L456.5 1080M480.5 0L480.5 1080M504.5 0L504.5 1080M528.5 0L528.5 1080M552.5 0L552.5 1080M576.5 0L576.5 1080M600.5 0L600.5 1080M624.5 0L624.5 1080M648.501 0L648.5 1080M672.501 0L672.501 1080M696.501 0L696.501 1080M720.501 0L720.501 1080M744.501 0L744.501 1080M768.501 0L768.501 1080M792.501 0L792.501 1080M816.501 0L816.501 1080M840.501 0L840.501 1080M864.501 0L864.501 1080M888.501 0L888.501 1080M912.501 0L912.501 1080M936.501 0L936.501 1080M960.501 0L960.501 1080M984.501 0L984.501 1080M1008.5 0L1008.5 1080M1032.5 0V1080M1080 36.499L0 36.4989M1080 60.4991L0 60.499M1080 84.4991L0 84.499M1080 108.499L0 108.499M1080 132.499L0 132.499M1080 156.499L0 156.499M1080 180.499L0 180.499M1080 204.499L0 204.499M1080 228.499L0 228.499M1080 252.499L0 252.499M1080 276.5L0 276.499M1080 300.5L0 300.499M1080 324.5L0 324.5M1080 348.5L0 348.5M1080 372.5L0 372.5M1080 396.5L0 396.5M1080 420.5L0 420.5M1080 444.5L0 444.5M1080 468.5L0 468.5M1080 492.5L0 492.5M1080 516.5L0 516.5M1080 540.5L0 540.5M1080 564.5L0 564.5M1080 588.5L0 588.5M1080 612.5L0 612.5M1080 636.5L0 636.5M1080 660.5L0 660.5M1080 684.5L0 684.5M1080 708.501L0 708.5M1080 732.501L0 732.501M1080 756.501L0 756.501M1080 780.501L0 780.501M1080 804.501L0 804.501M1080 828.501L0 828.501M1080 852.501L0 852.501M1080 876.501L0 876.501M1080 900.501L0 900.501M1080 924.501L0 924.501M1080 948.501L0 948.501M1080 972.501L0 972.501M1080 996.501L0 996.501M1080 1020.5L0 1020.5M1080 1044.5L0 1044.5" stroke="url(#f-layers-vfade)" stroke-opacity=".15"/>
+</svg></div>
                         </div>
                     </div>
 
@@ -677,12 +737,17 @@
                     <div class="card sequential-container">
                         <div class="aside--card pd pd__xl">
                             <div class="col gp gp--sm">
-                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Поддерживаемость.</h3>
-                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Оставляю читаемый код, конфигурацию, документацию и понятную структуру проекта.</p>
+                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Масштабируемость.</h3>
+                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Делаю на вырост: строю архитектуру так, чтобы она легко масштабировалась, дополнялась новым функционалом и адаптировалась к изменениям рынка.</p>
                             </div>
                         </div>
                         <div class="bside--card">
-                            <div class="icon animate-sequential-item"><img src="/static/img/8.svg" alt="" aria-hidden="true"></div>
+                            <div class="icon icon--svg animate-sequential-item"><svg class="micon" data-fig="scale" data-colour="green" viewBox="0 0 1080 1080" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="f-scale-vfade" x1="0" y1="0" x2="0" y2="1080" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<path d="M24.4991 0L24.4991 1080M48.4992 0L48.4991 1080M72.4992 0L72.4992 1080M96.4993 0L96.4992 1080M120.499 0L120.499 1080M144.499 0L144.499 1080M168.499 0L168.499 1080M192.499 0L192.499 1080M216.499 0L216.499 1080M240.5 0L240.499 1080M264.5 0L264.5 1080M288.5 0L288.5 1080M312.5 0L312.5 1080M336.5 0L336.5 1080M360.5 0L360.5 1080M384.5 0L384.5 1080M408.5 0L408.5 1080M432.5 0L432.5 1080M456.5 0L456.5 1080M480.5 0L480.5 1080M504.5 0L504.5 1080M528.5 0L528.5 1080M552.5 0L552.5 1080M576.5 0L576.5 1080M600.5 0L600.5 1080M624.5 0L624.5 1080M648.501 0L648.5 1080M672.501 0L672.501 1080M696.501 0L696.501 1080M720.501 0L720.501 1080M744.501 0L744.501 1080M768.501 0L768.501 1080M792.501 0L792.501 1080M816.501 0L816.501 1080M840.501 0L840.501 1080M864.501 0L864.501 1080M888.501 0L888.501 1080M912.501 0L912.501 1080M936.501 0L936.501 1080M960.501 0L960.501 1080M984.501 0L984.501 1080M1008.5 0L1008.5 1080M1032.5 0V1080M1080 36.499L0 36.4989M1080 60.4991L0 60.499M1080 84.4991L0 84.499M1080 108.499L0 108.499M1080 132.499L0 132.499M1080 156.499L0 156.499M1080 180.499L0 180.499M1080 204.499L0 204.499M1080 228.499L0 228.499M1080 252.499L0 252.499M1080 276.5L0 276.499M1080 300.5L0 300.499M1080 324.5L0 324.5M1080 348.5L0 348.5M1080 372.5L0 372.5M1080 396.5L0 396.5M1080 420.5L0 420.5M1080 444.5L0 444.5M1080 468.5L0 468.5M1080 492.5L0 492.5M1080 516.5L0 516.5M1080 540.5L0 540.5M1080 564.5L0 564.5M1080 588.5L0 588.5M1080 612.5L0 612.5M1080 636.5L0 636.5M1080 660.5L0 660.5M1080 684.5L0 684.5M1080 708.501L0 708.5M1080 732.501L0 732.501M1080 756.501L0 756.501M1080 780.501L0 780.501M1080 804.501L0 804.501M1080 828.501L0 828.501M1080 852.501L0 852.501M1080 876.501L0 876.501M1080 900.501L0 900.501M1080 924.501L0 924.501M1080 948.501L0 948.501M1080 972.501L0 972.501M1080 996.501L0 996.501M1080 1020.5L0 1020.5M1080 1044.5L0 1044.5" stroke="url(#f-scale-vfade)" stroke-opacity=".15"/>
+</svg></div>
                         </div>
                     </div>
 
@@ -698,8 +763,8 @@
 
                         <div class="aside aside--hero pd pd__hg">
                             <div class="col  gp gp--xs">
-                                <h2 class="title fs__xxl fw__bd animate-sequential-item">Полезен там, где нужно связать <span class="underline green">людей, данные и процессы.</span></h2>
-                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Лучше всего работаю со сложными продуктами и задачами, где интерфейс невозможно отделить от логики системы.</p>
+                                <h2 class="title fs__xxl fw__bd animate-sequential-item">Модели для <span class="underline green">разных отраслей.</span></h2>
+                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Интегрирую масштабируемые и функциональные модели для SaaS, корпоративных платформ, стартапов и развлекательных проектов.</p>
                             </div>
                         </div>
 
@@ -713,12 +778,17 @@
                     <div class="card sequential-container">
                         <div class="aside--card pd pd__xl">
                             <div class="col gp gp--sm">
-                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">SaaS и <span class="underline green">B2B-платформы.</span></h3>
-                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Кабинеты, роли, права доступа, таблицы, отчёты и сложные пользовательские сценарии.</p>
+                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Модели для масштабных <span class="underline green">SaaS-продуктов.</span></h3>
+                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Создаю и оптимизирую архитектуру моделей для повышения эффективности и масштабируемости.</p>
                             </div>
                         </div>
                         <div class="bside--card">
-                            <div class="icon animate-sequential-item"><img src="/static/img/11.svg" alt="" aria-hidden="true"></div>
+                            <div class="icon icon--svg animate-sequential-item"><svg class="micon" data-fig="saas" data-colour="green" viewBox="0 0 1080 1080" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="f-saas-vfade" x1="0" y1="0" x2="0" y2="1080" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<path d="M24.4991 0L24.4991 1080M48.4992 0L48.4991 1080M72.4992 0L72.4992 1080M96.4993 0L96.4992 1080M120.499 0L120.499 1080M144.499 0L144.499 1080M168.499 0L168.499 1080M192.499 0L192.499 1080M216.499 0L216.499 1080M240.5 0L240.499 1080M264.5 0L264.5 1080M288.5 0L288.5 1080M312.5 0L312.5 1080M336.5 0L336.5 1080M360.5 0L360.5 1080M384.5 0L384.5 1080M408.5 0L408.5 1080M432.5 0L432.5 1080M456.5 0L456.5 1080M480.5 0L480.5 1080M504.5 0L504.5 1080M528.5 0L528.5 1080M552.5 0L552.5 1080M576.5 0L576.5 1080M600.5 0L600.5 1080M624.5 0L624.5 1080M648.501 0L648.5 1080M672.501 0L672.501 1080M696.501 0L696.501 1080M720.501 0L720.501 1080M744.501 0L744.501 1080M768.501 0L768.501 1080M792.501 0L792.501 1080M816.501 0L816.501 1080M840.501 0L840.501 1080M864.501 0L864.501 1080M888.501 0L888.501 1080M912.501 0L912.501 1080M936.501 0L936.501 1080M960.501 0L960.501 1080M984.501 0L984.501 1080M1008.5 0L1008.5 1080M1032.5 0V1080M1080 36.499L0 36.4989M1080 60.4991L0 60.499M1080 84.4991L0 84.499M1080 108.499L0 108.499M1080 132.499L0 132.499M1080 156.499L0 156.499M1080 180.499L0 180.499M1080 204.499L0 204.499M1080 228.499L0 228.499M1080 252.499L0 252.499M1080 276.5L0 276.499M1080 300.5L0 300.499M1080 324.5L0 324.5M1080 348.5L0 348.5M1080 372.5L0 372.5M1080 396.5L0 396.5M1080 420.5L0 420.5M1080 444.5L0 444.5M1080 468.5L0 468.5M1080 492.5L0 492.5M1080 516.5L0 516.5M1080 540.5L0 540.5M1080 564.5L0 564.5M1080 588.5L0 588.5M1080 612.5L0 612.5M1080 636.5L0 636.5M1080 660.5L0 660.5M1080 684.5L0 684.5M1080 708.501L0 708.5M1080 732.501L0 732.501M1080 756.501L0 756.501M1080 780.501L0 780.501M1080 804.501L0 804.501M1080 828.501L0 828.501M1080 852.501L0 852.501M1080 876.501L0 876.501M1080 900.501L0 900.501M1080 924.501L0 924.501M1080 948.501L0 948.501M1080 972.501L0 972.501M1080 996.501L0 996.501M1080 1020.5L0 1020.5M1080 1044.5L0 1044.5" stroke="url(#f-saas-vfade)" stroke-opacity=".15"/>
+</svg></div>
                         </div>
                     </div>
 
@@ -726,12 +796,17 @@
                     <div class="card sequential-container">
                         <div class="aside--card pd pd__xl">
                             <div class="col gp gp--sm">
-                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Операционные <span class="underline green">платформы.</span></h3>
-                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">CRM- и ERP-контуры, где роли, телефония, документы, данные и выездная работа должны подчиняться единым правилам.</p>
+                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Модели для <span class="underline green">корпоративного бизнеса.</span></h3>
+                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Разрабатываю модели, соответствующие корпоративным регламентам, интегрирую их в существующие системы и упрощаю внутренние и внешние коммуникации.</p>
                             </div>
                         </div>
                         <div class="bside--card">
-                            <div class="icon animate-sequential-item"><img src="/static/img/12.svg" alt="" aria-hidden="true"></div>
+                            <div class="icon icon--svg animate-sequential-item"><svg class="micon" data-fig="corp" data-colour="green" viewBox="0 0 1080 1080" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="f-corp-vfade" x1="0" y1="0" x2="0" y2="1080" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<path d="M24.4991 0L24.4991 1080M48.4992 0L48.4991 1080M72.4992 0L72.4992 1080M96.4993 0L96.4992 1080M120.499 0L120.499 1080M144.499 0L144.499 1080M168.499 0L168.499 1080M192.499 0L192.499 1080M216.499 0L216.499 1080M240.5 0L240.499 1080M264.5 0L264.5 1080M288.5 0L288.5 1080M312.5 0L312.5 1080M336.5 0L336.5 1080M360.5 0L360.5 1080M384.5 0L384.5 1080M408.5 0L408.5 1080M432.5 0L432.5 1080M456.5 0L456.5 1080M480.5 0L480.5 1080M504.5 0L504.5 1080M528.5 0L528.5 1080M552.5 0L552.5 1080M576.5 0L576.5 1080M600.5 0L600.5 1080M624.5 0L624.5 1080M648.501 0L648.5 1080M672.501 0L672.501 1080M696.501 0L696.501 1080M720.501 0L720.501 1080M744.501 0L744.501 1080M768.501 0L768.501 1080M792.501 0L792.501 1080M816.501 0L816.501 1080M840.501 0L840.501 1080M864.501 0L864.501 1080M888.501 0L888.501 1080M912.501 0L912.501 1080M936.501 0L936.501 1080M960.501 0L960.501 1080M984.501 0L984.501 1080M1008.5 0L1008.5 1080M1032.5 0V1080M1080 36.499L0 36.4989M1080 60.4991L0 60.499M1080 84.4991L0 84.499M1080 108.499L0 108.499M1080 132.499L0 132.499M1080 156.499L0 156.499M1080 180.499L0 180.499M1080 204.499L0 204.499M1080 228.499L0 228.499M1080 252.499L0 252.499M1080 276.5L0 276.499M1080 300.5L0 300.499M1080 324.5L0 324.5M1080 348.5L0 348.5M1080 372.5L0 372.5M1080 396.5L0 396.5M1080 420.5L0 420.5M1080 444.5L0 444.5M1080 468.5L0 468.5M1080 492.5L0 492.5M1080 516.5L0 516.5M1080 540.5L0 540.5M1080 564.5L0 564.5M1080 588.5L0 588.5M1080 612.5L0 612.5M1080 636.5L0 636.5M1080 660.5L0 660.5M1080 684.5L0 684.5M1080 708.501L0 708.5M1080 732.501L0 732.501M1080 756.501L0 756.501M1080 780.501L0 780.501M1080 804.501L0 804.501M1080 828.501L0 828.501M1080 852.501L0 852.501M1080 876.501L0 876.501M1080 900.501L0 900.501M1080 924.501L0 924.501M1080 948.501L0 948.501M1080 972.501L0 972.501M1080 996.501L0 996.501M1080 1020.5L0 1020.5M1080 1044.5L0 1044.5" stroke="url(#f-corp-vfade)" stroke-opacity=".15"/>
+</svg></div>
                         </div>
                     </div>
 
@@ -739,12 +814,17 @@
                     <div class="card sequential-container">
                         <div class="aside--card pd pd__xl">
                             <div class="col gp gp--sm">
-                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Стартапы и <span class="underline green">MVP.</span></h3>
-                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Помогаю превратить идею в ограниченный первый релиз, который можно показать и проверить.</p>
+                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Модели для <span class="underline green">стартапов.</span></h3>
+                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Преобразую идеи основателей в стратегически выверенные решения, ускоряю выход на рынок и формирую конкурентное преимущество.</p>
                             </div>
                         </div>
                         <div class="bside--card">
-                            <div class="icon animate-sequential-item"><img src="/static/img/13.svg" alt="" aria-hidden="true"></div>
+                            <div class="icon icon--svg animate-sequential-item"><svg class="micon" data-fig="startup" data-colour="green" viewBox="0 0 1080 1080" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="f-startup-vfade" x1="0" y1="0" x2="0" y2="1080" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<path d="M24.4991 0L24.4991 1080M48.4992 0L48.4991 1080M72.4992 0L72.4992 1080M96.4993 0L96.4992 1080M120.499 0L120.499 1080M144.499 0L144.499 1080M168.499 0L168.499 1080M192.499 0L192.499 1080M216.499 0L216.499 1080M240.5 0L240.499 1080M264.5 0L264.5 1080M288.5 0L288.5 1080M312.5 0L312.5 1080M336.5 0L336.5 1080M360.5 0L360.5 1080M384.5 0L384.5 1080M408.5 0L408.5 1080M432.5 0L432.5 1080M456.5 0L456.5 1080M480.5 0L480.5 1080M504.5 0L504.5 1080M528.5 0L528.5 1080M552.5 0L552.5 1080M576.5 0L576.5 1080M600.5 0L600.5 1080M624.5 0L624.5 1080M648.501 0L648.5 1080M672.501 0L672.501 1080M696.501 0L696.501 1080M720.501 0L720.501 1080M744.501 0L744.501 1080M768.501 0L768.501 1080M792.501 0L792.501 1080M816.501 0L816.501 1080M840.501 0L840.501 1080M864.501 0L864.501 1080M888.501 0L888.501 1080M912.501 0L912.501 1080M936.501 0L936.501 1080M960.501 0L960.501 1080M984.501 0L984.501 1080M1008.5 0L1008.5 1080M1032.5 0V1080M1080 36.499L0 36.4989M1080 60.4991L0 60.499M1080 84.4991L0 84.499M1080 108.499L0 108.499M1080 132.499L0 132.499M1080 156.499L0 156.499M1080 180.499L0 180.499M1080 204.499L0 204.499M1080 228.499L0 228.499M1080 252.499L0 252.499M1080 276.5L0 276.499M1080 300.5L0 300.499M1080 324.5L0 324.5M1080 348.5L0 348.5M1080 372.5L0 372.5M1080 396.5L0 396.5M1080 420.5L0 420.5M1080 444.5L0 444.5M1080 468.5L0 468.5M1080 492.5L0 492.5M1080 516.5L0 516.5M1080 540.5L0 540.5M1080 564.5L0 564.5M1080 588.5L0 588.5M1080 612.5L0 612.5M1080 636.5L0 636.5M1080 660.5L0 660.5M1080 684.5L0 684.5M1080 708.501L0 708.5M1080 732.501L0 732.501M1080 756.501L0 756.501M1080 780.501L0 780.501M1080 804.501L0 804.501M1080 828.501L0 828.501M1080 852.501L0 852.501M1080 876.501L0 876.501M1080 900.501L0 900.501M1080 924.501L0 924.501M1080 948.501L0 948.501M1080 972.501L0 972.501M1080 996.501L0 996.501M1080 1020.5L0 1020.5M1080 1044.5L0 1044.5" stroke="url(#f-startup-vfade)" stroke-opacity=".15"/>
+</svg></div>
                         </div>
                     </div>
 
@@ -752,12 +832,17 @@
                     <div class="card sequential-container">
                         <div class="aside--card pd pd__xl">
                             <div class="col gp gp--sm">
-                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Речь и <span class="underline green">медиапайплайны.</span></h3>
-                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Системы, которые превращают аудио и видео в готовый результат: распознают, переводят, озвучивают, синхронизируют и собирают.</p>
+                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Модели для <span class="underline green">индустрии развлечений.</span></h3>
+                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Интегрирую творческий подход с функциональными стандартами для создания технологичных решений в кино, музыке и медиа.</p>
                             </div>
                         </div>
                         <div class="bside--card">
-                            <div class="icon animate-sequential-item"><img src="/static/img/14.svg" alt="" aria-hidden="true"></div>
+                            <div class="icon icon--svg animate-sequential-item"><svg class="micon" data-fig="play" data-colour="green" viewBox="0 0 1080 1080" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="f-play-vfade" x1="0" y1="0" x2="0" y2="1080" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<path d="M24.4991 0L24.4991 1080M48.4992 0L48.4991 1080M72.4992 0L72.4992 1080M96.4993 0L96.4992 1080M120.499 0L120.499 1080M144.499 0L144.499 1080M168.499 0L168.499 1080M192.499 0L192.499 1080M216.499 0L216.499 1080M240.5 0L240.499 1080M264.5 0L264.5 1080M288.5 0L288.5 1080M312.5 0L312.5 1080M336.5 0L336.5 1080M360.5 0L360.5 1080M384.5 0L384.5 1080M408.5 0L408.5 1080M432.5 0L432.5 1080M456.5 0L456.5 1080M480.5 0L480.5 1080M504.5 0L504.5 1080M528.5 0L528.5 1080M552.5 0L552.5 1080M576.5 0L576.5 1080M600.5 0L600.5 1080M624.5 0L624.5 1080M648.501 0L648.5 1080M672.501 0L672.501 1080M696.501 0L696.501 1080M720.501 0L720.501 1080M744.501 0L744.501 1080M768.501 0L768.501 1080M792.501 0L792.501 1080M816.501 0L816.501 1080M840.501 0L840.501 1080M864.501 0L864.501 1080M888.501 0L888.501 1080M912.501 0L912.501 1080M936.501 0L936.501 1080M960.501 0L960.501 1080M984.501 0L984.501 1080M1008.5 0L1008.5 1080M1032.5 0V1080M1080 36.499L0 36.4989M1080 60.4991L0 60.499M1080 84.4991L0 84.499M1080 108.499L0 108.499M1080 132.499L0 132.499M1080 156.499L0 156.499M1080 180.499L0 180.499M1080 204.499L0 204.499M1080 228.499L0 228.499M1080 252.499L0 252.499M1080 276.5L0 276.499M1080 300.5L0 300.499M1080 324.5L0 324.5M1080 348.5L0 348.5M1080 372.5L0 372.5M1080 396.5L0 396.5M1080 420.5L0 420.5M1080 444.5L0 444.5M1080 468.5L0 468.5M1080 492.5L0 492.5M1080 516.5L0 516.5M1080 540.5L0 540.5M1080 564.5L0 564.5M1080 588.5L0 588.5M1080 612.5L0 612.5M1080 636.5L0 636.5M1080 660.5L0 660.5M1080 684.5L0 684.5M1080 708.501L0 708.5M1080 732.501L0 732.501M1080 756.501L0 756.501M1080 780.501L0 780.501M1080 804.501L0 804.501M1080 828.501L0 828.501M1080 852.501L0 852.501M1080 876.501L0 876.501M1080 900.501L0 900.501M1080 924.501L0 924.501M1080 948.501L0 948.501M1080 972.501L0 972.501M1080 996.501L0 996.501M1080 1020.5L0 1020.5M1080 1044.5L0 1044.5" stroke="url(#f-play-vfade)" stroke-opacity=".15"/>
+</svg></div>
                         </div>
                     </div>
 
@@ -773,8 +858,8 @@
 
                         <div class="aside aside--hero pd pd__hg">
                             <div class="col gp gp--xs">
-                                <h2 class="title fs__xxl fw__bd animate-sequential-item">Могу закрыть весь контур <span class="underline green">или усилить отдельный этап.</span></h2>
-                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">15+ лет в digital. Подключаюсь как product builder, designer-engineer или технический партнёр — в зависимости от зрелости продукта и состава команды.</p>
+                                <h2 class="title fs__xxl fw__bd animate-sequential-item">Превосхожу ожидания. <span class="underline green">Гарантированно.</span></h2>
+                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Академическая глубина и практическое мастерство объединяются в научно обоснованном подходе к ИИ для достижения максимальных результатов.</p>
                             </div>
                         </div>
 
@@ -788,12 +873,17 @@
                     <div class="card sequential-container">
                         <div class="aside--card pd pd__xl">
                             <div class="col gp gp--sm">
-                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Запуск <span class="underline green">с нуля.</span></h3>
-                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Помогаю определить объём первой версии, спроектировать её, реализовать и подготовить к запуску.</p>
+                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item"><span class="underline green">Digital-</span>экспертиза.</h3>
+                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Коммерческий опыт свыше 15 лет в digital позволяет создавать архитектуру цифровых сервисов, способную адаптироваться к быстрым изменениям рынка.</p>
                             </div>
                         </div>
                         <div class="bside--card">
-                            <div class="icon animate-sequential-item"><img src="/static/img/15.svg" alt="" aria-hidden="true"></div>
+                            <div class="icon icon--svg animate-sequential-item"><svg class="micon" data-fig="years" data-colour="green" viewBox="0 0 1080 1080" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="f-years-vfade" x1="0" y1="0" x2="0" y2="1080" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<path d="M24.4991 0L24.4991 1080M48.4992 0L48.4991 1080M72.4992 0L72.4992 1080M96.4993 0L96.4992 1080M120.499 0L120.499 1080M144.499 0L144.499 1080M168.499 0L168.499 1080M192.499 0L192.499 1080M216.499 0L216.499 1080M240.5 0L240.499 1080M264.5 0L264.5 1080M288.5 0L288.5 1080M312.5 0L312.5 1080M336.5 0L336.5 1080M360.5 0L360.5 1080M384.5 0L384.5 1080M408.5 0L408.5 1080M432.5 0L432.5 1080M456.5 0L456.5 1080M480.5 0L480.5 1080M504.5 0L504.5 1080M528.5 0L528.5 1080M552.5 0L552.5 1080M576.5 0L576.5 1080M600.5 0L600.5 1080M624.5 0L624.5 1080M648.501 0L648.5 1080M672.501 0L672.501 1080M696.501 0L696.501 1080M720.501 0L720.501 1080M744.501 0L744.501 1080M768.501 0L768.501 1080M792.501 0L792.501 1080M816.501 0L816.501 1080M840.501 0L840.501 1080M864.501 0L864.501 1080M888.501 0L888.501 1080M912.501 0L912.501 1080M936.501 0L936.501 1080M960.501 0L960.501 1080M984.501 0L984.501 1080M1008.5 0L1008.5 1080M1032.5 0V1080M1080 36.499L0 36.4989M1080 60.4991L0 60.499M1080 84.4991L0 84.499M1080 108.499L0 108.499M1080 132.499L0 132.499M1080 156.499L0 156.499M1080 180.499L0 180.499M1080 204.499L0 204.499M1080 228.499L0 228.499M1080 252.499L0 252.499M1080 276.5L0 276.499M1080 300.5L0 300.499M1080 324.5L0 324.5M1080 348.5L0 348.5M1080 372.5L0 372.5M1080 396.5L0 396.5M1080 420.5L0 420.5M1080 444.5L0 444.5M1080 468.5L0 468.5M1080 492.5L0 492.5M1080 516.5L0 516.5M1080 540.5L0 540.5M1080 564.5L0 564.5M1080 588.5L0 588.5M1080 612.5L0 612.5M1080 636.5L0 636.5M1080 660.5L0 660.5M1080 684.5L0 684.5M1080 708.501L0 708.5M1080 732.501L0 732.501M1080 756.501L0 756.501M1080 780.501L0 780.501M1080 804.501L0 804.501M1080 828.501L0 828.501M1080 852.501L0 852.501M1080 876.501L0 876.501M1080 900.501L0 900.501M1080 924.501L0 924.501M1080 948.501L0 948.501M1080 972.501L0 972.501M1080 996.501L0 996.501M1080 1020.5L0 1020.5M1080 1044.5L0 1044.5" stroke="url(#f-years-vfade)" stroke-opacity=".15"/>
+</svg></div>
                         </div>
                     </div>
 
@@ -801,12 +891,17 @@
                     <div class="card sequential-container">
                         <div class="aside--card pd pd__xl">
                             <div class="col gp gp--sm">
-                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Развитие <span class="underline green">продукта.</span></h3>
-                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Добавляю функции и перерабатываю сценарии с учётом существующей архитектуры.</p>
+                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Формирование <span class="underline green">регламентов и стандартов.</span></h3>
+                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Применяю единые правила обучения и проверки моделей для стандартизации и масштабирования решений.</p>
                             </div>
                         </div>
                         <div class="bside--card">
-                            <div class="icon animate-sequential-item"><img src="/static/img/16.svg" alt="" aria-hidden="true"></div>
+                            <div class="icon icon--svg animate-sequential-item"><svg class="micon" data-fig="align" data-colour="green" viewBox="0 0 1080 1080" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="f-align-vfade" x1="0" y1="0" x2="0" y2="1080" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<path d="M24.4991 0L24.4991 1080M48.4992 0L48.4991 1080M72.4992 0L72.4992 1080M96.4993 0L96.4992 1080M120.499 0L120.499 1080M144.499 0L144.499 1080M168.499 0L168.499 1080M192.499 0L192.499 1080M216.499 0L216.499 1080M240.5 0L240.499 1080M264.5 0L264.5 1080M288.5 0L288.5 1080M312.5 0L312.5 1080M336.5 0L336.5 1080M360.5 0L360.5 1080M384.5 0L384.5 1080M408.5 0L408.5 1080M432.5 0L432.5 1080M456.5 0L456.5 1080M480.5 0L480.5 1080M504.5 0L504.5 1080M528.5 0L528.5 1080M552.5 0L552.5 1080M576.5 0L576.5 1080M600.5 0L600.5 1080M624.5 0L624.5 1080M648.501 0L648.5 1080M672.501 0L672.501 1080M696.501 0L696.501 1080M720.501 0L720.501 1080M744.501 0L744.501 1080M768.501 0L768.501 1080M792.501 0L792.501 1080M816.501 0L816.501 1080M840.501 0L840.501 1080M864.501 0L864.501 1080M888.501 0L888.501 1080M912.501 0L912.501 1080M936.501 0L936.501 1080M960.501 0L960.501 1080M984.501 0L984.501 1080M1008.5 0L1008.5 1080M1032.5 0V1080M1080 36.499L0 36.4989M1080 60.4991L0 60.499M1080 84.4991L0 84.499M1080 108.499L0 108.499M1080 132.499L0 132.499M1080 156.499L0 156.499M1080 180.499L0 180.499M1080 204.499L0 204.499M1080 228.499L0 228.499M1080 252.499L0 252.499M1080 276.5L0 276.499M1080 300.5L0 300.499M1080 324.5L0 324.5M1080 348.5L0 348.5M1080 372.5L0 372.5M1080 396.5L0 396.5M1080 420.5L0 420.5M1080 444.5L0 444.5M1080 468.5L0 468.5M1080 492.5L0 492.5M1080 516.5L0 516.5M1080 540.5L0 540.5M1080 564.5L0 564.5M1080 588.5L0 588.5M1080 612.5L0 612.5M1080 636.5L0 636.5M1080 660.5L0 660.5M1080 684.5L0 684.5M1080 708.501L0 708.5M1080 732.501L0 732.501M1080 756.501L0 756.501M1080 780.501L0 780.501M1080 804.501L0 804.501M1080 828.501L0 828.501M1080 852.501L0 852.501M1080 876.501L0 876.501M1080 900.501L0 900.501M1080 924.501L0 924.501M1080 948.501L0 948.501M1080 972.501L0 972.501M1080 996.501L0 996.501M1080 1020.5L0 1020.5M1080 1044.5L0 1044.5" stroke="url(#f-align-vfade)" stroke-opacity=".15"/>
+</svg></div>
                         </div>
                     </div>
 
@@ -814,12 +909,17 @@
                     <div class="card sequential-container">
                         <div class="aside--card pd pd__xl">
                             <div class="col gp gp--sm">
-                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Аудит и <span class="underline green">исправление.</span></h3>
-                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Нахожу UX- и технические проблемы, расставляю приоритеты и могу реализовать согласованные изменения.</p>
+                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Модели, <span class="underline green">готовые к продукту.</span></h3>
+                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Оптимизирую модель под реалии разработки для её лёгкого подключения к продукту.</p>
                             </div>
                         </div>
                         <div class="bside--card">
-                            <div class="icon animate-sequential-item"><img src="/static/img/17.svg" alt="" aria-hidden="true"></div>
+                            <div class="icon icon--svg animate-sequential-item"><svg class="micon" data-fig="socket" data-colour="green" viewBox="0 0 1080 1080" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="f-socket-vfade" x1="0" y1="0" x2="0" y2="1080" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<path d="M24.4991 0L24.4991 1080M48.4992 0L48.4991 1080M72.4992 0L72.4992 1080M96.4993 0L96.4992 1080M120.499 0L120.499 1080M144.499 0L144.499 1080M168.499 0L168.499 1080M192.499 0L192.499 1080M216.499 0L216.499 1080M240.5 0L240.499 1080M264.5 0L264.5 1080M288.5 0L288.5 1080M312.5 0L312.5 1080M336.5 0L336.5 1080M360.5 0L360.5 1080M384.5 0L384.5 1080M408.5 0L408.5 1080M432.5 0L432.5 1080M456.5 0L456.5 1080M480.5 0L480.5 1080M504.5 0L504.5 1080M528.5 0L528.5 1080M552.5 0L552.5 1080M576.5 0L576.5 1080M600.5 0L600.5 1080M624.5 0L624.5 1080M648.501 0L648.5 1080M672.501 0L672.501 1080M696.501 0L696.501 1080M720.501 0L720.501 1080M744.501 0L744.501 1080M768.501 0L768.501 1080M792.501 0L792.501 1080M816.501 0L816.501 1080M840.501 0L840.501 1080M864.501 0L864.501 1080M888.501 0L888.501 1080M912.501 0L912.501 1080M936.501 0L936.501 1080M960.501 0L960.501 1080M984.501 0L984.501 1080M1008.5 0L1008.5 1080M1032.5 0V1080M1080 36.499L0 36.4989M1080 60.4991L0 60.499M1080 84.4991L0 84.499M1080 108.499L0 108.499M1080 132.499L0 132.499M1080 156.499L0 156.499M1080 180.499L0 180.499M1080 204.499L0 204.499M1080 228.499L0 228.499M1080 252.499L0 252.499M1080 276.5L0 276.499M1080 300.5L0 300.499M1080 324.5L0 324.5M1080 348.5L0 348.5M1080 372.5L0 372.5M1080 396.5L0 396.5M1080 420.5L0 420.5M1080 444.5L0 444.5M1080 468.5L0 468.5M1080 492.5L0 492.5M1080 516.5L0 516.5M1080 540.5L0 540.5M1080 564.5L0 564.5M1080 588.5L0 588.5M1080 612.5L0 612.5M1080 636.5L0 636.5M1080 660.5L0 660.5M1080 684.5L0 684.5M1080 708.501L0 708.5M1080 732.501L0 732.501M1080 756.501L0 756.501M1080 780.501L0 780.501M1080 804.501L0 804.501M1080 828.501L0 828.501M1080 852.501L0 852.501M1080 876.501L0 876.501M1080 900.501L0 900.501M1080 924.501L0 924.501M1080 948.501L0 948.501M1080 972.501L0 972.501M1080 996.501L0 996.501M1080 1020.5L0 1020.5M1080 1044.5L0 1044.5" stroke="url(#f-socket-vfade)" stroke-opacity=".15"/>
+</svg></div>
                         </div>
                     </div>
 
@@ -827,12 +927,17 @@
                     <div class="card sequential-container">
                         <div class="aside--card pd pd__xl">
                             <div class="col gp gp--sm">
-                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Усиление <span class="underline green">команды.</span></h3>
-                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Беру на себя зону между продуктом, дизайном и разработкой, где обычно теряется контекст.</p>
+                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Data-driven <span class="underline green">подход.</span></h3>
+                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Строю решения на основе анализа данных. Применяю A/B тестирование, отложенные выборки и замеры качества для объективной оценки эффективности моделей.</p>
                             </div>
                         </div>
                         <div class="bside--card">
-                            <div class="icon animate-sequential-item"><img src="/static/img/18.svg" alt="" aria-hidden="true"></div>
+                            <div class="icon icon--svg animate-sequential-item"><svg class="micon" data-fig="ab" data-colour="green" viewBox="0 0 1080 1080" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="f-ab-vfade" x1="0" y1="0" x2="0" y2="1080" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<path d="M24.4991 0L24.4991 1080M48.4992 0L48.4991 1080M72.4992 0L72.4992 1080M96.4993 0L96.4992 1080M120.499 0L120.499 1080M144.499 0L144.499 1080M168.499 0L168.499 1080M192.499 0L192.499 1080M216.499 0L216.499 1080M240.5 0L240.499 1080M264.5 0L264.5 1080M288.5 0L288.5 1080M312.5 0L312.5 1080M336.5 0L336.5 1080M360.5 0L360.5 1080M384.5 0L384.5 1080M408.5 0L408.5 1080M432.5 0L432.5 1080M456.5 0L456.5 1080M480.5 0L480.5 1080M504.5 0L504.5 1080M528.5 0L528.5 1080M552.5 0L552.5 1080M576.5 0L576.5 1080M600.5 0L600.5 1080M624.5 0L624.5 1080M648.501 0L648.5 1080M672.501 0L672.501 1080M696.501 0L696.501 1080M720.501 0L720.501 1080M744.501 0L744.501 1080M768.501 0L768.501 1080M792.501 0L792.501 1080M816.501 0L816.501 1080M840.501 0L840.501 1080M864.501 0L864.501 1080M888.501 0L888.501 1080M912.501 0L912.501 1080M936.501 0L936.501 1080M960.501 0L960.501 1080M984.501 0L984.501 1080M1008.5 0L1008.5 1080M1032.5 0V1080M1080 36.499L0 36.4989M1080 60.4991L0 60.499M1080 84.4991L0 84.499M1080 108.499L0 108.499M1080 132.499L0 132.499M1080 156.499L0 156.499M1080 180.499L0 180.499M1080 204.499L0 204.499M1080 228.499L0 228.499M1080 252.499L0 252.499M1080 276.5L0 276.499M1080 300.5L0 300.499M1080 324.5L0 324.5M1080 348.5L0 348.5M1080 372.5L0 372.5M1080 396.5L0 396.5M1080 420.5L0 420.5M1080 444.5L0 444.5M1080 468.5L0 468.5M1080 492.5L0 492.5M1080 516.5L0 516.5M1080 540.5L0 540.5M1080 564.5L0 564.5M1080 588.5L0 588.5M1080 612.5L0 612.5M1080 636.5L0 636.5M1080 660.5L0 660.5M1080 684.5L0 684.5M1080 708.501L0 708.5M1080 732.501L0 732.501M1080 756.501L0 756.501M1080 780.501L0 780.501M1080 804.501L0 804.501M1080 828.501L0 828.501M1080 852.501L0 852.501M1080 876.501L0 876.501M1080 900.501L0 900.501M1080 924.501L0 924.501M1080 948.501L0 948.501M1080 972.501L0 972.501M1080 996.501L0 996.501M1080 1020.5L0 1020.5M1080 1044.5L0 1044.5" stroke="url(#f-ab-vfade)" stroke-opacity=".15"/>
+</svg></div>
                         </div>
                     </div>
 
@@ -848,8 +953,8 @@
 
                     <div class="aside aside--hero pd pd__hg">
                         <div class="col  gp gp--xs">
-                            <h2 class="title fs__xxl fw__bd animate-sequential-item">Довожу до production — <span class="underline green">и оставляю понятную систему после себя.</span></h2>
-                            <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Релиз для меня — не просто загрузка файлов, а рабочая среда, проверка ключевых сценариев и понятный способ поддерживать продукт дальше.</p>
+                            <h2 class="title fs__xxl fw__bd animate-sequential-item">Люблю то, <span class="underline green">что ненавидят другие.</span></h2>
+                            <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Воплощаю принципы, которые устанавливают новые стандарты и исключают компромиссы.</p>
                         </div>
                     </div>
 
@@ -863,12 +968,17 @@
                     <div class="card sequential-container">
                         <div class="aside--card pd pd__xl">
                             <div class="col gp gp--sm">
-                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Требования и решения.</h3>
-                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Фиксирую сценарии, критерии готовности, состояния интерфейса и важные технические договорённости.</p>
+                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Техническая документация.</h3>
+                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Пишу детальные описания моделей и данных, чтобы разработчики точно подключили модель к продукту, минимизируя ошибки и ускоряя интеграцию.</p>
                             </div>
                         </div>
                         <div class="bside--card">
-                            <div class="icon animate-sequential-item"><img src="/static/img/21.svg" alt="" aria-hidden="true"></div>
+                            <div class="icon icon--svg animate-sequential-item"><svg class="micon" data-fig="docs" data-colour="green" viewBox="0 0 1080 1080" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="f-docs-vfade" x1="0" y1="0" x2="0" y2="1080" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<path d="M24.4991 0L24.4991 1080M48.4992 0L48.4991 1080M72.4992 0L72.4992 1080M96.4993 0L96.4992 1080M120.499 0L120.499 1080M144.499 0L144.499 1080M168.499 0L168.499 1080M192.499 0L192.499 1080M216.499 0L216.499 1080M240.5 0L240.499 1080M264.5 0L264.5 1080M288.5 0L288.5 1080M312.5 0L312.5 1080M336.5 0L336.5 1080M360.5 0L360.5 1080M384.5 0L384.5 1080M408.5 0L408.5 1080M432.5 0L432.5 1080M456.5 0L456.5 1080M480.5 0L480.5 1080M504.5 0L504.5 1080M528.5 0L528.5 1080M552.5 0L552.5 1080M576.5 0L576.5 1080M600.5 0L600.5 1080M624.5 0L624.5 1080M648.501 0L648.5 1080M672.501 0L672.501 1080M696.501 0L696.501 1080M720.501 0L720.501 1080M744.501 0L744.501 1080M768.501 0L768.501 1080M792.501 0L792.501 1080M816.501 0L816.501 1080M840.501 0L840.501 1080M864.501 0L864.501 1080M888.501 0L888.501 1080M912.501 0L912.501 1080M936.501 0L936.501 1080M960.501 0L960.501 1080M984.501 0L984.501 1080M1008.5 0L1008.5 1080M1032.5 0V1080M1080 36.499L0 36.4989M1080 60.4991L0 60.499M1080 84.4991L0 84.499M1080 108.499L0 108.499M1080 132.499L0 132.499M1080 156.499L0 156.499M1080 180.499L0 180.499M1080 204.499L0 204.499M1080 228.499L0 228.499M1080 252.499L0 252.499M1080 276.5L0 276.499M1080 300.5L0 300.499M1080 324.5L0 324.5M1080 348.5L0 348.5M1080 372.5L0 372.5M1080 396.5L0 396.5M1080 420.5L0 420.5M1080 444.5L0 444.5M1080 468.5L0 468.5M1080 492.5L0 492.5M1080 516.5L0 516.5M1080 540.5L0 540.5M1080 564.5L0 564.5M1080 588.5L0 588.5M1080 612.5L0 612.5M1080 636.5L0 636.5M1080 660.5L0 660.5M1080 684.5L0 684.5M1080 708.501L0 708.5M1080 732.501L0 732.501M1080 756.501L0 756.501M1080 780.501L0 780.501M1080 804.501L0 804.501M1080 828.501L0 828.501M1080 852.501L0 852.501M1080 876.501L0 876.501M1080 900.501L0 900.501M1080 924.501L0 924.501M1080 948.501L0 948.501M1080 972.501L0 972.501M1080 996.501L0 996.501M1080 1020.5L0 1020.5M1080 1044.5L0 1044.5" stroke="url(#f-docs-vfade)" stroke-opacity=".15"/>
+</svg></div>
                         </div>
                     </div>
 
@@ -876,12 +986,17 @@
                     <div class="card sequential-container">
                         <div class="aside--card pd pd__xl">
                             <div class="col gp gp--sm">
-                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Деплой и <span class="underline green">инфраструктура.</span></h3>
-                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Настраиваю окружение, домен, DNS, SSL и публикацию приложения.</p>
+                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Стандарты <span class="underline green">для разработчиков.</span></h3>
+                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Формулирую строгие принципы работы с моделями, документирую каждую деталь и устанавливаю ориентиры, повышающие качество конечного продукта.</p>
                             </div>
                         </div>
                         <div class="bside--card">
-                            <div class="icon animate-sequential-item"><img src="/static/img/22.svg" alt="" aria-hidden="true"></div>
+                            <div class="icon icon--svg animate-sequential-item"><svg class="micon" data-fig="bricks" data-colour="green" viewBox="0 0 1080 1080" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="f-bricks-vfade" x1="0" y1="0" x2="0" y2="1080" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<path d="M24.4991 0L24.4991 1080M48.4992 0L48.4991 1080M72.4992 0L72.4992 1080M96.4993 0L96.4992 1080M120.499 0L120.499 1080M144.499 0L144.499 1080M168.499 0L168.499 1080M192.499 0L192.499 1080M216.499 0L216.499 1080M240.5 0L240.499 1080M264.5 0L264.5 1080M288.5 0L288.5 1080M312.5 0L312.5 1080M336.5 0L336.5 1080M360.5 0L360.5 1080M384.5 0L384.5 1080M408.5 0L408.5 1080M432.5 0L432.5 1080M456.5 0L456.5 1080M480.5 0L480.5 1080M504.5 0L504.5 1080M528.5 0L528.5 1080M552.5 0L552.5 1080M576.5 0L576.5 1080M600.5 0L600.5 1080M624.5 0L624.5 1080M648.501 0L648.5 1080M672.501 0L672.501 1080M696.501 0L696.501 1080M720.501 0L720.501 1080M744.501 0L744.501 1080M768.501 0L768.501 1080M792.501 0L792.501 1080M816.501 0L816.501 1080M840.501 0L840.501 1080M864.501 0L864.501 1080M888.501 0L888.501 1080M912.501 0L912.501 1080M936.501 0L936.501 1080M960.501 0L960.501 1080M984.501 0L984.501 1080M1008.5 0L1008.5 1080M1032.5 0V1080M1080 36.499L0 36.4989M1080 60.4991L0 60.499M1080 84.4991L0 84.499M1080 108.499L0 108.499M1080 132.499L0 132.499M1080 156.499L0 156.499M1080 180.499L0 180.499M1080 204.499L0 204.499M1080 228.499L0 228.499M1080 252.499L0 252.499M1080 276.5L0 276.499M1080 300.5L0 300.499M1080 324.5L0 324.5M1080 348.5L0 348.5M1080 372.5L0 372.5M1080 396.5L0 396.5M1080 420.5L0 420.5M1080 444.5L0 444.5M1080 468.5L0 468.5M1080 492.5L0 492.5M1080 516.5L0 516.5M1080 540.5L0 540.5M1080 564.5L0 564.5M1080 588.5L0 588.5M1080 612.5L0 612.5M1080 636.5L0 636.5M1080 660.5L0 660.5M1080 684.5L0 684.5M1080 708.501L0 708.5M1080 732.501L0 732.501M1080 756.501L0 756.501M1080 780.501L0 780.501M1080 804.501L0 804.501M1080 828.501L0 828.501M1080 852.501L0 852.501M1080 876.501L0 876.501M1080 900.501L0 900.501M1080 924.501L0 924.501M1080 948.501L0 948.501M1080 972.501L0 972.501M1080 996.501L0 996.501M1080 1020.5L0 1020.5M1080 1044.5L0 1044.5" stroke="url(#f-bricks-vfade)" stroke-opacity=".15"/>
+</svg></div>
                         </div>
                     </div>
 
@@ -889,12 +1004,17 @@
                     <div class="card sequential-container">
                         <div class="aside--card pd pd__xl">
                             <div class="col gp gp--sm">
-                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Проверка <span class="underline green">релиза.</span></h3>
-                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Проверяю основные пути пользователя, адаптивность, интеграции и ошибки после публикации.</p>
+                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Методологии <span class="underline green">для бизнеса.</span></h3>
+                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Разрабатываю чёткие подходы для интеграции моделей в бизнес-процессы, обеспечивая согласованность работы отделов и рост показателей.</p>
                             </div>
                         </div>
                         <div class="bside--card">
-                            <div class="icon animate-sequential-item"><img src="/static/img/19.svg" alt="" aria-hidden="true"></div>
+                            <div class="icon icon--svg animate-sequential-item"><svg class="micon" data-fig="steps" data-colour="green" viewBox="0 0 1080 1080" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="f-steps-vfade" x1="0" y1="0" x2="0" y2="1080" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<path d="M24.4991 0L24.4991 1080M48.4992 0L48.4991 1080M72.4992 0L72.4992 1080M96.4993 0L96.4992 1080M120.499 0L120.499 1080M144.499 0L144.499 1080M168.499 0L168.499 1080M192.499 0L192.499 1080M216.499 0L216.499 1080M240.5 0L240.499 1080M264.5 0L264.5 1080M288.5 0L288.5 1080M312.5 0L312.5 1080M336.5 0L336.5 1080M360.5 0L360.5 1080M384.5 0L384.5 1080M408.5 0L408.5 1080M432.5 0L432.5 1080M456.5 0L456.5 1080M480.5 0L480.5 1080M504.5 0L504.5 1080M528.5 0L528.5 1080M552.5 0L552.5 1080M576.5 0L576.5 1080M600.5 0L600.5 1080M624.5 0L624.5 1080M648.501 0L648.5 1080M672.501 0L672.501 1080M696.501 0L696.501 1080M720.501 0L720.501 1080M744.501 0L744.501 1080M768.501 0L768.501 1080M792.501 0L792.501 1080M816.501 0L816.501 1080M840.501 0L840.501 1080M864.501 0L864.501 1080M888.501 0L888.501 1080M912.501 0L912.501 1080M936.501 0L936.501 1080M960.501 0L960.501 1080M984.501 0L984.501 1080M1008.5 0L1008.5 1080M1032.5 0V1080M1080 36.499L0 36.4989M1080 60.4991L0 60.499M1080 84.4991L0 84.499M1080 108.499L0 108.499M1080 132.499L0 132.499M1080 156.499L0 156.499M1080 180.499L0 180.499M1080 204.499L0 204.499M1080 228.499L0 228.499M1080 252.499L0 252.499M1080 276.5L0 276.499M1080 300.5L0 300.499M1080 324.5L0 324.5M1080 348.5L0 348.5M1080 372.5L0 372.5M1080 396.5L0 396.5M1080 420.5L0 420.5M1080 444.5L0 444.5M1080 468.5L0 468.5M1080 492.5L0 492.5M1080 516.5L0 516.5M1080 540.5L0 540.5M1080 564.5L0 564.5M1080 588.5L0 588.5M1080 612.5L0 612.5M1080 636.5L0 636.5M1080 660.5L0 660.5M1080 684.5L0 684.5M1080 708.501L0 708.5M1080 732.501L0 732.501M1080 756.501L0 756.501M1080 780.501L0 780.501M1080 804.501L0 804.501M1080 828.501L0 828.501M1080 852.501L0 852.501M1080 876.501L0 876.501M1080 900.501L0 900.501M1080 924.501L0 924.501M1080 948.501L0 948.501M1080 972.501L0 972.501M1080 996.501L0 996.501M1080 1020.5L0 1020.5M1080 1044.5L0 1044.5" stroke="url(#f-steps-vfade)" stroke-opacity=".15"/>
+</svg></div>
                         </div>
                     </div>
 
@@ -902,12 +1022,17 @@
                     <div class="card sequential-container">
                         <div class="aside--card pd pd__xl">
                             <div class="col gp gp--sm">
-                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Передача и <span class="underline green">развитие.</span></h3>
-                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Оставляю структуру репозитория, инструкции по запуску и обновлению, а также понятный список следующих задач.</p>
+                                <h3 class="title fs__lg fw__md opc opc--75 animate-sequential-item">Разрабатываю ТЗ по стандартам: <span class="underline green">ISO / IEC / IEEE 29148-2011</span></h3>
+                                <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Разрабатываю технические задания по международным стандартам.</p>
                             </div>
                         </div>
                         <div class="bside--card">
-                            <div class="icon animate-sequential-item"><img src="/static/img/20.svg" alt="" aria-hidden="true"></div>
+                            <div class="icon icon--svg animate-sequential-item"><svg class="micon" data-fig="spec" data-colour="green" viewBox="0 0 1080 1080" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="f-spec-vfade" x1="0" y1="0" x2="0" y2="1080" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs>
+<path d="M24.4991 0L24.4991 1080M48.4992 0L48.4991 1080M72.4992 0L72.4992 1080M96.4993 0L96.4992 1080M120.499 0L120.499 1080M144.499 0L144.499 1080M168.499 0L168.499 1080M192.499 0L192.499 1080M216.499 0L216.499 1080M240.5 0L240.499 1080M264.5 0L264.5 1080M288.5 0L288.5 1080M312.5 0L312.5 1080M336.5 0L336.5 1080M360.5 0L360.5 1080M384.5 0L384.5 1080M408.5 0L408.5 1080M432.5 0L432.5 1080M456.5 0L456.5 1080M480.5 0L480.5 1080M504.5 0L504.5 1080M528.5 0L528.5 1080M552.5 0L552.5 1080M576.5 0L576.5 1080M600.5 0L600.5 1080M624.5 0L624.5 1080M648.501 0L648.5 1080M672.501 0L672.501 1080M696.501 0L696.501 1080M720.501 0L720.501 1080M744.501 0L744.501 1080M768.501 0L768.501 1080M792.501 0L792.501 1080M816.501 0L816.501 1080M840.501 0L840.501 1080M864.501 0L864.501 1080M888.501 0L888.501 1080M912.501 0L912.501 1080M936.501 0L936.501 1080M960.501 0L960.501 1080M984.501 0L984.501 1080M1008.5 0L1008.5 1080M1032.5 0V1080M1080 36.499L0 36.4989M1080 60.4991L0 60.499M1080 84.4991L0 84.499M1080 108.499L0 108.499M1080 132.499L0 132.499M1080 156.499L0 156.499M1080 180.499L0 180.499M1080 204.499L0 204.499M1080 228.499L0 228.499M1080 252.499L0 252.499M1080 276.5L0 276.499M1080 300.5L0 300.499M1080 324.5L0 324.5M1080 348.5L0 348.5M1080 372.5L0 372.5M1080 396.5L0 396.5M1080 420.5L0 420.5M1080 444.5L0 444.5M1080 468.5L0 468.5M1080 492.5L0 492.5M1080 516.5L0 516.5M1080 540.5L0 540.5M1080 564.5L0 564.5M1080 588.5L0 588.5M1080 612.5L0 612.5M1080 636.5L0 636.5M1080 660.5L0 660.5M1080 684.5L0 684.5M1080 708.501L0 708.5M1080 732.501L0 732.501M1080 756.501L0 756.501M1080 780.501L0 780.501M1080 804.501L0 804.501M1080 828.501L0 828.501M1080 852.501L0 852.501M1080 876.501L0 876.501M1080 900.501L0 900.501M1080 924.501L0 924.501M1080 948.501L0 948.501M1080 972.501L0 972.501M1080 996.501L0 996.501M1080 1020.5L0 1020.5M1080 1044.5L0 1044.5" stroke="url(#f-spec-vfade)" stroke-opacity=".15"/>
+</svg></div>
                         </div>
                     </div>
 
@@ -924,8 +1049,8 @@
                 <div class="aside aside--faq">
     <div class="col gp gp--lg">
         <div class="col gp gp--xs">
-            <h2 class="title fs__xxl fw__bd animate-sequential-item">Можно сразу к делу.</h2>
-            <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">Коротко о формате работы, стеке и зонах ответственности.</p>
+            <h2 class="title fs__xxl fw__bd animate-sequential-item">Есть вопросы?</h2>
+            <p class="subtitle fs__md fw__md opc opc--75 animate-sequential-item">У меня есть ответы.</p>
         </div>
         <div class="row animate-sequential-item">
             <a href="https://t.me/johnlarckin" class="btn btn--blue">Обсудить задачу</a>
@@ -936,112 +1061,112 @@
     <div class="col gp gp--lg">
         <div class="faq-item animate-sequential-item">
             <div class="faq-question" role="button" aria-expanded="false" aria-controls="faq-answer-1" tabindex="0">
-                <div class="title fs__md fw__md opc opc--75">Кто ты по роли?</div>
+                <div class="title fs__md fw__md opc opc--75">Откуда ты?</div>
                 <span class="faq-icon">+</span>
             </div>
             <div class="faq-answer" id="faq-answer-1" role="region">
-                <div class="subtitle fs__md fw__md opc opc--75">Product Designer &amp; Engineer со специализацией в Speech AI. Соединяю продуктовую логику, UX/UI и реализацию и могу вести задачу от требований до рабочего релиза.</div>
+                <div class="subtitle fs__md fw__md opc opc--75">Республика Узбекистан, город Ташкент. GMT +5. Работаю удалённо.</div>
             </div>
         </div>
         <div class="faq-item animate-sequential-item">
             <div class="faq-question" role="button" aria-expanded="false" aria-controls="faq-answer-2" tabindex="0">
-                <div class="title fs__md fw__md opc opc--75">Можешь сделать продукт целиком?</div>
+                <div class="title fs__md fw__md opc opc--75">Какой у тебя коммерческий опыт?</div>
                 <span class="faq-icon">+</span>
             </div>
             <div class="faq-answer" id="faq-answer-2" role="region">
-                <div class="subtitle fs__md fw__md opc opc--75">Да, если объём разумно закрывается одним специалистом. Для больших систем заранее разделяю зоны ответственности и подключаю нужную экспертизу.</div>
+                <div class="subtitle fs__md fw__md opc opc--75">15 лет.</div>
             </div>
         </div>
 
         <div class="faq-item animate-sequential-item">
             <div class="faq-question" role="button" aria-expanded="false" aria-controls="faq-answer-4" tabindex="0">
-                <div class="title fs__md fw__md opc opc--75">Что именно можешь взять на себя?</div>
+                <div class="title fs__md fw__md opc opc--75">Работаешь один?</div>
                 <span class="faq-icon">+</span>
             </div>
             <div class="faq-answer" id="faq-answer-4" role="region">
-                <div class="subtitle fs__md fw__md opc opc--75">Анализ задачи, сценарии, прототип, интерфейс, frontend, backend, интеграции, обработку данных, Speech AI-пайплайн, деплой и документацию.</div>
+                <div class="subtitle fs__md fw__md opc opc--75">Да. Работаю сам, от своего имени.</div>
             </div>
         </div>
         <div class="faq-item animate-sequential-item">
             <div class="faq-question" role="button" aria-expanded="false" aria-controls="faq-answer-5" tabindex="0">
-                <div class="title fs__md fw__md opc opc--75">Какие инструменты и технологии используешь?</div>
+                <div class="title fs__md fw__md opc opc--75">Какие модели ты используешь?</div>
                 <span class="faq-icon">+</span>
             </div>
             <div class="faq-answer" id="faq-answer-5" role="region">
-                <div class="subtitle fs__md fw__md opc opc--75">Для продуктовых приложений использую React или Vue, NestJS или FastAPI, Flutter и SQL. Для voice/ML-задач — WhisperX, Qwen3-TTS, Inworld TTS, ElevenLabs, FFmpeg, Demucs, Modal и CatBoost. Для фоновой обработки — Redis, Celery или BullMQ.</div>
+                <div class="subtitle fs__md fw__md opc opc--75">Готовые, которые есть на рынке, и собственные, обученные под задачу. Выбираю по результату.</div>
             </div>
         </div>
         <div class="faq-item animate-sequential-item">
             <div class="faq-question" role="button" aria-expanded="false" aria-controls="faq-answer-6" tabindex="0">
-                <div class="title fs__md fw__md opc opc--75">Работаешь с существующей командой и кодовой базой?</div>
+                <div class="title fs__md fw__md opc opc--75">Когда нужна собственная модель?</div>
                 <span class="faq-icon">+</span>
             </div>
             <div class="faq-answer" id="faq-answer-6" role="region">
-                <div class="subtitle fs__md fw__md opc opc--75">Да. Сначала разбираюсь в текущих ограничениях и договорённостях, затем предлагаю изменения, которые команда сможет поддерживать.</div>
+                <div class="subtitle fs__md fw__md opc opc--75">Когда готовые не знают вашей отрасли, языка или правил.</div>
             </div>
         </div>
         <div class="faq-item animate-sequential-item">
             <div class="faq-question" role="button" aria-expanded="false" aria-controls="faq-answer-7" tabindex="0">
-                <div class="title fs__md fw__md opc opc--75">Что входит в твою работу со Speech AI?</div>
+                <div class="title fs__md fw__md opc opc--75">Кому принадлежит модель?</div>
                 <span class="faq-icon">+</span>
             </div>
             <div class="faq-answer" id="faq-answer-7" role="region">
-                <div class="subtitle fs__md fw__md opc opc--75">Распознавание речи, VAD и спикеры, перевод, TTS и voice cloning при подтверждённых правах, alignment, контроль таймингов, обработка звука и анализ разговоров. Вывод моделей проходит проверки, а спорные места остаются видимыми для человека.</div>
+                <div class="subtitle fs__md fw__md opc opc--75">Вам. Модель, программа и документация остаются у заказчика.</div>
             </div>
         </div>
         <div class="faq-item animate-sequential-item">
             <div class="faq-question" role="button" aria-expanded="false" aria-controls="faq-answer-8" tabindex="0">
-                <div class="title fs__md fw__md opc opc--75">Какие форматы сотрудничества рассматриваешь?</div>
+                <div class="title fs__md fw__md opc opc--75">Рассматриваешь проектную работу?</div>
                 <span class="faq-icon">+</span>
             </div>
             <div class="faq-answer" id="faq-answer-8" role="region">
-                <div class="subtitle fs__md fw__md opc opc--75">Проектную работу, длительное сотрудничество и роль внутри продуктовой команды.</div>
+                <div class="subtitle fs__md fw__md opc opc--75">Да.</div>
             </div>
         </div>
         <div class="faq-item animate-sequential-item">
             <div class="faq-question" role="button" aria-expanded="false" aria-controls="faq-answer-9" tabindex="0">
-                <div class="title fs__md fw__md opc opc--75">Есть опыт управления?</div>
+                <div class="title fs__md fw__md opc opc--75">Есть ли у тебя опыт управления?</div>
                 <span class="faq-icon">+</span>
             </div>
             <div class="faq-answer" id="faq-answer-9" role="region">
-                <div class="subtitle fs__md fw__md opc opc--75">Да. Руководил и координировал дизайнеров, frontend- и backend-разработчиков, при этом оставался включён в практическую работу.</div>
+                <div class="subtitle fs__md fw__md opc opc--75">Да, я руководил дизайнерами, фронтенд- и бэкенд-специалистами.</div>
             </div>
         </div>
         <div class="faq-item animate-sequential-item">
             <div class="faq-question" role="button" aria-expanded="false" aria-controls="faq-answer-10" tabindex="0">
-                <div class="title fs__md fw__md opc opc--75">Где ты находишься?</div>
+                <div class="title fs__md fw__md opc opc--75">Что с нашими данными?</div>
                 <span class="faq-icon">+</span>
             </div>
             <div class="faq-answer" id="faq-answer-10" role="region">
-                <div class="subtitle fs__md fw__md opc opc--75">В Ташкенте, Узбекистан, UTC+5. Работаю удалённо, время пересечения согласовываем под команду.</div>
+                <div class="subtitle fs__md fw__md opc opc--75">Работаю по NDA. Данные остаются у вас.</div>
             </div>
         </div>
         <div class="faq-item animate-sequential-item">
             <div class="faq-question" role="button" aria-expanded="false" aria-controls="faq-answer-11" tabindex="0">
-                <div class="title fs__md fw__md opc opc--75">Как начинается работа?</div>
+                <div class="title fs__md fw__md opc opc--75">Когда ты можешь приступить к работе?</div>
                 <span class="faq-icon">+</span>
             </div>
             <div class="faq-answer" id="faq-answer-11" role="region">
-                <div class="subtitle fs__md fw__md opc opc--75">Обсуждаем контекст, ожидаемый результат и ограничения. После этого я предлагаю объём первой итерации, план и критерии готовности.</div>
+                <div class="subtitle fs__md fw__md opc opc--75">Срок называю после разговора о задаче.</div>
             </div>
         </div>
         <div class="faq-item animate-sequential-item">
             <div class="faq-question" role="button" aria-expanded="false" aria-controls="faq-answer-12" tabindex="0">
-                <div class="title fs__md fw__md opc opc--75">Где посмотреть дизайн и инженерную работу?</div>
+                <div class="title fs__md fw__md opc opc--75">Где посмотреть твои проекты?</div>
                 <span class="faq-icon">+</span>
             </div>
             <div class="faq-answer" id="faq-answer-12" role="region">
-                <div class="subtitle fs__md fw__md opc opc--75">Интерфейсные кейсы открыты в Figma, Behance и Dribbble. Dubbit и CallPro находятся в закрытых репозиториях; могу показать архитектуру, интерфейсы и обезличенные фрагменты без раскрытия данных и секретов.</div>
+                <div class="subtitle fs__md fw__md opc opc--75">Они закрытые. Показываю на звонке, без чужих данных.</div>
             </div>
         </div>
 
         <div class="faq-item animate-sequential-item">
             <div class="faq-question" role="button" aria-expanded="false" aria-controls="faq-answer-14" tabindex="0">
-                <div class="title fs__md fw__md opc opc--75">Когда можешь начать и сколько это стоит?</div>
+                <div class="title fs__md fw__md opc opc--75">Сколько это стоит?</div>
                 <span class="faq-icon">+</span>
             </div>
             <div class="faq-answer" id="faq-answer-14" role="region">
-                <div class="subtitle fs__md fw__md opc opc--75">Срок старта, оценку и формат называю после короткого обсуждения задачи — без обещаний до понимания объёма.</div>
+                <div class="subtitle fs__md fw__md opc opc--75">Цену называю после разговора о задаче, когда понятен объём.</div>
             </div>
         </div>
 
@@ -1117,9 +1242,9 @@
             <footer class="gp gp--xxl sequential-container">
                 <div class="aside aside--footer">
     <div class="col gp gp--xxl">
-        <a href="mailto:johnlarckin@gmail.com" class="title fs__xl animate-sequential-item">Есть продукт, процесс или сложная идея? Давайте обсудим.</a>
+        <a href="mailto:johnlarckin@gmail.com" class="title fs__xl animate-sequential-item">Есть задача? Давайте обсудим.</a>
         <div class="row gp gp--xs mobile animate-sequential-item">
-            <a href="https://t.me/johnlarckin" class="btn btn--blue">Обсудить задачу</a>
+            <a href="https://t.me/johnlarckin" class="btn btn--blue">Написать в Telegram</a>
             <a href="https://github.com/johnlarckin" class="btn btn--blk">Смотреть GitHub</a>
         </div>
         <div class="col gp gp--md">
@@ -1135,10 +1260,10 @@
             <div class="col gp gp--md">
                 <span class="title fs__md animate-sequential-item">Услуги</span>
                 <div class="col gp gp--xs">
-                    <a href="#services" class="link opc opc--50 anmt animate-sequential-item">Продукт и UX</a>
-                    <a href="#services" class="link opc opc--50 anmt animate-sequential-item">Full-stack разработка</a>
-                    <a href="#services" class="link opc opc--50 anmt animate-sequential-item">Speech AI и дубляж</a>
-                    <a href="#services" class="link opc opc--50 anmt animate-sequential-item">Call intelligence и ML</a>
+                    <a href="#services" class="link opc opc--50 anmt animate-sequential-item">Языковые модели</a>
+                    <a href="#services" class="link opc opc--50 anmt animate-sequential-item">Речевые модели</a>
+                    <a href="#services" class="link opc opc--50 anmt animate-sequential-item">Модели для изображений и видео</a>
+                    <a href="#services" class="link opc opc--50 anmt animate-sequential-item">Предсказательные модели</a>
                 </div>
             </div>
             <div class="col gp gp--md">
@@ -1153,7 +1278,7 @@
             <div class="col gp gp--md">
                 <span class="title fs__md animate-sequential-item">Контакт</span>
                 <div class="col gp gp--xs">
-                    <a href="https://t.me/johnlarckin" class="link opc opc--50 anmt animate-sequential-item">Обсудить проект</a>
+                    <a href="https://t.me/johnlarckin" class="link opc opc--50 anmt animate-sequential-item">Написать в Telegram</a>
                     <a href="mailto:johnlarckin@gmail.com" class="link opc opc--50 anmt animate-sequential-item">Написать на почту</a>
                 </div>
             </div>
@@ -1168,12 +1293,12 @@
         </div>
          <div class="col gp gp--xxl">
             <div class="col gp gp--md">
-                <span class="title fs__md animate-sequential-item">Типы продуктов</span>
+                <span class="title fs__md animate-sequential-item">Отрасли</span>
                 <div class="col gp gp--xs">
-                    <a href="#industries" class="link opc opc--50 anmt animate-sequential-item">SaaS и B2B</a>
-                    <a href="#industries" class="link opc opc--50 anmt animate-sequential-item">Операционные платформы</a>
-                    <a href="#industries" class="link opc opc--50 anmt animate-sequential-item">Стартапы и MVP</a>
-                    <a href="#industries" class="link opc opc--50 anmt animate-sequential-item">Речь и медиапайплайны</a>
+                    <a href="#industries" class="link opc opc--50 anmt animate-sequential-item">SaaS-продукты</a>
+                    <a href="#industries" class="link opc opc--50 anmt animate-sequential-item">Корпоративный бизнес</a>
+                    <a href="#industries" class="link opc opc--50 anmt animate-sequential-item">Стартапы</a>
+                    <a href="#industries" class="link opc opc--50 anmt animate-sequential-item">Индустрия развлечений</a>
                 </div>
             </div>
         </div>
@@ -1190,7 +1315,7 @@
 </div>
 <div class="col gp gp--xs mobile">
     <span class="title fs__xs fw__md opc opc--75 animate-sequential-item">©2026 John Larckin.</span>
-    <small class="opc opc--25 animate-sequential-item">Проектирую, собираю и запускаю цифровые продукты. Ташкент, UTC+5. Работаю удалённо.</small>
+    <small class="opc opc--25 animate-sequential-item">Разрабатываю модели и ИИ-системы для бизнеса. Ташкент, UTC+5. Работаю удалённо.</small>
 </div>
             </footer>
 
@@ -1346,5 +1471,6 @@
             initSequentialAnimation(); // Запускаем последовательную анимацию
         });
     </script>
+    <script src="/static/js/icons.js?v=45" defer></script>
 </body>
 </html>

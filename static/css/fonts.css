@@ -1,23 +1,25 @@
-.title {
-    font-family: var(--primary);
-    font-weight: var(--medium);
-    word-break: normal;
-    overflow-wrap: break-word;
-    hyphens: auto;
+/* Заголовок 600, текст 400: насыщенность задаёт роль, а не служебный класс. */
+.title, .title.fw__md, .title.fw__bd {
+  font-family: var(--primary-font);
+  font-weight: var(--bold);
+  color: var(--foreground);
+  text-wrap: balance;
+  overflow-wrap: break-word;
 }
+.title.fs__lg { letter-spacing: var(--tracking-display); }
 
-.subtitle {
-    font-family: var(--secondary);
-    filter: opacity(0.5);
-    font-weight: var(--regular);
-    word-break: normal;
-    overflow-wrap: break-word;
-    hyphens: auto;
+.subtitle, .subtitle.fw__md {
+  font-family: var(--primary-font);
+  font-weight: var(--regular);
+  color: var(--muted-foreground);
+  text-wrap: pretty;
+  overflow-wrap: break-word;
 }
-
 
 .underline {
-    text-decoration: underline;
-    font-family: var(--primary);
-    font-weight: var(--bold);
+  color: var(--strong);
+  text-decoration: underline;
+  text-decoration-thickness: .06em;
+  text-underline-offset: .14em;
+  text-decoration-skip-ink: none;
 }
